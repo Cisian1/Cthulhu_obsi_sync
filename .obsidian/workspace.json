@@ -316,7 +316,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -335,7 +336,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "fd0a4015ccff2427",
+  "active": "9299df36c0c187f7",
   "lastOpenFiles": [
     "Postacie/Postacie poboczen/Nick Webb.md",
     "Gropper sesja/By date/19 marca 1925.md",
