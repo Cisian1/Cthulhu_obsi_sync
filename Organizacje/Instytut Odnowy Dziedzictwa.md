@@ -16,6 +16,7 @@
 #### Metody werbunku: „Krople Odnowy”
 
 Wężoludzie nie polegają tylko na ładnych słowach, by kontrolować elity Benford. Używają swojej wiedzy chemicznej.
+**Wygląd:** Mętny filetowy płyn często w aksamitnym etui
 
 - **Cudowny lek:** Najbardziej zaufani członkowie stowarzyszenia otrzymują w ramach "terapii eugenicznej" specjalne krople lub zastrzyki. Oficjalnie to rzadkie, europejskie ekstrakty gruczołowe przedłużające młodość.
     

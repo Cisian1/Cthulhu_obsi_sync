@@ -44,5 +44,9 @@
 		{"id":"316523178f3b4fd6","fromNode":"cebd96e3f94c7ccc","fromSide":"top","toNode":"a6b9dcb7cdcde726","toSide":"right"},
 		{"id":"7fa49b8f9d51cfeb","fromNode":"ca8e0b653d5d6a25","fromSide":"top","toNode":"a6b9dcb7cdcde726","toSide":"bottom"},
 		{"id":"069830687769d361","fromNode":"15af4754ba510560","fromSide":"top","toNode":"a6b9dcb7cdcde726","toSide":"bottom"}
-	]
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
 }

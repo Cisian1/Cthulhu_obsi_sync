@@ -3,7 +3,7 @@
     {
       "id": "Benfordmap",
       "locked": true,
-      "lastAccessed": 1794685179807,
+      "lastAccessed": 1796397968998,
       "markers": [
         {
           "id": "ID_d949681a5a09",
@@ -438,6 +438,23 @@
           "minZoom": null,
           "maxZoom": null,
           "tooltip": "hover"
+        },
+        {
+          "id": "ID_4b790a880a08",
+          "type": "default",
+          "loc": [
+            4234.332182440344,
+            6660.962112447361
+          ],
+          "link": "Nick Webb",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Mieszkanie Nicka nr. 402",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
         }
       ],
       "overlays": [],
@@ -481,7 +498,9 @@
           ]
         }
       ],
-      "files": []
+      "files": [
+        "Miejsca/Benford/1Benford.md"
+      ]
     }
   ],
   "defaultMarker": {

@@ -37,7 +37,7 @@ W środku prostota: kuchnia z piecem węglowym, stół z ceratą i kilka drewnia
 Po rozmowie z oficerem Piotr wraca do opustoszałego domu. Cisza wypełnia przestrzeń, a osobiste rzeczy żony – jej książka na stoliku, zapach perfum, zdjęcie przy łóżku – zdają się krzyczeć jej nieobecnością.
 
 **Co można znaleźć:**
-- [[Dziennik żony Piotra]], 
+- [[Dziennik żony Pyotra]], 
 - Fragment kartki z laboratorium 
 	*"„Faza II testów zakończona. Zmiana w strukturze tkanek postępuje szybciej niż zakładano. Kontakt z (  #Pos  jakiś znak [[Chuck Lorentz]]) niezbędny.”*
 - Zostawiona biżuteria żony w tym pierścionek
