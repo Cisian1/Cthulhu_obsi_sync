@@ -1,0 +1,142 @@
+/* ==========================================
+   PRZEWIJANE PANELE
+   ========================================== */
+
+/* Lista imion z puli (callout |pula): widać ok. 3 pozycji, reszta się przewija */
+.callout[data-callout-metadata~="pula"] .callout-content {
+  max-height: 5.5em;
+  overflow-y: auto;
+}
+
+/* Tabela postaci (callout |tabela): ok. 8 wierszy, reszta się przewija */
+.callout[data-callout-metadata~="tabela"] .callout-content {
+  max-height: 20em;
+  overflow-y: auto;
+}
+
+/* Nagłówek tabeli postaci zostaje na górze podczas przewijania */
+.callout[data-callout-metadata~="tabela"] thead th {
+  position: sticky;
+  top: 0;
+  background: var(--background-primary);
+}
+
+/* Notatki z sesji (callout |sesje): przewijanie po 20em */
+.callout[data-callout-metadata~="sesje"] .callout-content {
+  max-height: 20em;
+  overflow-y: auto;
+}
+
+
+/* ==========================================
+   UKŁAD TRZECH KOLUMN (callout |uklad)
+   ========================================== */
+
+/* Callout układu bez tła, ramki i cienia (zostaje sama tabela z kolumnami) */
+.callout[data-callout-metadata~="uklad"] {
+  background: none;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+}
+
+/* Ukrycie tytułu calloutu układu */
+.callout[data-callout-metadata~="uklad"] > .callout-title { display: none; }
+
+/* Tabela układu: stałe kolumny na całą szerokość, bez ramki */
+.callout[data-callout-metadata~="uklad"] > .callout-content > table {
+  table-layout: fixed;
+  width: 100%;
+  border: none;
+}
+
+/* Ukrycie pustego wiersza nagłówka tabeli układu */
+.callout[data-callout-metadata~="uklad"] > .callout-content > table > thead { display: none; }
+
+/* Komórki układu: zawartość od góry, bez ramek (padding jest nadpisany niżej na 0.2em) */
+.callout[data-callout-metadata~="uklad"] > .callout-content > table > tbody > tr > td {
+  vertical-align: top;
+  border: none;
+  padding: 0 0.5em;
+}
+
+/* Szerokości kolumn (suma 100%): 1. lewa, 2. środek, 3. prawa */
+.callout[data-callout-metadata~="uklad"] > .callout-content > table > tbody > tr > td:nth-child(1) { width: 33%; }
+.callout[data-callout-metadata~="uklad"] > .callout-content > table > tbody > tr > td:nth-child(2) { width: 45%; }
+.callout[data-callout-metadata~="uklad"] > .callout-content > table > tbody > tr > td:nth-child(3) { width: 22%; }
+
+/* Osadzone panele: bez ramki i paddingu (margin jest dopełniony niżej) */
+.callout[data-callout-metadata~="uklad"] .markdown-embed {
+  border: none;
+  padding: 0;
+}
+
+/* Ukrycie tytułu osadzonej notatki */
+.callout[data-callout-metadata~="uklad"] .markdown-embed-title { display: none; }
+
+
+/* ==========================================
+   TABELA GRACZY
+   ========================================== */
+
+/* Wąskie pola liczbowe HP i poczytalności (Meta Bind), 4em */
+.callout[data-callout-metadata~="uklad"] table input {
+  width: 4em !important;
+  max-width: 4em !important;
+}
+
+
+/* ==========================================
+   DROBNE POPRAWKI UKŁADU - marginesy
+   ========================================== */
+
+/* Ukrycie ikon w rogu osadzenia po najechaniu */
+.callout[data-callout-metadata~="uklad"] .markdown-embed-link,
+.callout[data-callout-metadata~="uklad"] .markdown-embed .edit-block-button {
+  display: none !important;
+}
+
+/* Mniejszy odstęp między kolumnami (nadpisuje 0.5em z góry) */
+.callout[data-callout-metadata~="uklad"] > .callout-content > table > tbody > tr > td {
+  padding: 0 0.2em;
+}
+
+/* Osadzenia bez marginesów (dopełnia regułę wyżej) */
+.callout[data-callout-metadata~="uklad"] .markdown-embed {
+  padding: 0;
+  margin: 0;
+}
+
+/* Brak paddingu wewnątrz osadzonego widoku */
+.callout[data-callout-metadata~="uklad"] .markdown-embed .markdown-preview-view {
+  padding: 0;
+}
+
+/* Brak dolnego odstępu i minimalnej wysokości osadzenia */
+.callout[data-callout-metadata~="uklad"] .markdown-embed .markdown-preview-sizer {
+  padding-bottom: 0 !important;
+  min-height: 0 !important;
+}
+
+/* Odstęp między calloutami w jednej kolumnie */
+.callout[data-callout-metadata~="uklad"] .markdown-embed .callout {
+  margin: 0 0 0.5em 0;
+}
+
+/* ==========================================
+   Poświetlanie - układu
+   ========================================== */
+
+/* Tabela układu (kolumny): przy najechaniu bez zmiany tła */
+.callout[data-callout-metadata~="uklad"] > .callout-content > table > tbody > tr:hover,
+.callout[data-callout-metadata~="uklad"] > .callout-content > table > tbody > tr:hover > td {
+  background: none !important;
+  transition: none;
+}
+
+/* Tabela graczy: wszystkie wiersze w tym samym kolorze, więc najechanie niczego nie zmienia */
+.callout[data-callout-metadata~="uklad"] .markdown-embed table td,
+.callout[data-callout-metadata~="uklad"] .markdown-embed table tr:hover > td {
+  background: var(--background-primary) !important;
+  transition: none;
+}

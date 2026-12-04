@@ -1,0 +1,1 @@
+Melvin mieszka w pokoju 306, w skromnym z średniej półki mieszkanku. Znajduje się na #S_ Broadway 453

@@ -1,0 +1,312 @@
+{
+  "main": {
+    "id": "1a87f293bcba880b",
+    "type": "split",
+    "children": [
+      {
+        "id": "710400ffa56f712d",
+        "type": "tabs",
+        "dimension": 42.25014961101137,
+        "children": [
+          {
+            "id": "307c55093421ca57",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Miejsca/Benford/1Benford.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1Benford"
+            }
+          },
+          {
+            "id": "a661bbb9f033858f",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Invisible/Kręgosłup.canvas",
+                "viewState": {
+                  "x": 354.02148402433977,
+                  "y": -411.6890576110836,
+                  "zoom": -0.5591576474951623
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Kręgosłup"
+            }
+          },
+          {
+            "id": "8fd77d1eff0749af",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Potworności/Yith.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Yith"
+            }
+          },
+          {
+            "id": "71ce22b0cc7322ff",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Items/Raport wstępny - zabójstwo żony.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Raport wstępny - zabójstwo żony"
+            }
+          }
+        ],
+        "currentTab": 2
+      },
+      {
+        "id": "5bce2252d2ff460f",
+        "type": "tabs",
+        "dimension": 57.749850388988634,
+        "children": [
+          {
+            "id": "32bc7e30da090a79",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Widok grafu"
+            }
+          },
+          {
+            "id": "c231c194162d4b11",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Invisible/Kręgosłup.canvas",
+                "viewState": {
+                  "x": -571.4562843407788,
+                  "y": -717.4998895259156,
+                  "zoom": -0.7318546337137648
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Kręgosłup"
+            }
+          },
+          {
+            "id": "eea24f8ea08fbc45",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Miejsca/Benford/Benford General Hospital.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Benford General Hospital"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "986341a8c02024c3",
+    "type": "split",
+    "children": [
+      {
+        "id": "c4f0c982a2aa9b11",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c711c2ceee56a6f4",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Przeglądarka plików"
+            }
+          },
+          {
+            "id": "c81860a8250ae13d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#S_Cottonwood_27",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Szukaj"
+            }
+          },
+          {
+            "id": "2fcf4f9f4d5a43c1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Ulubione"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 204.5
+  },
+  "right": {
+    "id": "bad646f90bb98bb4",
+    "type": "split",
+    "children": [
+      {
+        "id": "aa97323393cefb81",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d8b6c2a095ec8251",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Linki zwrotne"
+            }
+          },
+          {
+            "id": "12db2ebb122122ad",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Łącza wychodzące"
+            }
+          },
+          {
+            "id": "bd290161b7b714ce",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tagi"
+            }
+          },
+          {
+            "id": "fdac915ff11cfe58",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Konspekt"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "obsidian-leaflet-plugin:Open Leaflet Map": false,
+      "switcher:Otwórz okno szybkiego wyboru": false,
+      "graph:Otwórz graf": false,
+      "canvas:Stwórz nową tablicę": false,
+      "daily-notes:Otwórz codzienną notatkę": false,
+      "templates:Wstaw szablon": false,
+      "command-palette:Otwórz listę poleceń": false
+    }
+  },
+  "active": "8fd77d1eff0749af",
+  "lastOpenFiles": [
+    "G.H.I.P.md",
+    "Potworności/Yith.md",
+    "Miejsca/Benford/1Benford.md",
+    "Miejsca/Benford/Marshall College.md",
+    "Postacie poboczen/Calvin Howard.md",
+    "Postacie poboczen/Nick Webb.md",
+    "Miejsca/Benford/Bez nazwy",
+    "Assets/Templates/Mapka-core_leaflet.md",
+    "Gracze/Piotr/Po_Początek 0.1.md",
+    "Invisible/Kręgosłup.canvas",
+    "Gazety/The Benford Herald, Vol. 7 , No. 11.md",
+    "Assets/Templates",
+    "Miejsca/Benford/Benford General Hospital.md",
+    "Postacie poboczen/Frank Powell.md",
+    "Items/Raport wstępny - zabójstwo żony.md",
+    "Postacie poboczen/Tanya Haley.md",
+    "Postaci ważen/Chuck Lorentz.md",
+    "Miejsca/Benford/Central Bedford Police Department.md",
+    "Postacie poboczen/Jack Avery.md",
+    "Postacie poboczen/Carl Forbes.md",
+    "Miejsca/Benford/Miejska kostnica.md",
+    "Postacie poboczen/Luella Carney.md",
+    "Postacie poboczen/James Waterhouse.md",
+    "Postaci ważen/Żona Piotra.md",
+    "Miejsca/Benford/Dom Piotra.md",
+    "Gracze/Piotr/Po_Początek 0.1.c1.canvas",
+    "Items/Dziennik żony Piotra.md",
+    "Miejsca/Benford/Maple Grove Park.md",
+    "Assets/Photos/Pasted image 20250511143421.png",
+    "Assets/Photos/Pasted image 20250511143336.png",
+    "Assets/Photos/Pasted image 20250511143301.png",
+    "Items",
+    "Potworności",
+    "Assets/Photos/LOGo.png",
+    "Test.canvas",
+    "Miejsca/Benford",
+    "Assets/Photos/Pasted image 20250506210240.png",
+    "Invisible",
+    "Assets/Photos",
+    "Assets",
+    "Pasted image 20250506210131.png",
+    "Pasted image 20250506210137.png",
+    "Miejsca",
+    "Postacie poboczen"
+  ]
+}

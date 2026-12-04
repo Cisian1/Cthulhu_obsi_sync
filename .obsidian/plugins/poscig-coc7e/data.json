@@ -1,0 +1,225 @@
+{
+  "round": 1,
+  "locCount": 10,
+  "hazards": {},
+  "participants": [
+    {
+      "id": 1,
+      "name": "Uciekający",
+      "kind": "person",
+      "role": "fleeing",
+      "mov": 8,
+      "dex": 60,
+      "build": null,
+      "loc": 5,
+      "used": 1
+    },
+    {
+      "id": 2,
+      "name": "Ścigający",
+      "kind": "person",
+      "role": "pursuer",
+      "mov": 6,
+      "dex": 50,
+      "build": null,
+      "loc": 1,
+      "used": 1
+    }
+  ],
+  "turnIndex": 1,
+  "nextId": 3,
+  "pool": [
+    {
+      "id": 1,
+      "label": "Niski płot lub mur",
+      "barrier": false,
+      "category": "foot"
+    },
+    {
+      "id": 2,
+      "label": "Zatrzaśnięte okno",
+      "barrier": false,
+      "category": "foot"
+    },
+    {
+      "id": 3,
+      "label": "Rzeka, jezioro lub bagno",
+      "barrier": false,
+      "category": "foot"
+    },
+    {
+      "id": 4,
+      "label": "Zatłoczona ulica",
+      "barrier": false,
+      "category": "foot"
+    },
+    {
+      "id": 5,
+      "label": "Wąska uliczka",
+      "barrier": false,
+      "category": "foot"
+    },
+    {
+      "id": 6,
+      "label": "Dach",
+      "barrier": false,
+      "category": "foot"
+    },
+    {
+      "id": 7,
+      "label": "Dziura w ścianie",
+      "barrier": false,
+      "category": "foot"
+    },
+    {
+      "id": 8,
+      "label": "Zaśmiecony strych lub piwnica",
+      "barrier": false,
+      "category": "foot"
+    },
+    {
+      "id": 9,
+      "label": "Kręcone schody",
+      "barrier": false,
+      "category": "foot"
+    },
+    {
+      "id": 10,
+      "label": "Regały biblioteki/muzeum",
+      "barrier": false,
+      "category": "foot"
+    },
+    {
+      "id": 11,
+      "label": "Wysoki płot lub mur",
+      "barrier": true,
+      "category": "foot"
+    },
+    {
+      "id": 12,
+      "label": "Przepaść",
+      "barrier": true,
+      "category": "foot"
+    },
+    {
+      "id": 13,
+      "label": "Zamknięte na klucz drzwi",
+      "barrier": true,
+      "category": "foot"
+    },
+    {
+      "id": 14,
+      "label": "Korek — da się przecisnąć",
+      "barrier": false,
+      "category": "vehicle"
+    },
+    {
+      "id": 15,
+      "label": "Zawracanie / gwałtowny skręt",
+      "barrier": false,
+      "category": "vehicle"
+    },
+    {
+      "id": 16,
+      "label": "Roboty drogowe",
+      "barrier": false,
+      "category": "vehicle"
+    },
+    {
+      "id": 17,
+      "label": "Wypadek drogowy",
+      "barrier": false,
+      "category": "vehicle"
+    },
+    {
+      "id": 18,
+      "label": "Przejście dla pieszych",
+      "barrier": false,
+      "category": "vehicle"
+    },
+    {
+      "id": 19,
+      "label": "Ruchliwe skrzyżowanie",
+      "barrier": false,
+      "category": "vehicle"
+    },
+    {
+      "id": 20,
+      "label": "Rowerzyści na drodze",
+      "barrier": false,
+      "category": "vehicle"
+    },
+    {
+      "id": 21,
+      "label": "Ostre zakręty / dziury w drodze",
+      "barrier": false,
+      "category": "vehicle"
+    },
+    {
+      "id": 22,
+      "label": "Zwierzęta na drodze",
+      "barrier": false,
+      "category": "vehicle"
+    },
+    {
+      "id": 23,
+      "label": "Nagle wyjeżdżający pojazd",
+      "barrier": false,
+      "category": "vehicle"
+    },
+    {
+      "id": 24,
+      "label": "Gruz na drodze",
+      "barrier": false,
+      "category": "vehicle"
+    },
+    {
+      "id": 25,
+      "label": "Wąska droga przy urwisku",
+      "barrier": false,
+      "category": "vehicle"
+    },
+    {
+      "id": 26,
+      "label": "Wolno jadące pojazdy",
+      "barrier": false,
+      "category": "vehicle"
+    },
+    {
+      "id": 27,
+      "label": "Strefa dla pieszych",
+      "barrier": false,
+      "category": "vehicle"
+    },
+    {
+      "id": 28,
+      "label": "Targ / plac budowy",
+      "barrier": false,
+      "category": "vehicle"
+    },
+    {
+      "id": 29,
+      "label": "Korek — bez miejsca na przeciśnięcie",
+      "barrier": true,
+      "category": "vehicle"
+    },
+    {
+      "id": 30,
+      "label": "Blokada policyjna",
+      "barrier": true,
+      "category": "vehicle"
+    },
+    {
+      "id": 31,
+      "label": "Powalone drzewo",
+      "barrier": true,
+      "category": "vehicle"
+    },
+    {
+      "id": 32,
+      "label": "Osuwisko",
+      "barrier": true,
+      "category": "vehicle"
+    }
+  ]
+}

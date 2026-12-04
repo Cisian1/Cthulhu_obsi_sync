@@ -1,0 +1,1 @@
+Były koroner w [[Benford General Hospital]]

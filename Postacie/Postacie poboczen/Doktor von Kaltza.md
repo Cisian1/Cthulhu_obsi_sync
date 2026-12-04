@@ -1,0 +1,1 @@
+Postać jednego z [[Wężoludzie]], uznawanego za wybitnego osobnika, twórcę "Kropli Odnowy" oraz głównego uczonego w przybytku [[Instytut Odnowy Dziedzictwa]].

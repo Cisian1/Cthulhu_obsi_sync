@@ -1,0 +1,1 @@
+Bar, w którym pracował James. Teraz zmienił się w zabitą dechami ruderę. Znajduje się na #S_ Kirk Colante 54

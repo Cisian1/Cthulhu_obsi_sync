@@ -1,0 +1,1 @@
+Bar należący do [[Mr. Elroy]]. Znajduje się na #S_ cherry 78

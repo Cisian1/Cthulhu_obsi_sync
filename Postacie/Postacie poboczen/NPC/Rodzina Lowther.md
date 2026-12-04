@@ -1,0 +1,6 @@
+Rodzina zamieszkująca w domu poprzednio należącym do [[Pete Powall]]. 
+#S_ Scotland Plank Road 13
+### Rodzina składa się z:
+- Ferdinand Lowther - ojca 
+- Arrie Lowther - matki
+- Carolyn Lowther - córki

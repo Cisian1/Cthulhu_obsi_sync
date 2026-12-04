@@ -1,0 +1,1 @@
+Graham przy każdym jednorazowym kontakcie ze słońcem raz na jakiś czas #roll Budowa ciała - normalny (kość premiowa), czy jego artefakt w oku zostanie podrażniony przez światło słoneczne. W przypadku niepowodzenia Pierwsze dwa to tylko sygnał, następne to d4 poczytalności.

@@ -1,0 +1,10 @@
+{
+  "id": "karta-postaci-coc7e",
+  "name": "Karta postaci - Zew Cthulhu 7ed",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Widżet karty przeciwnika/sojusznika (Zew Cthulhu 7ed) osadzany bezpośrednio w notatce przez blok kodu ```coc7-karta.",
+  "author": "Krystian",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,5 @@
+---
+stanowisko:
+zamieszkanie:
+opis:
+---

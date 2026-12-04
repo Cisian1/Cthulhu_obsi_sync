@@ -1,0 +1,10 @@
+{
+  "id": "poscig-coc7e",
+  "name": "Pościg - Zew Cthulhu 7ed",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Narzędzie do prowadzenia pościgów wg zasad Call of Cthulhu 7ed: tor lokacji, uczestnicy (postacie i pojazdy), kolejność DEX, akcje ruchu, przeszkody/bariery z losowaniem z puli.",
+  "author": "Krystian",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

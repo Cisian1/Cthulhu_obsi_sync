@@ -1,0 +1,19 @@
+{
+  "height": 300,
+  "style": "gradient",
+  "showInInternalEmbed": false,
+  "internalEmbedHeight": 200,
+  "showInPreviewEmbed": false,
+  "previewEmbedHeight": 100,
+  "frontmatterField": null,
+  "bannerDragModifier": "none",
+  "iconHorizontalAlignment": "left",
+  "iconHorizontalTransform": null,
+  "iconVerticalAlignment": "center",
+  "iconVerticalTransform": null,
+  "useTwemoji": true,
+  "showPreviewInLocalModal": true,
+  "localSuggestionsLimit": null,
+  "bannersFolder": null,
+  "allowMobileDrag": false
+}

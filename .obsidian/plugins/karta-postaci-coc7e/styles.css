@@ -1,0 +1,66 @@
+.coc7-card-widget{
+  --c-bg: var(--background-primary);
+  --c-panel: var(--background-secondary);
+  --c-ink: var(--text-normal);
+  --c-sub: var(--text-muted);
+  --c-line: var(--background-modifier-border);
+  --c-enemy: #a3524e;
+  --c-ally: var(--interactive-accent);
+  --c-neutral: var(--text-muted);
+  background: var(--c-panel);
+  border: 1px solid var(--c-line);
+  border-radius: 10px;
+  padding: 12px 14px 14px;
+  margin: 8px 0;
+  font-size: .82rem;
+}
+.coc7-card-widget *{box-sizing:border-box;}
+.coc7-card-widget button{font-size:.78rem; background:var(--c-bg); color:var(--c-ink); border:1px solid var(--c-line); border-radius:7px; padding:3px 8px; cursor:pointer;}
+.coc7-card-widget button:hover{border-color:var(--c-enemy);}
+
+.coc7-card-header{display:flex; align-items:center; gap:8px; flex-wrap:wrap; border-bottom:2px solid var(--accent-c, var(--c-enemy)); padding-bottom:6px; margin-bottom:8px;}
+.coc7-card-header input[type=text]{flex:1; min-width:140px; font-size:1.1rem; font-weight:bold; border:none; border-bottom:1px dashed var(--c-line); background:transparent; color:var(--c-ink); padding:1px 0;}
+.coc7-card-header input[type=text]:focus{outline:none; border-bottom-color:var(--c-enemy);}
+.coc7-card-header select{font-size:.75rem; padding:3px 7px; border:1px solid var(--c-line); border-radius:6px; background:var(--c-bg); color:var(--c-ink);}
+
+.coc7-section{margin-bottom:10px;}
+.coc7-section-title{font-size:.63rem; text-transform:uppercase; letter-spacing:.06em; color:var(--c-sub); margin-bottom:4px; border-bottom:1px solid var(--c-line); padding-bottom:2px;}
+
+.coc7-stat-grid{display:grid; grid-template-columns:repeat(8,1fr); gap:4px;}
+@media (max-width:520px){.coc7-stat-grid{grid-template-columns:repeat(4,1fr);}}
+.coc7-derived-grid{grid-template-columns:repeat(6,1fr) !important;}
+@media (max-width:520px){.coc7-derived-grid{grid-template-columns:repeat(3,1fr) !important;}}
+.coc7-stat-box{background:var(--c-bg); border:1px solid var(--c-line); border-radius:6px; padding:2px 2px; text-align:center;}
+.coc7-stat-box label{display:block; font-size:.58rem; color:var(--c-sub); font-weight:bold;}
+.coc7-stat-box input{width:100%; text-align:center; border:none; background:transparent; color:var(--c-ink); font-size:.88rem; font-weight:bold; padding:0;}
+.coc7-stat-box input:focus{outline:none;}
+.coc7-stat-box input[type=text]{font-size:.72rem;}
+
+.coc7-skills{display:grid; grid-template-columns:1fr 1fr; gap:2px 10px; font-size:.78rem;}
+@media (max-width:420px){.coc7-skills{grid-template-columns:1fr;}}
+.coc7-skill-row{display:flex; align-items:center; gap:5px; padding:2px 0; border-bottom:1px dotted var(--c-line);}
+.coc7-skill-row .coc7-sk-name{flex:1;}
+.coc7-skill-row .coc7-sk-val{width:32px; text-align:right; font-weight:bold;}
+.coc7-skill-row button{padding:0 4px; font-size:.65rem;}
+
+.coc7-addform{display:flex; flex-wrap:wrap; gap:4px; align-items:flex-end; font-size:.75rem; margin-top:4px;}
+.coc7-addform .coc7-f{display:flex; flex-direction:column; gap:1px;}
+.coc7-addform label{font-size:.58rem; color:var(--c-sub);}
+.coc7-addform input, .coc7-addform select{padding:2px 5px; border:1px solid var(--c-line); border-radius:5px; background:var(--c-bg); color:var(--c-ink); font-size:.75rem;}
+.coc7-addform input[type=text]{width:90px;}
+.coc7-addform input.coc7-narrow{width:44px;}
+
+.coc7-combat-top{display:flex; align-items:center; gap:8px; font-size:.78rem; margin-bottom:5px;}
+.coc7-combat-top .coc7-stat-box{width:74px;}
+
+.coc7-weapon-row{display:grid; grid-template-columns:1.3fr .6fr .8fr .6fr 1.2fr auto; gap:4px; align-items:center; font-size:.75rem; padding:2px 0; border-bottom:1px dotted var(--c-line);}
+.coc7-weapon-row.coc7-header{font-size:.58rem; color:var(--c-sub); text-transform:uppercase; border-bottom:1px solid var(--c-line); padding-bottom:2px;}
+.coc7-weapon-row input{width:100%; border:1px solid var(--c-line); border-radius:4px; padding:1px 4px; background:var(--c-bg); color:var(--c-ink); font-size:.72rem;}
+@media (max-width:560px){.coc7-weapon-row{grid-template-columns:1fr 1fr;} .coc7-weapon-row.coc7-header{display:none;}}
+
+.coc7-armor-row{display:flex; gap:6px; align-items:center; flex-wrap:wrap; font-size:.78rem;}
+.coc7-armor-row input[type=number]{width:46px; text-align:center;}
+.coc7-armor-row input[type=text]{flex:1; min-width:110px;}
+.coc7-armor-row input{border:1px solid var(--c-line); border-radius:5px; padding:2px 5px; background:var(--c-bg); color:var(--c-ink);}
+
+.coc7-hint{font-size:.66rem; color:var(--c-sub); margin-top:3px;}

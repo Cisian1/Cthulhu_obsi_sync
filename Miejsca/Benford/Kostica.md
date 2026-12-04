@@ -1,0 +1,1 @@
+Pracuje w niej Pyotr. Leży w nim [[Clara Godzinsky - Żona Piotra]]. Znajduje się na #S_ Grand st. 21
