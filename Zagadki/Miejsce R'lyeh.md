@@ -51,16 +51,16 @@ Lekko zmieniający kierunek oraz swoją intensywność, ale siedmiokrotnie mocni
 ![[Projekt bez nazwy (3).png]]
 
 ### III. Notatki naukowca na temat
-#### **Fragment A — metodologia**
+#### **Fragment A — metodologia** - Pierwsza wieża
 *"Każda wyrwa posiada własną naturę dźwiękową. Ton właściwy musi być dobrany empirycznie — zbyt wysoki pobudza zamiast tłumić. Wieżę #4 musiałem przebudować trzykrotnie zanim osiągnąłem właściwą wysokość zawieszenia. Teraz milczy jak powinna."*
 
-#### **Fragment B — pomiary kierunkowe**
+#### **Fragment B — pomiary kierunkowe** - Pierwsza
 _"Wszystkie sześć punktów pomiarowych wskazuje południe. Sygnał właściwy — intensywność 7x wyższa od szumu tła lecz dziwnie nieregularny. Sygnał poboczny — mimo że regularny to słabszy."_
 
-#### **Fragment C — decyzja o ekspedycji**
+#### **Fragment C — decyzja o ekspedycji** - Druga
 _"Nie mogę tego dokończyć z Benford. Tłumienie to tylko odroczenie. Muszę dotrzeć do źródła. Sygnał właściwy bije z południa, z lądu pod lodem — ekspedycja możliwa wiosną. Przygotowania zajmą dwa miesiące."_
 
-#### **Fragment D — ostatni wpis, data nieczytelna**
+#### **Fragment D — ostatni wpis, data nieczytelna** - Trzecia
 _"Jeśli nie wrócę — dzwony muszą bić. Codziennie. Każda wieża o swojej godzinie. Jeśli zamilkną..."_
 
 ### IV. Rozwiazanie zagadni - #Clues
