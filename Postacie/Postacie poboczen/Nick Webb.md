@@ -13,10 +13,11 @@ Dom znajduje się na #S_ Spencer st. 9
 **Cel (DM):** pokazać, że Nick gra na kilka stron, oraz wprowadzić Instytut i Nyarlathotepa.
 
 **Skrytki**
-- Na spodzie wycieraczki trzy kreski (wskazówka na trzeci stopień).
+- Na spodzie wycieraczki trzy kreski (złamana środkową kreska).
 - Biurko: Lorentz, Orval, Konsorcjum, strony Clary, kwit, fiolka
 - Podwójne dno szuflady: Instytut
-- Trzecia deska przy oknie: chusteczka
+- Środkowa z trzech desek przy oknie: chusteczka
+- Kwit przewozowy
 
 
 **Podpowiedzi: podwójne dno**
@@ -63,6 +64,13 @@ Teczka służbowa, brudnopis wsunięty za okładkę.
 ~~*Ręce trzymał na widoku.*~~
 *Strzeliłem.*
 
+##### Biurko: kwit transportowy
+>**Zlecenie przewozu, 15.III.1925**
+>Ładunek: 1 skrzynia, materiał medyczny, chłodzony
+>Odbiór: [[Kostica]]
+>Cel: centrala [[G.H.I.P]]
+>Termin: środa, 18.III, przed świtem
+>*Nie otwierać. N. Webb*
 
 ##### Biurko: [[Konsorcjum Przejścia]]
 Mały czarny notes, plamy po kawie.
@@ -98,7 +106,7 @@ Sygnet w aksamitnym woreczku i zaproszenie:
 *Szukać: dzienniki z podróży, notatki z wykopalisk, kwity celne. Kosztowności zostawiać.*
 - DM: szukają jaj [[Wężoludzie]], słowo "jajo" nie pada.
 
-##### Trzeci stopień: chusteczka
+##### Środkowa deska pod oknem: chusteczka
 Puszka po tytoniu, zapach ryb. Zakrwawiona chusteczka, w rogu pół litery haftu i brunatny odcisk palca. Ołówkiem zapisane:
 > *...czwartek, po zmroku*
 > *...nie przez frontowe*
