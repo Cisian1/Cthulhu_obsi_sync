@@ -61,5 +61,13 @@ Regularne figury tworzone przez drobinki materiału stałego (np. piasek, sól l
 **Luty 1878 r. – Rozdarcie Rzeczywistości** Kamerton jest niespokojny. Reaguje na samo Benford. Spacerując nocami z tym zimnym, drgającym w dłoni metalem, zauważyłem, że w pewnych miejscach miasta jego wibracja staje się brutalna, wręcz bolesna, a powietrze wokół gęstnieje. Przebadałem te obszary. Tkanka naszej przestrzeni jest tam nienaturalnie cienka, jak pękający lód na jeziorze. Nazwałem je wyrwami. To szczeliny, przez które przesącza się coś niewyobrażalnego. Mój artefakt nie tylko o nich wie – on z nimi rezonuje. Skoro udowodniłem wcześniej, że dźwięk potrafi fizycznie uformować materię na płytach Chladniego, to odpowiednio potężna wibracja mogłaby uśpić lub całkowicie zapieczętować te wyrwy, taką przynajmniej mam teorie. Muszę tylko nauczyć się ją kontrolować.
 	*Ujawnia odkrycie lokalnych "wyrw" w rzeczywistości na terenie Benford i teorię Powalla, że odpowiednia wibracja artefaktu może je trwale zapieczętować.*
 
+**Jesień 1879 r. – Cisza**
+Seanse znów przerywał mi ten sam trzask. Obrazy rwały się w połowie, jakby ktoś mówił przez moje własne zdania. Nie wina to kamertonu ani moich nerwów. Winne są te cienkie miejsca w mieście.
+Ostatnie z moich sześciu darów dla Benford stanęło we wtorek. Rada dziękowała mi za troskę o punktualność mieszkańców. Niech dziękują.
+Tej nocy trzaski ucichną. Po raz pierwszy usłyszałem całe zdanie. Nie było ludzkie.
+Muszą chodzić. Nie wolno im się spóźnić.
+	_Wyjaśnia, że zakłócenia w seansach ustały po postawieniu "darów", ale nie mówi wprost, czym one są._
+
 **Kwiecień 1878 r. – Północny Sygnał** Dłużej nie mogę badać tego tutaj. Skalibrowałem czułe kompasy i wahadła magnetyczne, by zmierzyć kierunek naprężeń przy każdej ze znalezionych wyrw. Przeprowadziłem triangulację. Wynik mnie przeraził. Wszystkie lokalne zakłócenia w Benford to tylko odległe echa potężnego uderzenia. Główny sygnał, nieskończenie silniejszy, bije z dalekiej północy, albo przynajmniej tamtej okolicy. Czasem wydobywają się nielogiczne wyniki, kompletnie przeciwne. Odrzucam się pewnie jakieś zakłócenia. Moja wizja była ostrzeżeniem, a może zaproszeniem. Tam, pod lodem Przylądka Farvel, leży miasto. Źródło tego wszystkiego lub przystanek. To przecież musi być połączone. Maszyna, którą tu zostawiam, jest zbyt słaba, by w pełni przetłumaczyć wibracje artefaktu. Wynająłem wzmocniony szkuner. Zabieram część sprzętu pomiarowego i ruszam w lody Grenlandii. Jeśli znajdę tam wiedzę, którą obiecał mi kamerton, wrócę i zamknę te szczeliny na zawsze.
 	*Zdradza, że triangulacja wskazała podziemia południowej Grenlandii jako prawdziwe źródło wszystkich anomalii, co zmusiło Powalla do zorganizowania tam ekspedycji.*
+

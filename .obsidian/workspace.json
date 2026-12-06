@@ -105,20 +105,6 @@
               "icon": "lucide-file",
               "title": "Pete Powall"
             }
-          },
-          {
-            "id": "c47c4d2017b508eb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Zagadki/Miejsce R'lyeh.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Miejsce R'lyeh"
-            }
           }
         ],
         "currentTab": 6
@@ -164,17 +150,31 @@
               "state": {
                 "file": "Invisible/Kręgosłup.canvas",
                 "viewState": {
-                  "x": 11126.750539230918,
-                  "y": -9145.61197426263,
+                  "x": 12445.887878470849,
+                  "y": -8848.27060648744,
                   "zoom": -0.3333333333333334
                 }
               },
               "icon": "lucide-layout-dashboard",
               "title": "Kręgosłup"
             }
+          },
+          {
+            "id": "200fa77506e306c6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Zagadki/Implozja w piwnicy.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Implozja w piwnicy"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -363,9 +363,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9a14e5a3c773c6cc",
+  "active": "200fa77506e306c6",
   "lastOpenFiles": [
     "Invisible/Kręgosłup.canvas",
+    "Zagadki/Cela nr4.md",
     "Postacie/Postacie poboczen/Pete Powall.md",
     "Zagadki/Miejsce R'lyeh.md",
     "Zagadki/Implozja w piwnicy.md",
@@ -391,7 +392,6 @@
     "Postacie/Postaci ważen/Daniel Harrison.md",
     "Postacie/Postacie poboczen/Mr. Elroy.md",
     "Postacie/Postacie poboczen/NPC/Woodrow Foster.md",
-    "Gropper sesja/James - Status.md",
     "Postacie/Postacie poboczen/NPC",
     "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_9.jpg",
     "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_8.jpg",
