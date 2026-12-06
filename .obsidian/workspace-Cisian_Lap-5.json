@@ -1,0 +1,371 @@
+{
+  "main": {
+    "id": "1a87f293bcba880b",
+    "type": "split",
+    "children": [
+      {
+        "id": "a7d0214693900265",
+        "type": "tabs",
+        "dimension": 47.023809523809526,
+        "children": [
+          {
+            "id": "253660cf2dc75bbd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Gropper sesja/Piotr (Pyotr Godzinsky )/Po_Początek 0.1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Po_Początek 0.1"
+            }
+          },
+          {
+            "id": "95df9d374ddf7328",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Postacie/Postacie poboczen/Squire Archer (uni).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Squire Archer (uni)"
+            }
+          },
+          {
+            "id": "44aec4542e9e1e3c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Gropper sesja/By date/16 marca 1925.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "16 marca 1925"
+            }
+          },
+          {
+            "id": "8965d08e9fd877b5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Gropper sesja/Piotr (Pyotr Godzinsky )/Po_Początek 0.1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Po_Początek 0.1"
+            }
+          },
+          {
+            "id": "25c281a526e353ff",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notatki z sesji/1Quest tracker.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1Quest tracker"
+            }
+          }
+        ],
+        "currentTab": 4
+      },
+      {
+        "id": "6952de52dd7fb857",
+        "type": "tabs",
+        "dimension": 52.976190476190474,
+        "children": [
+          {
+            "id": "1c71af82f6abd09d",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Invisible/Kręgosłup.canvas",
+                "viewState": {
+                  "x": 10258.020280639917,
+                  "y": -9375.063908203161,
+                  "zoom": -0.6666666666666683
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Kręgosłup"
+            }
+          },
+          {
+            "id": "2cf0ea863f2e47b3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Miejsca/Benford/1Benford.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1Benford"
+            }
+          },
+          {
+            "id": "9299df36c0c187f7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notatki z sesji/2026-11-14.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-11-14"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "986341a8c02024c3",
+    "type": "split",
+    "children": [
+      {
+        "id": "c4f0c982a2aa9b11",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c711c2ceee56a6f4",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Pliki"
+            }
+          },
+          {
+            "id": "c81860a8250ae13d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Wyszukiwarka"
+            }
+          },
+          {
+            "id": "2fcf4f9f4d5a43c1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Ulubione"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "bad646f90bb98bb4",
+    "type": "split",
+    "children": [
+      {
+        "id": "aa97323393cefb81",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d8b6c2a095ec8251",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Items/Zapominana wiedza.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Linki zwrotne"
+            }
+          },
+          {
+            "id": "12db2ebb122122ad",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Invisible/Kręgosłup.canvas",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Łącza wychodzące"
+            }
+          },
+          {
+            "id": "bd290161b7b714ce",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tagi"
+            }
+          },
+          {
+            "id": "fdac915ff11cfe58",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Invisible/Kręgosłup.canvas",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Konspekt"
+            }
+          },
+          {
+            "id": "70c48d6894ab25f7",
+            "type": "leaf",
+            "state": {
+              "type": "coc7-chase-view",
+              "state": {},
+              "icon": "footprints",
+              "title": "Pościg CoC7e"
+            }
+          },
+          {
+            "id": "cc300e820fb8a238",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "command-palette:Otwórz paletę poleceń": false,
+      "graph:Otwórz podgląd grafu": false,
+      "daily-notes:Otwórz dzisiejszy dziennik": false,
+      "switcher:Otwórz okno szybkiego wyboru": false,
+      "canvas:Stwórz nową tablicę": false,
+      "templates:Wstaw szablon": false,
+      "bases:Stwórz nową bazę danych": false,
+      "obsidian-leaflet-plugin:Open Leaflet Map": false,
+      "poscig-coc7e:Otwórz pościg CoC7e": false,
+      "karta-postaci-coc7e:Wstaw kartę postaci CoC7e": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "25c281a526e353ff",
+  "lastOpenFiles": [
+    "Notatki z sesji/2026-11-14.md",
+    "Notatki z sesji/1Quest tracker.md",
+    "Invisible/Kręgosłup.canvas",
+    "Gropper sesja/By date/16 marca 1925.md",
+    "DMscreen.md",
+    "Notatki z sesji/2026-11-07.md",
+    "Miejsca/Benford/1Benford.md",
+    "Gropper sesja/Piotr (Pyotr Godzinsky )/Po_Początek 0.1.md",
+    "Postacie/Postacie poboczen/Squire Archer (uni).md",
+    "Organizacje/G.H.I.P.md",
+    "Postacie/Postacie poboczen/Nick Webb.md",
+    "Items/Dziennik żony Piotra.md",
+    "Organizacje/Konsorcjum Przejścia.md",
+    "Gropper sesja/Patryk (Graham)/Pa_Początek 0.1.md",
+    "Potworności/Shagooth.md",
+    "Postacie/Postacie poboczen/Jonathan Argyle.md",
+    "Gropper sesja/Krzyź (Stan Jones Jr.)/K_Początek 0.1.md",
+    "Potworności/Yith.md",
+    "Gropper sesja/James - Status.md",
+    "Items/Splot Myśli.md",
+    "Postacie/Postacie poboczen/Willie Maiden.md",
+    "Notatki z sesji/2026-11-06.md",
+    "Zasady review/Walka - wykresy.md",
+    "Zasady review/Pościgi.md",
+    "Zasady review/Poczytalność.md",
+    "Zasady review/1920s - świat.md",
+    "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_9.jpg",
+    "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_8.jpg",
+    "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_7.jpg",
+    "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_6.jpg",
+    "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_5.jpg",
+    "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_2.jpg",
+    "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_4.jpg",
+    "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_3 1.jpg",
+    "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_3.jpg",
+    "Bez nazwy.canvas",
+    "Invisible/Connections.canvas",
+    "Invisible/Panele",
+    "Assets/Photos/33-albany-albany-a39ab3e4cca14e80.png",
+    "Postacie",
+    "Assets/Photos/mindtreee.jpg.opdownload",
+    "Notatki z sesji",
+    "Zasady review",
+    "Po_Początek 0.1.c1.canvas",
+    "Gropper sesja/Sny (sceny)/Droga poszukiwań Yith.canvas",
+    "Gropper sesja/Sny (sceny)/Bez nazwy.base",
+    "Gropper sesja/Sny (sceny)",
+    "Gropper sesja/Piotr (Pyotr Godzinsky )",
+    "Gropper sesja/Patryk (Graham)",
+    "Gropper sesja/Krzyź (Stan Jones Jr.)",
+    "Gracze/Piotr (Pyotr Godzinsky )/Intro_Po.canvas",
+    "Untitled.canvas",
+    "Gracze/Piotr/Po_Początek 0.1.c1.canvas",
+    "Test.canvas"
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-hp: 17
+hp: 18
 hp_max: 23
 poczytalnosc: 48
 poczytalnosc_max: 89

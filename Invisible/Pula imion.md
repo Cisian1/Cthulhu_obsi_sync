@@ -12,7 +12,7 @@
 - [ ] Adline Pandy
 - [ ] Reta Batt
 - [ ] Eloise Eade
-- [ ] Sallie Clark
+- [x] Sallie Clark
 - [ ] Sally McGhee
 - [ ] Angeline Remmington
 - [ ] Juanita Maynard

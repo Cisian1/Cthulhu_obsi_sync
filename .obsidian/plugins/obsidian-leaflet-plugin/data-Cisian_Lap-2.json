@@ -1,0 +1,626 @@
+{
+  "mapMarkers": [
+    {
+      "id": "Benfordmap",
+      "locked": true,
+      "lastAccessed": 1794685179807,
+      "markers": [
+        {
+          "id": "ID_d949681a5a09",
+          "type": "default",
+          "loc": [
+            4196,
+            6138
+          ],
+          "link": "Konsorcjum Przejścia",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": [
+            0.27389558232931727,
+            -0.28309270004048037
+          ],
+          "description": "The Crimson Window",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_caeb9b4a0bbb",
+          "type": "Mieszkanie",
+          "loc": [
+            3017.859375,
+            6378.34375
+          ],
+          "link": "Pa_Początek 0.1#**Może powrócić do mieszkania**",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Dom Grahana",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_d88968ea1ba8",
+          "type": "Mieszkanie",
+          "loc": [
+            4887.71875,
+            4228.6875
+          ],
+          "link": "Jonathan Argyle#Mieszka:",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Dom Jonathan Argyle",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_abf8c97a3988",
+          "type": "default",
+          "loc": [
+            5509.378291441161,
+            5449.00904999736
+          ],
+          "link": "Marshall College",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Uniwersytet\n",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_fbc83bd888a9",
+          "type": "default",
+          "loc": [
+            4081.221467226544,
+            4468.229847404707
+          ],
+          "link": "Benford General Hospital",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Szpital \nBenford General Hospital",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_5b095b89fa9b",
+          "type": "default",
+          "loc": [
+            4927.71875,
+            6305.03125
+          ],
+          "link": "Benford Medical Institute",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Instytut medyczny Benford",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_2919d88999d9",
+          "type": "default",
+          "loc": [
+            2860.9540366807714,
+            5871.814710973091
+          ],
+          "link": "Central Bedford Police Department",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": [
+            0.2620176131625654,
+            -0.1930207823964898
+          ],
+          "description": "Główny komisariat Benford",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_ab1b88ca198b",
+          "type": "Mieszkanie",
+          "loc": [
+            5028.943427798727,
+            3613.315651863258
+          ],
+          "link": "Dom Piotra",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": [
+            0.16123675376453628,
+            -0.33928912615023116
+          ],
+          "description": "Dom  Pyotr'a",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_5a9bba0a6979",
+          "type": "Mieszkanie",
+          "loc": [
+            4512,
+            5270.01746366299
+          ],
+          "link": "K_Początek 0.1#Opis mieszkania:",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": [
+            0.2351636529970098,
+            -0.3044123600053974
+          ],
+          "description": "Mieszkanie Stana Jonsa Jr.",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_4b28583baaba",
+          "type": "default",
+          "loc": [
+            5037.71875,
+            5293.3125
+          ],
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Piekarni Hilmana",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_3928c89ad9ca",
+          "type": "default",
+          "loc": [
+            5166,
+            4427.989762680317
+          ],
+          "link": "Beaverwyck park",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": [
+            0.19758990462652015,
+            -0.3485359600593712
+          ],
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_2bb80ac9d9c9",
+          "type": "Dzwonnica",
+          "loc": [
+            5209.653404565714,
+            3569.6518081249887
+          ],
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Dzwonnica #1",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_698a38595a1b",
+          "type": "Dzwonnica",
+          "loc": [
+            4052.8267105445216,
+            4200.391056943389
+          ],
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Dzwonnica #2",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_a869193bfae9",
+          "type": "Dzwonnica",
+          "loc": [
+            3276.4234648016923,
+            5756.025975553794
+          ],
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Dzwonnica #4",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_4acbb9e9bae8",
+          "type": "Dzwonnica",
+          "loc": [
+            4047.169856295029,
+            5560.864503946307
+          ],
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Dzwonnica #3",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_6a9bf92b49b8",
+          "type": "Dzwonnica",
+          "loc": [
+            4262.78125,
+            7847.125
+          ],
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Dzwonnica #5",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_68386bba4819",
+          "type": "default",
+          "loc": [
+            2883.78125,
+            6988.3125
+          ],
+          "link": "Instytut Odnowy Dziedzictwa",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Budynek",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_f82bdad9e81a",
+          "type": "default",
+          "loc": [
+            3454.6143736607023,
+            5682.310093615097
+          ],
+          "link": "St. Jude's Asylum",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "St. Jude's Asylum",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_59abaa9a2ab9",
+          "type": "Wyrwa ",
+          "loc": [
+            5977.5625,
+            5887
+          ],
+          "link": "Willie Maiden",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Wyrwa - miejsce zarażenia",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_8b480a4af82b",
+          "type": "Mieszkanie",
+          "loc": [
+            4457.78125,
+            2673
+          ],
+          "link": "Rodzina Lowther",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "Dawny dom Pete Powall",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_5b094bc8a928",
+          "type": "default",
+          "loc": [
+            3999.4843427387614,
+            6660.34392111297
+          ],
+          "link": "Stacja pociągowa",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_9a28dbbafb8b",
+          "type": "Mieszkanie",
+          "loc": [
+            4733.461181610398,
+            6885.961081444127
+          ],
+          "link": "Hotel melvina - The tiny rose",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_4829e958392b",
+          "type": "default",
+          "loc": [
+            2726.125,
+            6332.04703432117
+          ],
+          "link": "The Black Sieve",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_4b19fb8b9b68",
+          "type": "default",
+          "loc": [
+            4353.037733332036,
+            6915.550034809136
+          ],
+          "link": "The Nasty Clams",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_2b0a8a49b8a9",
+          "type": "default",
+          "loc": [
+            3077.4171000715032,
+            5965.340267470071
+          ],
+          "link": "Kostica",
+          "layer": "%5B%5B33-albany-albany-a39ab3e4cca14e80.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "\n",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        }
+      ],
+      "overlays": [],
+      "shapes": [
+        {
+          "type": "polygon",
+          "color": "#ff0000",
+          "vertices": [
+            {
+              "lat": 248.90158697766475,
+              "lng": 6324.363050932481,
+              "id": "ID_c8393a086b08",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 248.90158697766475,
+              "lng": 6324.363050932481,
+              "id": "ID_fb59294b1b58",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 243.24473272817238,
+              "lng": 6324.363050932481,
+              "id": "ID_c93af8b9ea2b",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 243.24473272817238,
+              "lng": 6318.70619668299,
+              "id": "ID_8b0b5a38ea48",
+              "targets": {
+                "vertexIds": []
+              }
+            }
+          ]
+        }
+      ],
+      "files": []
+    }
+  ],
+  "defaultMarker": {
+    "type": "default",
+    "iconName": "map-pin",
+    "color": "#42f2ff",
+    "transform": {
+      "size": 6,
+      "x": 0,
+      "y": -2
+    },
+    "isImage": false
+  },
+  "markerIcons": [
+    {
+      "type": "Mieszkanie",
+      "iconName": "home",
+      "color": "#d296ee",
+      "alpha": 1,
+      "layer": false,
+      "transform": {
+        "size": 6,
+        "x": 0,
+        "y": -2
+      },
+      "isImage": false,
+      "tags": [],
+      "minZoom": null,
+      "maxZoom": null
+    },
+    {
+      "type": "Dzwonnica",
+      "iconName": "map-marker-alt",
+      "color": "#8c75ff",
+      "alpha": 1,
+      "layer": true,
+      "transform": {
+        "size": 6,
+        "x": 0,
+        "y": -2
+      },
+      "isImage": false,
+      "tags": [],
+      "minZoom": null,
+      "maxZoom": null
+    },
+    {
+      "type": "Wyrwa ",
+      "iconName": "ban",
+      "color": "#9ac304",
+      "alpha": 1,
+      "layer": false,
+      "transform": {
+        "size": 6,
+        "x": 0,
+        "y": -2
+      },
+      "isImage": false,
+      "tags": [],
+      "minZoom": null,
+      "maxZoom": null
+    }
+  ],
+  "color": "#dddddd",
+  "lat": 39.983334,
+  "long": -82.98333,
+  "notePreview": true,
+  "layerMarkers": true,
+  "previousVersion": "6.0.5",
+  "version": {
+    "major": 6,
+    "minor": 0,
+    "patch": 5
+  },
+  "warnedAboutMapMarker": false,
+  "copyOnClick": false,
+  "displayMarkerTooltips": "hover",
+  "displayOverlayTooltips": true,
+  "configDirectory": null,
+  "mapViewEnabled": true,
+  "mapViewParameters": {
+    "darkMode": "false",
+    "defaultZoom": -1.5,
+    "distanceMultiplier": 1,
+    "drawColor": "#3388ff",
+    "geojson": [],
+    "geojsonColor": "#3388ff",
+    "gpx": [],
+    "gpxColor": "#3388ff",
+    "height": "850px",
+    "image": "[[33-albany-albany-a39ab3e4cca14e80.png]]",
+    "imageOverlay": [],
+    "isMapView": false,
+    "layers": [
+      "[[33-albany-albany-a39ab3e4cca14e80.png]]"
+    ],
+    "linksFrom": [],
+    "linksTo": [],
+    "marker": [
+      "default,3093.901526907915,6104.71800702641,,,,"
+    ],
+    "commandMarker": [],
+    "markerFile": [],
+    "markerFolder": [],
+    "markerTag": [],
+    "maxZoom": 0,
+    "minZoom": -2.5,
+    "osmLayer": true,
+    "overlay": [],
+    "overlayColor": "blue",
+    "scale": 0.0010416666666666667,
+    "showAllMarkers": false,
+    "tileServer": [],
+    "verbose": false,
+    "zoomDelta": 0.5,
+    "zoomFeatures": false,
+    "id": "Benfordmap",
+    "bounds": [
+      [
+        0,
+        0
+      ],
+      [
+        7411,
+        11205
+      ]
+    ],
+    "width": "95%",
+    "lat": 3705.5,
+    "long": 5602.5,
+    "unit": "km",
+    "recenter": false,
+    "darkmode": false,
+    "filterTag": []
+  },
+  "enableDraw": true,
+  "defaultUnitType": "metric",
+  "defaultTile": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
+  "defaultTileDark": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
+  "defaultAttribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors &copy; <a href=\"https://carto.com/attributions\">CARTO</a>",
+  "defaultTileSubdomains": "a,b,c,d"
+}

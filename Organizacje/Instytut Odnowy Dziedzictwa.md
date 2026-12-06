@@ -1,6 +1,5 @@
 **Status ogólny:** Świeżo przybyli z Niemiec. Mają plany i wiedzę, ale brakuje im jeszcze infrastruktury, lokalnych układów i stabilności. 
 #### Budowa Stowarzyszenia
-
 - **Oficjalny front:** Elitarny klub dyskusyjny i towarzystwo naukowe. Organizują zamknięte rauty, palą cygara i dyskutują o "kierunkach ewolucji" oraz "prawdziwym potencjale człowieka".
     
 - **Wewnętrzny krąg (Sekta):** Najbardziej użyteczni obywatele (politycy, bankierzy, dziennikarze) są wprowadzani głębiej. Wężoludzie stosują delikatną hipnozę, obietnice długowieczności i psychologiczną manipulację. Tworzą oddanych fanatyków, którzy ślepo wykonują ich rozkazy, wierząc, że służą "wyższej ewolucji".
@@ -8,13 +7,11 @@
 - **Symbolika:** Członkowie noszą dyskretny sygnet lub spinkę, rozpoznając się nawzajem.
 
 #### Polowanie na Jaja 
-
 - **Węszenie rękami ludzi:** Wężoludzie nie brudzą sobie rąk. To zrekrutowani do kultu obywatele wypytują na salonach o dziwne artefakty, sprawdzają archiwa celne i inwigilują lokalnych naukowców.
     
 - **Seria "Pustych Włamań":** W mieście dochodzi do włamań do domów kolekcjonerów antyków i profesorów. Znikają tylko stare dzienniki z podróży, notatki o wykopaliskach, a biżuteria i pieniądze zostają nietknięte.
 
 #### Metody werbunku: „Krople Odnowy”
-
 Wężoludzie nie polegają tylko na ładnych słowach, by kontrolować elity Benford. Używają swojej wiedzy chemicznej.
 **Wygląd:** Mętny filetowy płyn często w aksamitnym etui
 

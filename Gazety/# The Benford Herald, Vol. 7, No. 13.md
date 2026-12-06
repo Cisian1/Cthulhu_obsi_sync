@@ -37,12 +37,16 @@ tygodnia część magazynów zostanie bez dozoru.
 Wczoraj do biblioteki miejskiej weszła koza i zjadła część
 działu poezji. Bibliotekarka nie zgłasza większych strat.
 
+
+#### Kostica po walce z ciemniakiem
+*Jakby przeszła tędy kula wyburzeniowa. W ścianie zieje dziura wielkości drzwi, a jej brzegi są wgniecione na zewnątrz. Stropy pękły i wiszą na zbrojeniu, pod nimi stos cegieł, szkła i połamanych szafek. Stół sekcyjny jest zgnieciony w kawałek metalu, a z kruszyn sypie się pył z czarną mazią. Wszędzie wokół głębokie bruzdy po pazurach. Prosta droga zniszczeń wiedzie przez trzy pomieszczenia i kończy się w murze.*
+
 ---
 ## Ogłoszenia
 - **Dzień św. Patryka.** Wieczorem pochód i potańcówka.
 - **Instytut Odnowy Dziedzictwa** zaprasza ambitnych młodych
   ludzi na wieczór dyskusyjny. Wstęp za zaproszeniem.
-- - **Zaginęła papuga.** Zielona, mówi trzy słowa, dwóch nie
+- **Zaginęła papuga.** Zielona, mówi trzy słowa, dwóch nie
   należy powtarzać przy dzieciach.
 - **Pan, który wziął w The Nasty Clams cudzy kapelusz**,
   proszony jest o zwrot. Swój może odebrać w każdej chwili,

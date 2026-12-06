@@ -37,10 +37,9 @@ Koperta bez nadawcy, gruby prywatny papier, czytana wiele razy.
 >*Drogi Nicku,*
 *dobra robota z okazem. Niech centrala się nim cieszy, to ich zabawka. Mnie interesuje to, nad czym po nocach siedzi Norton, skoro masz go jako podejrzany. Kiedy to zdobędziesz, ma trafić wyłącznie do mnie. O tym zarząd nie musi wiedzieć. Uważaj na agenta Moosa, wyssałem go tam, sprawdzimy czy jest godny zaufania *
 >
-*Spal po przeczytaniu.*
 *C.L.*
 >
-*P.S. Odbierz od Doktora moją przesyłkę. Zostały mi krople na trzy wieczory i nie zamierzam ich odstaiwać.*
+*P.S. Odbierz od Doktora moją przesyłkę. Zostały mi krople na trzy wieczory i nie zamierzam ich odstawiać.*
 
 ##### Biurko: [[Orval Hegan]]
 Teczka służbowa, brudnopis wsunięty za okładkę.
@@ -65,11 +64,11 @@ Teczka służbowa, brudnopis wsunięty za okładkę.
 *Strzeliłem.*
 
 ##### Biurko: kwit transportowy
->**Zlecenie przewozu, 15.III.1925**
+>**Zlecenie przewozu, 14.III.1925**
 >Ładunek: 1 skrzynia, materiał medyczny, chłodzony
 >Odbiór: [[Kostica]]
 >Cel: centrala [[G.H.I.P]]
->Termin: środa, 18.III, przed świtem
+>Termin: środa, 17.III, przed świtem
 >*Nie otwierać. N. Webb*
 
 ##### Biurko: [[Konsorcjum Przejścia]]

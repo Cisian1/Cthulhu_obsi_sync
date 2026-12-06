@@ -1,5 +1,6 @@
 Student [[Marshall College]], oraz pomocnik [[Prof. Hubert Norton (uni)]] w jego badaniach.
 Należy do kółka malarskiego
+**Wygląd**: roztrzepany 
 ### Przemiana w potwora
 #date 2 luty 1925r. odczuł straszliwy koszmar który zaprowadził go do najbliżej otwartej wyrwy, gdzie przeszedł przemianę i zamienił się w ciemnego-potwora. Zmienia się w niego w niewyjaśnionych momentach w czasie.
 

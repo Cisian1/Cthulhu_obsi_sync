@@ -39,7 +39,7 @@ Rozrzucone po świecie grupki Yithian, których wspomnienia kruszeją wraz ze ś
   },
   "mov": 10,
   "luck": 0,
-  "hpManual": null,
+  "hpManual": 63,
   "mpManual": null,
   "buildManual": 9,
   "dbManual": "+8D6",
@@ -69,3 +69,4 @@ Rozrzucone po świecie grupki Yithian, których wspomnienia kruszeją wraz ze ś
   }
 }
 ```
+-40
