@@ -11,4 +11,19 @@ Zapada w **pierwszy** sen, gdzie dostaje on wizje/ sceny z perspektywy *Nathanie
 	- Na drzewie gałęzi obok definitywnie coś jest, a samo drzewo zaczyna skraplać się czarą mazią.
 	- Obraz w końcu jest wyraźny pokazuje jakąś czarną fortecę. A osoba siedząca obok wydaje się wyglądać jak jakiś szkielet owinięty w trochę papieru.
 
-#### Wizje Grahama: co zrobił w noc kradzieży
+#### Wizja Grahama: po drugiej stronie lustra przez [[Daniel Harrison]]
+Jest zimno i cicho. Stoisz przy porozbijanej szybie. Po drugiej stronie widzisz gabinet,
+stosy papierów i mężczyznę w ubraniu ogrodnika. Dopiero po chwili
+rozumiesz, że to ty.
+
+Podnosisz tamten przedmiot do oka. Walisz w szybę, żeby go powstrzymać,
+ale po drugiej stronie słychać tylko ciche stukanie. Krzyczysz:
+"Graham, nie patrz!". Z ust nie wychodzi żaden dźwięk.
+
+Miedź zaczyna się składać, ogniwo po ogniwie, jak luneta. Tylko że
+nie w twojej dłoni. W twoim oku. Aż nie zostaje nic.
+
+Mężczyzna powoli odwraca głowę do lustra. Patrzy prosto na ciebie.
+Teraz cię widzi.
+
+Budzisz się. W dłoni nic nie ma, a prawe oko piecze.
