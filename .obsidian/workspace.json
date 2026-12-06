@@ -84,12 +84,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Gropper sesja/Patryk (Graham)/Wizje.md",
+                "file": "Organizacje/Konsorcjum Przejścia.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Wizje"
+              "title": "Konsorcjum Przejścia"
             }
           }
         ],
@@ -122,8 +122,8 @@
               "state": {
                 "file": "Invisible/Kręgosłup.canvas",
                 "viewState": {
-                  "x": 12445.887878470849,
-                  "y": -8848.27060648744,
+                  "x": 10290.16296210072,
+                  "y": -9077.57623756831,
                   "zoom": -0.3333333333333334
                 }
               },
@@ -335,15 +335,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "90ed30978279dba7",
+  "active": "9ca69678d1f2e734",
   "lastOpenFiles": [
-    "Notatki z sesji/2026-11-14.md",
-    "DMscreen.md",
+    "Organizacje/Konsorcjum Przejścia.md",
     "Gropper sesja/Patryk (Graham)/Wizje.md",
+    "DMscreen.md",
+    "Invisible/Kręgosłup.canvas",
+    "Miejsca/Benford/1Benford.md",
+    "Notatki z sesji/2026-11-14.md",
     "Gropper sesja/By date/16 marca 1925.md",
     "Gropper sesja/Sny (sceny)/Sny pomysły.md",
     "Zagadki/Implozja w piwnicy.md",
-    "Invisible/Kręgosłup.canvas",
     "Zagadki/Cela nr4.md",
     "Postacie/Postacie poboczen/Pete Powall.md",
     "Zagadki/Miejsce R'lyeh.md",
@@ -356,7 +358,6 @@
     "Organizacje/G.H.I.P.md",
     "Postacie/Postacie poboczen/Nick Webb.md",
     "Gropper sesja/By date/19 marca 1925.md",
-    "Miejsca/Benford/1Benford.md",
     "Organizacje/Instytut Odnowy Dziedzictwa.md",
     "Raport o Orvalu - brudnopis.md",
     "Raport o Orvalu - oficjalny.md",
@@ -364,7 +365,6 @@
     "Gropper sesja/Sny (sceny)/Droga poszukiwań Yith.canvas",
     "Potworności/Nyarlathotep.md",
     "Postacie/Postaci ważen/Daniel Harrison.md",
-    "Postacie/Postacie poboczen/Mr. Elroy.md",
     "Postacie/Postacie poboczen/NPC",
     "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_9.jpg",
     "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_8.jpg",

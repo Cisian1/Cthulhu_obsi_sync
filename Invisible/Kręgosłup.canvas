@@ -43,8 +43,6 @@
 		{"id":"059b40386172694f","type":"text","text":"Można zauważyć, że woda wymyła sadzę i kryją się pod nią jakieś bohomazy: [[Cela nr4]]. \n\nBohomazy to również rozmaite obrazy z przyszłości, ale jest jeden pokazujący dom nad którym są fale (radiowe) a ktoś wychodzi z domu. Jest tam zdjęcie okazujące tajne przejście unosząc pierwszy schodki do góry\n\nZagadka: [[Cela nr4]]","x":10821,"y":-8760,"width":429,"height":260},
 		{"id":"0724efddfacf2eb3","type":"text","text":"Izolatka nr.4 jest cała zwęglona po wybuchu, wyraźnym wydaje się cześć obrysu osoby  ","x":11000,"y":-8955,"width":250,"height":115},
 		{"id":"c7abe8532acbc6f5","type":"text","text":"Kieruje ich to do Szpitala [[Benford General Hospital]] starego oddziału psychiatrycznego","x":11000,"y":-9164,"width":250,"height":164},
-		{"id":"40d91c3ca461cf4d","type":"text","text":"Podczas tego czytania atakuje was Shagooth, Melvin wie jak są potężne poza tym zauważacie wiele martwych ciał wiec trzeba ukrywać się z Stanem albo uciekać kiedy on będzie czytał","x":9755,"y":-9016,"width":531,"height":96},
-		{"id":"2f2ba9c26135b757","type":"text","text":"Czytanie uaktywnia jakiś beacon który przywołuje potwora","x":9896,"y":-8820,"width":250,"height":100},
 		{"id":"6d34194df1f4f873","type":"text","text":" [[Nick Webb]] broni ciało  [[Clara Godzinsky - Żona Piotra]] do momentu jego wysłania do centrali","x":9755,"y":-9244,"width":250,"height":124},
 		{"id":"995db01bc2cc14b7","type":"text","text":"Odczytanie ciała (potrwa chwilę, jest znacznie bardziej zaawansowane niż u [[Orval Hegan]])","x":10044,"y":-9244,"width":242,"height":124},
 		{"id":"c79ceafc36526dbb","type":"text","text":"Słowa odczytane zależne są od ilości sukcesów w czasie:\n1. **Tylko trochę:** _\"Spopielone naczynie... stół sekcyjny Męża.\"_ (Wiedzą, że muszą szukać spalonych zwłok w papierach Piotra)\n2. _\"...w Domu Odrzuconych Umysłów.\"_ (Wiedzą, że to był pacjent szpitala psychiatrycznego).\n3. _\"...w zgliszczach zachodniego skrzydła.\"_ (Znają konkretny, spalony oddział)\n4. _\"...cela nr 4 skrywa wypalone liczby i niewidzialną falę.\"_ (Mają podany na tacy dokładny cel i wiedzą, że szukają częstotliwości radiowej)","x":10420,"y":-9274,"width":446,"height":384},
@@ -392,7 +390,19 @@
 		{"id":"586d2c92b1de94b7","type":"text","text":"Powstanie [[G.H.I.P]] i zaprzysiężenie [[Chuck Lorentz]] jako dyrektora ","x":170,"y":-8450,"width":250,"height":110},
 		{"id":"c6189c96e6b42c6d","type":"text","text":"Epilog","x":-100,"y":-8258,"width":250,"height":60},
 		{"id":"6a7fda2a0b025ef3","type":"text","text":"Otworzenie wyrw","x":-245,"y":-8620,"width":250,"height":60},
-		{"id":"46b69d21dc89a561","type":"text","text":"Zostaje zabezpieczona przez [[G.H.I.P]]","x":500,"y":-8540,"width":250,"height":60}
+		{"id":"46b69d21dc89a561","type":"text","text":"Zostaje zabezpieczona przez [[G.H.I.P]]","x":500,"y":-8540,"width":250,"height":60},
+		{"id":"40d91c3ca461cf4d","type":"text","text":"Podczas tego czytania atakuje was Shagooth, Melvin wie jak są potężne poza tym zauważacie wiele martwych ciał wiec trzeba ukrywać się z Stanem albo uciekać kiedy on będzie czytał","x":9740,"y":-8678,"width":531,"height":96},
+		{"id":"2f2ba9c26135b757","type":"text","text":"Czytanie uaktywnia jakiś beacon który przywołuje potwora","x":9881,"y":-8482,"width":250,"height":100},
+		{
+			"id":"0ce17cab89d13a30",
+			"type":"text",
+			"text":"Dotniecie ciała przez [[Pyotr - Status|Pyotra]]pozwala uszyszzyć mu bicie serca, kiedy to [[Graham - Status|Graham]] widzi intesywe mruganie żony w rytm morsa SOS",
+			"styleAttributes":{},
+			"x":9746,
+			"y":-9000,
+			"width":260,
+			"height":160
+		}
 	],
 	"edges":[
 		{"id":"c5c4b09aa78c8e17","fromNode":"932e5fdd84b29926","fromSide":"right","toNode":"e08bd63a1e0ee8e4","toSide":"left","color":"1","label":"Działania NPC"},
@@ -674,7 +684,7 @@
 		{"id":"282b08efae84b036","fromNode":"c79ceafc36526dbb","fromSide":"right","toNode":"c7abe8532acbc6f5","toSide":"left"},
 		{"id":"db265a3d623c48a2","fromNode":"c7abe8532acbc6f5","fromSide":"bottom","toNode":"0724efddfacf2eb3","toSide":"top"},
 		{"id":"6fc019c8e178ce2c","fromNode":"0724efddfacf2eb3","fromSide":"bottom","toNode":"059b40386172694f","toSide":"top","toEnd":"none"},
-		{"id":"74fa4ae110520cdc","toFloating":false,"fromNode":"059b40386172694f","fromSide":"right","toNode":"d0b4f74690de3b1f","toSide":"left"},
+		{"id":"74fa4ae110520cdc","toFloating":false,"fromFloating":false,"fromNode":"059b40386172694f","fromSide":"right","toNode":"d0b4f74690de3b1f","toSide":"left"},
 		{"id":"add83f174afffea6","fromNode":"c7abe8532acbc6f5","fromSide":"right","toNode":"d0b4f74690de3b1f","toSide":"left"},
 		{"id":"342adb3c697d2d86","fromNode":"e74fab2c49d3320d","fromSide":"bottom","toNode":"a7833f92221ffa1f","toSide":"top"},
 		{"id":"429e9e5f96823370","fromNode":"aa0c4134e040e333","fromSide":"left","toNode":"a7833f92221ffa1f","toSide":"right","label":"cześć z artefaktem"},
@@ -773,6 +783,15 @@
 			"fromNode":"3d961c42f6cb46ce",
 			"fromSide":"left",
 			"toNode":"5bf8efdf892b15c1",
+			"toSide":"top"
+		},
+		{
+			"id":"86a51ace5fe7383f",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"995db01bc2cc14b7",
+			"fromSide":"bottom",
+			"toNode":"0ce17cab89d13a30",
 			"toSide":"top"
 		}
 	],

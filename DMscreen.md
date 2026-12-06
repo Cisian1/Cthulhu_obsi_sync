@@ -6,7 +6,7 @@ scale_pixels_range: 1
 czas_gry: NaN:NaN
 obsidianUIMode: preview
 ---
-## Przewodnik Bedford
+t## Przewodnik Bedford
 
 | ![[Obrazek_Benford.png\|hsmall+wsmall+center]] | ![[mindtreee.jpg\|hsmall+wsmall+center]] |
 | ---------------------------------------------- | ---------------------------------------- |

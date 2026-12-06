@@ -46,3 +46,22 @@ Od tego momentu stali się **zakulisową organizacją**, która rozpoczęła:
     
 
 > Profesorowie badają rzeczy „zbyt czyste”, zbyt idealne — i nikt nie zadaje pytań, bo granty są wysokie.  
+
+#### Stan: przypomina sobie tekst
+
+**Wyzwalacz:**  widok **pieczęci ze spiralnym okiem**.
+
+To tłumaczyłeś dla nich. Nie pamiętasz całości, wracają tylko
+zdania, nad którymi siedziałeś najdłużej:
+
+> *...gdy bóg zamykał powieki, zostawił jedną otwartą...*
+> *...Oko Śniącego Kręgu...*
+> *...kto raz w nie spojrzy, ten je niesie...*
+
+Pamiętasz też swój dopisek na marginesie: "przenośnia?".
+
+#### Reakcja Grahama
+*Gdy usłyszy nazwę. Podać mu na kartce, bez komentarza.*
+
+Prawe oko zaczyna piec. Przez chwilę słyszysz ciche stukanie
+w szkło, choć nikt nie dotyka okna.
