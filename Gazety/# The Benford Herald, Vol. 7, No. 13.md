@@ -23,8 +23,33 @@ gubernatora.
 **Ziemia drży w Azji.** Sejsmografy zanotowały silny wstrząs,
 prawdopodobnie w Chinach. Szczegółów brak.
 
+## Morskie ryby w rzece
+Wędkarz spod mostu wyłowił rybę, jakiej nie widział nikt
+w okolicy. Zdaniem handlarza z targu to gatunek głębinowy.
+Wędkarz zamierza ją mimo wszystko zjeść.
+
+## Stróże nie chcą nocy w dokach
+Trzech stróżów porzuciło pracę, a pozostali żądają podwyżki.
+Skarżą się na zapach soli i pukanie od strony wody. Do końca
+tygodnia część magazynów zostanie bez dozoru.
+
+## Koza w czytelni
+Wczoraj do biblioteki miejskiej weszła koza i zjadła część
+działu poezji. Bibliotekarka nie zgłasza większych strat.
+
 ---
 ## Ogłoszenia
 - **Dzień św. Patryka.** Wieczorem pochód i potańcówka.
 - **Instytut Odnowy Dziedzictwa** zaprasza ambitnych młodych
   ludzi na wieczór dyskusyjny. Wstęp za zaproszeniem.
+- - **Zaginęła papuga.** Zielona, mówi trzy słowa, dwóch nie
+  należy powtarzać przy dzieciach.
+- **Pan, który wziął w The Nasty Clams cudzy kapelusz**,
+  proszony jest o zwrot. Swój może odebrać w każdej chwili,
+  nikt go nie chce.
+- **Eliksir profesora Bumble’a** na porost włosów. Działa!
+  Zwrotów nie przyjmujemy, reklamacji od łysych również.
+- **Sprzedam trumnę**, prawie nieużywaną. Powód sprzedaży:
+  wujek wyzdrowiał.
+- **Redakcja prosi pana Johna Titora**, autora nadsyłanych
+  artykułów, o kontakt. 
