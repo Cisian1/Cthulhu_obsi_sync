@@ -77,9 +77,23 @@
               "icon": "lucide-file",
               "title": "16 marca 1925"
             }
+          },
+          {
+            "id": "90ed30978279dba7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Gropper sesja/Patryk (Graham)/Wizje.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Wizje"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       },
       {
         "id": "6952de52dd7fb857",
@@ -101,20 +115,6 @@
             }
           },
           {
-            "id": "9299df36c0c187f7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Notatki z sesji/2026-11-14.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026-11-14"
-            }
-          },
-          {
             "id": "b9f62f0379b08c69",
             "type": "leaf",
             "state": {
@@ -130,9 +130,23 @@
               "icon": "lucide-layout-dashboard",
               "title": "Kręgosłup"
             }
+          },
+          {
+            "id": "9ca69678d1f2e734",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notatki z sesji/2026-11-14.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-11-14"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -321,10 +335,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9299df36c0c187f7",
+  "active": "90ed30978279dba7",
   "lastOpenFiles": [
-    "Gropper sesja/By date/16 marca 1925.md",
     "Notatki z sesji/2026-11-14.md",
+    "DMscreen.md",
+    "Gropper sesja/Patryk (Graham)/Wizje.md",
+    "Gropper sesja/By date/16 marca 1925.md",
+    "Gropper sesja/Sny (sceny)/Sny pomysły.md",
     "Zagadki/Implozja w piwnicy.md",
     "Invisible/Kręgosłup.canvas",
     "Zagadki/Cela nr4.md",
@@ -340,7 +357,6 @@
     "Postacie/Postacie poboczen/Nick Webb.md",
     "Gropper sesja/By date/19 marca 1925.md",
     "Miejsca/Benford/1Benford.md",
-    "DMscreen.md",
     "Organizacje/Instytut Odnowy Dziedzictwa.md",
     "Raport o Orvalu - brudnopis.md",
     "Raport o Orvalu - oficjalny.md",
@@ -349,7 +365,6 @@
     "Potworności/Nyarlathotep.md",
     "Postacie/Postaci ważen/Daniel Harrison.md",
     "Postacie/Postacie poboczen/Mr. Elroy.md",
-    "Postacie/Postacie poboczen/NPC/Woodrow Foster.md",
     "Postacie/Postacie poboczen/NPC",
     "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_9.jpg",
     "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_8.jpg",

@@ -10,3 +10,5 @@ Zapada w **pierwszy** sen, gdzie dostaje on wizje/ sceny z perspektywy *Nathanie
 	- Zauważasz, że trawa wokół jest obumarta, a obraz jest cały rozmazany zamiast wyraźny.
 	- Na drzewie gałęzi obok definitywnie coś jest, a samo drzewo zaczyna skraplać się czarą mazią.
 	- Obraz w końcu jest wyraźny pokazuje jakąś czarną fortecę. A osoba siedząca obok wydaje się wyglądać jak jakiś szkielet owinięty w trochę papieru.
+
+#### Wizje Grahama: co zrobił w noc kradzieży
