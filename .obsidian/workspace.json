@@ -70,12 +70,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Gropper sesja/By date/16 marca 1925.md",
+                "file": "Gazety/# The Benford Herald, Vol. 7, No. 13.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "16 marca 1925"
+              "title": "# The Benford Herald, Vol. 7, No. 13"
             }
           }
         ],
@@ -166,7 +166,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#date",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -321,10 +321,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2e37e202c71386e8",
+  "active": "c711c2ceee56a6f4",
   "lastOpenFiles": [
-    "Notatki z sesji/2026-11-14.md",
+    "Gazety/The Benford Herald, Vol. 7 , No. 11.md",
+    "Gazety/# The Benford Herald, Vol. 7, No. 13.md",
     "Gropper sesja/By date/16 marca 1925.md",
+    "Notatki z sesji/2026-11-14.md",
     "Organizacje/Konsorcjum Przejścia.md",
     "Items/Śnienie Zmarłego Boga.md",
     "DMscreen.md",
@@ -348,9 +350,7 @@
     "Organizacje/Instytut Odnowy Dziedzictwa.md",
     "Raport o Orvalu - brudnopis.md",
     "Raport o Orvalu - oficjalny.md",
-    "Lista profesorów Nicka.md",
     "Gropper sesja/Sny (sceny)/Droga poszukiwań Yith.canvas",
-    "Potworności/Nyarlathotep.md",
     "Postacie/Postacie poboczen/NPC",
     "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_9.jpg",
     "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_8.jpg",
