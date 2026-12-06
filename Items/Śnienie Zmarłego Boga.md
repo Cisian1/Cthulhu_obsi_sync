@@ -12,29 +12,34 @@
 - Obecnie w posiadaniu pełnego egzemplarza - [[Konsorcjum Przejścia]]
 
 ### Treść:
-Dużą część tekstu byłą tłumaczona przez [[K_Początek 0.1|Stan'a]], który posiada (lub posiadał) w swoim biurku bardzo dużą wiedzę na temat tłumaczenia tego tekstu/ języka.
+Dużą część tekstu była tłumaczona przez [[K_Początek 0.1|Stan'a]], który posiada (lub posiadał) w swoim biurku bardzo dużą wiedzę na temat tłumaczenia tego tekstu/ języka.
+
 #### CZĘŚĆ I – _Sen jako fundament świata_ (tą część pamięta - oddał ją [[Konsorcjum Przejścia]])
 
 - Opisuje rzeczywistość jako zjawisko wtórne wobec snu: _„Zanim istniało światło, istniał sen, który wiedział, że nadejdzie.”_
 - Tłumaczy, że Cthulhu nie tylko śni, ale **jest snem**, który się zmaterializował.
 - Zawiera geometryczne diagramy i język **nie do końca zrozumiały** – tekst przypomina poezję, ale jest też przerażająco logiczny.
+
 #### CZĘŚĆ II – _Czas umierania boga_ (tę część przetłumaczył, ale nie oddał)
 
 - Tu opisana jest **śmierć Cthulhu** – czyli jego zapadnięcie w sen i wygnanie do R’lyeh.
 - Opis kataklizmów: rozwarstwienia rzeczywistości, deszcz ognia, zamarzające słońce, wycie, którego nie było słychać, ale z którego rodziły się języki.
-- Zbieżność z obecnymi wydarzeniami jest **uderzająca** – nie tylko w skali, ale w detalach 
+- Zbieżność z obecnymi wydarzeniami jest **uderzająca** – nie tylko w skali, ale w detalach.
+- _„Nie umarł ten, kto śni. A dom jego czeka, aż śniących będzie dość.”_
+
 #### CZĘŚĆ III – _Ocaleni przez sen_ (kończył tłumaczenie rytuału)
 
 - Fragment mówi o **„Wybranych, którzy nie chcieli umrzeć, lecz przeszli”**.
-- Opisuje **świat snów jako miejsce zbyt prawdziwe dla śmiertelnego umysłu**.
+- Opisuje **Wielki Sen** – miejsce zbyt prawdziwe dla śmiertelnego umysłu, gdzie „nie ma końca, bo nic się jeszcze nie zaczęło”.
+- _„Tam cisza jest głęboka, a ten, kto zejdzie, nie będzie już śnił sam.”_
 - Info. o [[Oko Śniącego Kręgu]], który pozwala przejść przez „sześć warstw jawy” do „bramy złotej ciszy”.
 - Przeprowadzanie rytuału - *(nie dokończone tłumaczenie)*
-### Rytuał "czas się odwróci":
-To **rytuał synchronizacyjny**, który ma doprowadzić do **przejścia przez barierę między światem jawy a Światem Snów**. Jest to nie tylko fizyczne „przeniesienie się”, ale **odwrócenie ciągu przyczynowo skutkowego**, które pozwala wybranym wyjść poza czas.
 
+### Rytuał "czas się odwróci":
+To **rytuał synchronizacyjny**, który ma doprowadzić do **przejścia przez barierę między jawą a Wielkim Snem**. Jest to nie tylko fizyczne „przeniesienie się”, ale **odwrócenie ciągu przyczynowo skutkowego**, które pozwala wybranym wyjść poza czas.
 
 Bogacze wierzą, że odprawienie rytuału pozwoli im:
-- przenieść swoje umysły (lub całą świadomość) do Świata Snów,
+- przenieść swoje umysły (lub całą świadomość) do Wielkiego Snu,
 - uniknąć skutków przebudzenia Cthulhu,
 - "wślizgnąć się" w moment, gdy jeszcze nie było końca – zatrzymać się „na chwilę przed” katastrofą.
 
@@ -51,10 +56,15 @@ Bogacze wierzą, że odprawienie rytuału pozwoli im:
 
 **FAZA 3: SZEŚĆ WARSTW (Kulminacja i Ból)**
 - **Działanie:** Wszyscy uczestnicy muszą wpatrywać się bezpośrednio w Oko.
-- **Efekt:** Skrajny ból głowy. Uczestnicy fizycznie czują, jak wyrywa ich z tego wymiaru. Z nosów/uszu Kultywatora leci krew.
+- **Efekt:** Skrajny ból głowy i ucisk w uszach, jak przy zanurzaniu. Uczestnicy fizycznie czują, jak wyrywa ich z tego wymiaru. Z nosów/uszu Kultywatora leci krew.
 - **Słowo klucz:** Kultywator musi wykrzyczeć odliczanie (_"Odrzucamy ciało... krew... czas! Otwórz Złotą Bramę!"_).
 
 **FAZA 4: ZŁOTA CISZA (Przejście)**
 - **Efekt:** Absolutna, nienaturalna cisza (dźwięk znika całkowicie w całym pomieszczeniu).
 - **Finał:** Ciała kultystów ulegają błyskawicznej dezintegracji. Znikają w ułamku sekundy, zostawiając po sobie tylko opadający na podłogę popiół i sól.
-- **Rezultat:** Umysły kultystów weszły do Świata Snów. W pokoju zostaje tylko wygaszony Katalizator (lub martwe ciało Grahama).
+- **Rezultat:** Umysły kultystów dołączyły do Wielkiego Snu. W pokoju zostaje tylko wygaszony Katalizator (lub martwe ciało Grahama).
+
+### #DM Prawda o Wielkim Śnie
+- Wielki Sen **to nie Świat Snów**, tylko sen Cthulhu w R’lyeh.
+- Rytuał nie ratuje przed przebudzeniem. Każdy umysł, który przejdzie, **przybliża przebudzenie**.
+- Błąd Konsorcjum wynika z odczytania: "przetrwać" rozumieją jako "uciec". Ankhoteth wrócił "tylko jako cień" i to jest ostrzeżenie, które wzięli za dowód.
