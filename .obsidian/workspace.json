@@ -92,9 +92,43 @@
               "icon": "lucide-file",
               "title": "2026-12-06"
             }
+          },
+          {
+            "id": "ca5568e72f78acb2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DMscreen.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "DMscreen"
+            }
+          },
+          {
+            "id": "ed91f4dc97b38040",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notatki z sesji/2026-11-14.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "2026-11-14"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 6
       },
       {
         "id": "6952de52dd7fb857",
@@ -353,10 +387,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a893179cb86181cf",
+  "active": "ed91f4dc97b38040",
   "lastOpenFiles": [
-    "Gropper sesja/By date/19 marca 1925.md",
+    "DMscreen.md",
     "Notatki z sesji/2026-12-06.md",
+    "Gropper sesja/By date/19 marca 1925.md",
     "Gazety/The Benford Herald, Vol. 7 , No. 11.md",
     "Gazety/The Benford Herald, Vol. 7, No. 13.md",
     "Gropper sesja/Krzyź (Stan Jones Jr.)/Stan - status.md",
@@ -369,7 +404,6 @@
     "Gropper sesja/Piotr (Pyotr Godzinsky )/Pyotr - Status.md",
     "Items/Teoretyczne aspekty wyrw w strukturze rzeczywistości.md",
     "Gropper sesja/Piotr (Pyotr Godzinsky )/Po_Początek 0.1.md",
-    "DMscreen.md",
     "Gropper sesja/Patryk (Graham)/Wizje.md",
     "Potworności/Nyarlathotep.md",
     "Bez nazwy.canvas",
