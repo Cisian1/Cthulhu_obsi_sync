@@ -154,9 +154,9 @@
               "state": {
                 "file": "Invisible/Kręgosłup.canvas",
                 "viewState": {
-                  "x": 7975.750424601127,
-                  "y": -9579.702513986116,
-                  "zoom": -0.6666666666666663
+                  "x": 11778.716888571069,
+                  "y": -8592.686303642015,
+                  "zoom": -0.6666666666666661
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -164,7 +164,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -353,8 +353,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ca5568e72f78acb2",
+  "active": "d7901d08c0091414",
   "lastOpenFiles": [
+    "DMscreen.md",
     "Zagadki/Implozja w piwnicy.md",
     "Zagadki/Miejsce R'lyeh.md",
     "Postacie/Postacie poboczen/Willie Maiden.md",
@@ -367,7 +368,6 @@
     "Miejsca/Bedford/Bedford General Hospital.md",
     "Gazety/The Bedford Herald, Vol. 7, No. 13.md",
     "Gazety/The Bedford Herald, Vol. 7 , No. 11.md",
-    "DMscreen.md",
     "Notatki z sesji/2026-12-06.md",
     "Gropper sesja/By date/19 marca 1925.md",
     "Gazety/The Benford Herald, Vol. 7 , No. 11.md",
