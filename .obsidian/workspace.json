@@ -80,8 +80,26 @@
               "icon": "lucide-file",
               "title": "Shagooth"
             }
+          },
+          {
+            "id": "b98600d84d3e791d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DMscreen.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "DMscreen"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       },
       {
         "id": "6952de52dd7fb857",
@@ -337,10 +355,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d7901d08c0091414",
+  "active": "b98600d84d3e791d",
   "lastOpenFiles": [
-    "Postacie/Postacie poboczen/Nick Webb.md",
     "Invisible/Kręgosłup.canvas",
+    "Postacie/Postacie poboczen/Nick Webb.md",
     "Notatki z sesji/1Quest tracker.md",
     "Miejsca/Benford/1Benford.md",
     "Potworności/Shagooth.md",
