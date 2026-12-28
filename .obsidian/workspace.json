@@ -26,62 +26,6 @@
             }
           },
           {
-            "id": "ffff535a0605e9ed",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Organizacje/Instytut Odnowy Dziedzictwa.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Instytut Odnowy Dziedzictwa"
-            }
-          },
-          {
-            "id": "d5c2dc4d85c0ace5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Gropper sesja/By date/16 marca 1925.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "16 marca 1925"
-            }
-          },
-          {
-            "id": "837f7478fa064033",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Postacie/Postacie poboczen/Willie Maiden.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Willie Maiden"
-            }
-          },
-          {
-            "id": "dcf8f69fa798b0b6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Potworności/Shagooth.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Shagooth"
-            }
-          },
-          {
             "id": "b98600d84d3e791d",
             "type": "leaf",
             "state": {
@@ -116,7 +60,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 2
       },
       {
         "id": "6952de52dd7fb857",
@@ -145,7 +89,10 @@
               "state": {
                 "file": "Notatki z sesji/1Quest tracker.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "1Quest tracker"
@@ -183,7 +130,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -372,12 +319,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a9a5ef66cfe4896c",
+  "active": "9ca69678d1f2e734",
   "lastOpenFiles": [
-    "DMscreen.md",
-    "Notatki z sesji/2026-11-14.md",
-    "Assets/Templates/naglowki sesji.md",
     "Notatki z sesji/2026-12-06.md",
+    "Notatki z sesji/2026-11-14.md",
+    "DMscreen.md",
+    "Assets/Templates/naglowki sesji.md",
     "Invisible/Kręgosłup.canvas",
     "Postacie/Postacie poboczen/Nick Webb.md",
     "Notatki z sesji/1Quest tracker.md",
