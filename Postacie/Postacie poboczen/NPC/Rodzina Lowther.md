@@ -6,4 +6,5 @@ Rodzina zamieszkująca w domu poprzednio należącym do [[Pete Powall]].
 - Arrie Lowther - matki
 - Carolyn Lowther - córki
 
-### Miejsce tajnej pownicy
+### Miejsce tajnej piwnicy
+Coś tam z rura że nie pasuje, może jakiś dziwny hałas wydawać.
