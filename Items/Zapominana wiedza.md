@@ -9,6 +9,7 @@ Jest to elegancki Kamerton, którego wyjątkowość polega na tym, że nie wydaj
 .![[image-8.png|185]]
 
 ### Kara wiążąca się z podniesiemy/ kontaktem
-#Pos 
+Postać traci przytomność na 1D3 godzin, ale ten dotyk otwiera rozmowę z "Zapominaną wiedzą". Postać zadaje 1–3 pytania, w zależności od złożoności sekretu. Wtedy dochodzi do rzutu na **SAN**
 
-`
+Za każdą odpowiedź kosztuje **1d12 SAN** (ilość kości rośnie, za każde pytanie). 
+Po udzieleniu odpwoiedzi zdobywa się **D3 mity Cthulhu**

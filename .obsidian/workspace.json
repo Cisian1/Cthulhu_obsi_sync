@@ -238,7 +238,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Lowther",
+                "query": "tag:#S_",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -262,7 +262,8 @@
               "title": "Ulubione"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -413,8 +414,8 @@
                   "state": {
                     "file": "Invisible/Kręgosłup.canvas",
                     "viewState": {
-                      "x": 13075.467345845454,
-                      "y": -8314.73713805992,
+                      "x": 12953.237464843902,
+                      "y": -8359.184367515028,
                       "zoom": -0.6666666666666666
                     }
                   },
@@ -435,17 +436,17 @@
       }
     ]
   },
-  "active": "d7901d08c0091414",
+  "active": "69573afe37d4aeab",
   "lastOpenFiles": [
-    "Items/Zapominana wiedza.md",
     "Invisible/Kręgosłup.canvas",
+    "Items/Zapominana wiedza.md",
+    "Postacie/Postacie poboczen/Pete Powall.md",
     "Zagadki/Implozja w piwnicy.md",
     "Postacie/Postacie poboczen/NPC/Rodzina Lowther.md",
     "DMscreen.md",
     "Zagadki/Cela nr4.md",
     "Assets/Photos/Cela4 mural Pete.png",
     "Miejsca/Bedford/1Bedford.md",
-    "Postacie/Postacie poboczen/Pete Powall.md",
     "Items/Śnienie Zmarłego Boga.md",
     "Items/Teoretyczne aspekty wyrw w strukturze rzeczywistości.md",
     "Postacie/Postacie poboczen/Nick Webb.md",
@@ -464,7 +465,6 @@
     "Gropper sesja/By date/19 marca 1925.md",
     "Gazety/The Benford Herald, Vol. 7 , No. 11.md",
     "Gazety/The Benford Herald, Vol. 7, No. 13.md",
-    "Gropper sesja/Krzyź (Stan Jones Jr.)/Stan - status.md",
     "Bez nazwy.canvas",
     "Assets/Photos/image-7.png",
     "Gropper sesja/Sny (sceny)/Droga poszukiwań Yith.canvas",

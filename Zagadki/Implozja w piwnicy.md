@@ -31,7 +31,7 @@ Kiedy gracze wchodzą do wygłuszonej korkiem pracowni, zauważają w powietrzu 
 
 **Zawieszony pył:** W pokoju unosi się gęsty kurz (resztki zmielonego szkła, korka i metalu), który w ogóle nie opada. Z każdym wydanym dźwiękiem reaguje. 
 	- **Reakcja na dźwięk:** Kiedy ktoś głośniej coś powie lub upuści przedmiot, pył w całym pokoju błyskawicznie "zaskakuje", tworząc w powietrzu trójwymiarowe, geometryczne wzory (Figury Chladniego). 
-	Jeśli dźwięk jest gwałtowny, wzór staje się ostry i kolczasty, boleśnie ocierając się o odsłoniętą skórę graczy niczym burza piaskowa. Kiedy w pokoju wraca cisza, pył znów leniwie wiruje.
+	Jeśli dźwięk jest gwałtowny, wzór staje się ostry i kolczasty, boleśnie ocierając się o odsłoniętą skórę graczy niczym burza piaskowa - **D3 HP**. Kiedy w pokoju wraca cisza, pył znów leniwie wiruje.
 #### Rozwiązanie
 Na stole stoją trzy kryształowe misy o różnej wielkości oraz smyczek. **Rozwiązanie to obraz 68b**
 
