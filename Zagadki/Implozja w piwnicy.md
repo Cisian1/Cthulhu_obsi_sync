@@ -1,4 +1,4 @@
-Wejście do piwnicy prowadzi ciasnymi schodami, na całej długość klatki schodowej jak i w samym pokoju znajduje się widoczne warstwy korka i jakiegoś metalu (ołowiu.)
+ Wejście do piwnicy prowadzi ciasnymi schodami, na całej długość klatki schodowej jak i w samym pokoju znajduje się widoczne warstwy korka i jakiegoś metalu (ołowiu.)
 
 ### Wygląd pomieszczenia
 *Pomieszczenie przypomina bunkier – jego ściany, sufit i podłoga wyłożone są grubymi płytami z akustycznego korka, choć w wielu miejscach są one poszarpane i oderwane. W świetle latarni widzicie, że gęsty pył w pokoju nie opada na ziemię. Leniwie zawisa w powietrzu, a gdy robicie pierwszy krok, kurz natychmiast układa się w trójwymiarowe, wirujące spirale. W samym centrum pracowni podłoga jest zapadnięta w płytki lej. Leży tam potężna, zgnieciona masa mosiądzu i zębatek, wyglądająca, jakby potężna siła zassała do środka gigantyczny gramofon."*
