@@ -151,17 +151,6 @@
 		{"id":"82e52a55b9fe6b68","type":"text","text":"Pragnie się obudzić by zawładnąć planetą","x":7520,"y":-13159,"width":250,"height":60},
 		{"id":"a7b3a42a182133ab","type":"text","text":"Użycie Kostki, by odtworzyć ustawnienie gwiazd","x":6900,"y":-12599,"width":250,"height":60},
 		{"id":"d583a8785fd2e784","type":"text","text":"Nie zdobycie kostki w Petrze","x":6900,"y":-12470,"width":250,"height":60},
-		{"id":"9a95b6e5c0160b38","type":"text","text":"Melvin:\n - Napada go KLIN men i po prostu chce go zabić","x":13140,"y":-8180,"width":250,"height":200},
-		{"id":"7ace37537c885d9c","type":"text","text":"Walka w ciemnościach jest dla niego łatwiejsza, zaś trudniejsza we światle, zaś wtedy pochłania każdy dźwięk","x":13528,"y":-9000,"width":250,"height":160,"color":"3"},
-		{"id":"3ccb5cc0d5372f74","type":"text","text":"Graham:\n - #Pos \n - Napada go jego ojciec albo Daniel ","x":13410,"y":-8180,"width":250,"height":200},
-		{"id":"d96aa861dfce1da4","type":"text","text":"Stan:\n - Jego napada Nathaniel i mówi że mu wybaczył ale powoli robi na nim rytuał by go pochłonąć i zabrać jego życie","x":13680,"y":-8180,"width":250,"height":200},
-		{"id":"dd55513b3c95740a","type":"text","text":"Po rozprawieniu się z tymi przeciwnościami rozpadają się i łączą w jednego - Niekształtnego polipa, który ich atakuje","x":13528,"y":-8766,"width":250,"height":153},
-		{"id":"0e567ba9c20c4e5f","type":"text","text":"Miejsce w pustce to dom [[Georga Andersona]]","x":13340,"y":-8507,"width":250,"height":60},
-		{"id":"2272770a489bd4c0","type":"text","text":"W ciemności ukazują się konfrontacyjne postacie znane dla każdego z graczy","x":13140,"y":-8420,"width":250,"height":120},
-		{"id":"7fc504c1a2dcecf9","type":"text","text":"Korytarz zmienia się w sieć pokoi gdzie światło nie istnieje, jedyne co pomaga w nawigacji to fale powstające przez dźwięki, echolokacja ","x":13102,"y":-8752,"width":326,"height":125},
-		{"id":"6f4c1b500d32d0d4","type":"text","text":"Gracze w trakcie walki zauważają promyk światła, który jest końcem piwnicy\n\nPotwór podąża za wami i atakuje was w domu - [[Rodzina Lowther]]","x":13860,"y":-8766,"width":250,"height":206},
-		{"id":"f76c8b1646423874","type":"text","text":"Wojtek:\n - #Pos \n - Napada go kapitan i jego obwinia o klęskę wyprawy","x":12870,"y":-8180,"width":250,"height":200},
-		{"id":"c8643af1a1763723","type":"text","text":"Wszytko co gracze mówia się staje rzeczywiste","x":12940,"y":-8507,"width":250,"height":60,"color":"3"},
 		{"id":"f3aa243f263ca2c9","type":"text","text":"Scena zostaje otwarta kiedy już stara załoga i kapitan pije, ten próbuje przekonać wojtka aby ten płynął","x":6521,"y":-5754,"width":250,"height":123},
 		{"id":"2f7415916749288c","type":"text","text":"BackStory - Wojtka ","x":6521,"y":-5894,"width":250,"height":60,"color":"3"},
 		{"id":"651d6f20bff51a7d","type":"text","text":"[[Po_Początek 0.1]]","x":3985,"y":-10630,"width":250,"height":60,"color":"6"},
@@ -413,7 +402,28 @@
 		{"id":"c7abe8532acbc6f5","type":"text","text":"Kieruje ich to do Szpitala [[Bedford General Hospital]] starego oddziału psychiatrycznego","x":11000,"y":-9164,"width":250,"height":164},
 		{"id":"9f0873889a955e21","type":"text","text":"Gracze po zabraniu artefaktu kierują się ku wyjściu wąską klatką","x":12748,"y":-8745,"width":250,"height":110},
 		{"id":"c79ceafc36526dbb","type":"text","text":"Słowa odczytane zależne są od ilości sukcesów w czasie:\n1. **Tylko trochę:** _\"Spopielone naczynie... stół sekcyjny Męża.\"_ (Wiedzą, że muszą szukać spalonych zwłok w papierach Piotra)\n2. _\"...w Domu Odrzuconych Umysłów.\"_ (Wiedzą, że to był pacjent szpitala psychiatrycznego).\n3. _\"...w zgliszczach zachodniego skrzydła.\"_ (Znają konkretny, spalony oddział)\n4. _\"...cela nr 4 skrywa wypalone liczby i niewidzialną falę.\"_ (Mają podany na tacy dokładny cel i wiedzą, że szukają częstotliwości radiowej)","x":10420,"y":-9274,"width":446,"height":384},
-		{"id":"5c2bc03997e5ebb6","type":"text","text":"#DM Ciało zostało przeniesione do koronera w [[Kostica]] by przygotować je do transportu do centrali ","x":10420,"y":-9422,"width":446,"height":102}
+		{"id":"5c2bc03997e5ebb6","type":"text","text":"#DM Ciało zostało przeniesione do koronera w [[Kostica]] by przygotować je do transportu do centrali ","x":10420,"y":-9422,"width":446,"height":102},
+		{"id":"f76c8b1646423874","type":"text","text":"Wojtek:\n - #Pos \n - Napada go kapitan i jego obwinia o klęskę wyprawy","x":12870,"y":-8180,"width":250,"height":200},
+		{"id":"c8643af1a1763723","type":"text","text":"Wszytko co gracze mówia się staje rzeczywiste","x":12940,"y":-8507,"width":250,"height":60,"color":"3"},
+		{"id":"7fc504c1a2dcecf9","type":"text","text":"Korytarz zmienia się w sieć pokoi gdzie światło nie istnieje, jedyne co pomaga w nawigacji to fale powstające przez dźwięki, echolokacja ","x":13102,"y":-8752,"width":326,"height":125},
+		{"id":"9a95b6e5c0160b38","type":"text","text":"Melvin:\n - Napada go KLIN men i po prostu chce go zabić","x":13140,"y":-8180,"width":250,"height":200},
+		{"id":"2272770a489bd4c0","type":"text","text":"W ciemności ukazują się konfrontacyjne postacie znane dla każdego z graczy","x":13140,"y":-8420,"width":250,"height":120},
+		{"id":"0e567ba9c20c4e5f","type":"text","text":"Miejsce w pustce to dom [[Georga Andersona]]","x":13340,"y":-8507,"width":250,"height":60},
+		{"id":"3ccb5cc0d5372f74","type":"text","text":"Graham:\n - #Pos \n - Napada go jego ojciec albo Daniel ","x":13410,"y":-8180,"width":250,"height":200},
+		{"id":"7ace37537c885d9c","type":"text","text":"Walka w ciemnościach jest dla niego łatwiejsza, zaś trudniejsza we światle, zaś wtedy pochłania każdy dźwięk","x":13528,"y":-9000,"width":250,"height":160,"color":"3"},
+		{"id":"dd55513b3c95740a","type":"text","text":"Po rozprawieniu się z tymi przeciwnościami rozpadają się i łączą w jednego - Niekształtnego polipa, który ich atakuje","x":13528,"y":-8766,"width":250,"height":153},
+		{"id":"d96aa861dfce1da4","type":"text","text":"Stan:\n - Jego napada Nathaniel i mówi że mu wybaczył ale powoli robi na nim rytuał by go pochłonąć i zabrać jego życie","x":13680,"y":-8180,"width":250,"height":200},
+		{"id":"6f4c1b500d32d0d4","type":"text","text":"Gracze w trakcie walki zauważają promyk światła, który jest końcem piwnicy\n\nPotwór podąża za wami i atakuje was w domu - [[Rodzina Lowther]]","x":13860,"y":-8766,"width":250,"height":206},
+		{
+			"id":"a86a5a7f729f4a78",
+			"type":"text",
+			"text":"inna rzeca któa nie pasuje jest jeszcze obraz pokazujący spokój\n",
+			"styleAttributes":{},
+			"x":11860,
+			"y":-8500,
+			"width":260,
+			"height":120
+		}
 	],
 	"edges":[
 		{"id":"c5c4b09aa78c8e17","fromNode":"932e5fdd84b29926","fromSide":"right","toNode":"e08bd63a1e0ee8e4","toSide":"left","color":"1","label":"Działania NPC"},
@@ -817,6 +827,15 @@
 			"toNode":"734bb07732148498",
 			"toSide":"left",
 			"toEnd":"none"
+		},
+		{
+			"id":"154e9e7103e5209c",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"689addbc71a51e62",
+			"fromSide":"bottom",
+			"toNode":"a86a5a7f729f4a78",
+			"toSide":"top"
 		}
 	],
 	"metadata":{
