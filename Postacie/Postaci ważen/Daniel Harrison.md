@@ -1,7 +1,7 @@
 **Daniel Harrison** jest synem mężczyzny znanego jako **George Anderson** – niegdyś cenionego badacza, który po zetknięciu się z tajemniczymi wydarzeniami… **utracił zmysły**.
 
 ### Historia Daniela Andersona
-Daniel dorastał w Benford z matką, która zbudowała dla nich obojga nowe życie na fundamencie kłamstwa z miłości. George Anderson "zginął od stworzenia" — tak brzmiała wersja którą Daniel znał od dziecka. Matka była w tym konsekwentna, spokojna, przekonująca. Daniel jej wierzył.
+Daniel dorastał w Bedford z matką, która zbudowała dla nich obojga nowe życie na fundamencie kłamstwa z miłości. George Anderson "zginął od stworzenia" — tak brzmiała wersja którą Daniel znał od dziecka. Matka była w tym konsekwentna, spokojna, przekonująca. Daniel jej wierzył.
 ##### Po katastrofie w Innsmouth
 Zniszczenie tej Kostki było katalizatorem. Kostka powstrzymywała wpływ obcych sił, a jej pęknięcie na ułamek sekundy zrzuciło osłony mentalne Daniel Harrison. W tę szczelinę natychmiast wślizgnął się [[Nyarlathotep]]. Zesłał mu przerażająco realistyczny sen: ojciec tonący w ciemności, krzyczący do Daniela, że jego dusza utknęła w "krainie jak ze snów". 
 

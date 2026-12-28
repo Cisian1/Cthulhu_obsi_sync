@@ -1,1 +1,1 @@
-Były koroner w [[Benford General Hospital]]
+Były koroner w [[Kostica]]

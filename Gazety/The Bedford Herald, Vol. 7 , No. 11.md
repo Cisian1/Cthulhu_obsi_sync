@@ -1,7 +1,7 @@
 ***Wydanie Poranne – #date 15 marca 1925 r.***  
 ### **„Wiosna niepewności – Ameryka drży w cieniu przeszłości”**
 
-**Benford, Connecticut**– Rok pański 1925. Nadchodzi wiosna, ale w sercach wielu mieszkańców nie czuć jeszcze ciepła ani spokoju. Choć ulice znów tętnią życiem, a dzieci biegają z puszczonymi latawcami, kraj nadal nosi blizny po dziwnych i tragicznych wydarzeniach ostatnich lat.
+**Bedford, Connecticut**– Rok pański 1925. Nadchodzi wiosna, ale w sercach wielu mieszkańców nie czuć jeszcze ciepła ani spokoju. Choć ulice znów tętnią życiem, a dzieci biegają z puszczonymi latawcami, kraj nadal nosi blizny po dziwnych i tragicznych wydarzeniach ostatnich lat.
 
 W świecie wielkiej polityki mówi się dziś o Niemczech, gdzie niestabilność i niepokoje społeczne zdają się wciąż narastać, a na wschodnim froncie Europy nowy czerwony porządek wywołuje lęk i spekulacje. Jednakże to, co elektryzuje lokalną społeczność, wciąż rozgrywa się na naszym własnym podwórku.
 
@@ -9,7 +9,7 @@ Mija już trzeci rok od tragicznego **kataklizmu w Innsmouth**, gdzie, jak głos
 
 Niektórzy uparcie twierdzą, że to nie był wypadek. Świadkowie z pobliskiego **Arkham**, **Gloucester** i wybrzeża Massachusetts wspominają o dziwnych zjawiskach: śmierciach w lasach, potężnych drganiach gruntu, a nawet... deformacjach ciał wyciągniętych z morza. Federalne ekipy, które wkrótce potem się tam pojawiły, zabrały wszystko – dokumenty, próbki i świadków.
 
-Benford, choć z dala od wybrzeża, zaczyna odczuwać echo tamtych wydarzeń. **W ciągu ostatnich miesięcy zwiększyła się liczba zgłoszeń o zaginionych osobach, dziwnych odgłosach w kanałach i tajemniczych obcych, którzy kręcą się po okolicznych wzgórzach i lasach.** Wiele z tych relacji wydaje się przesadzonych... ale nie wszystkie.
+Bedford, choć z dala od wybrzeża, zaczyna odczuwać echo tamtych wydarzeń. **W ciągu ostatnich miesięcy zwiększyła się liczba zgłoszeń o zaginionych osobach, dziwnych odgłosach w kanałach i tajemniczych obcych, którzy kręcą się po okolicznych wzgórzach i lasach.** Wiele z tych relacji wydaje się przesadzonych... ale nie wszystkie.
 
 Tymczasem, lokalne władze zapewniają, że nie ma powodów do paniki.
 

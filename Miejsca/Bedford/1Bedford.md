@@ -2,10 +2,10 @@ Link: https://indianajones.fandom.com/wiki/Bedford
 ## **Bedford — notatka ogólna (wersja MG)**
 
 ### Lokalizacja
-Benford to średniej wielkości miasto położone na wschodnim wybrzeżu Stanów Zjednoczonych, w stanie Massachusetts, około 70 km na północ od Arkham i 100 km od Bostonu. Leży nad rzeką **Connecticut**, otoczone jest przez gęste lasy oraz niewielkie pasma wzgórz. (zajmuje miejsce Holyoke)
+Bedford to średniej wielkości miasto położone na wschodnim wybrzeżu Stanów Zjednoczonych, w stanie Connecticut, daleko na południe od Arkham i Bostonu. Leży nad rzeką **Connecticut**, otoczone jest przez gęste lasy oraz niewielkie pasma wzgórz. (zajmuje miejsce Holyoke)
 
 ### Opis
-Benford to miasto, którego ulice pamiętają jeszcze stukot końskich kopyt. Kamienice z ciosanego kamienia i cegły wznoszą się dumnie nad brukowanymi alejami, a żeliwne latarnie rzucają ciepłe, migotliwe światło po zmroku. Stare dzielnice, zwłaszcza okolice uniwersytetu i centrum, tchną gotyckim pięknem – ostre wieże kościołów i neogotyckie fasady biblioteki kontrastują z industrialnym, zaniedbanym portem i zamglonymi obrzeżami. Wiosną miasto okrywa się cienką warstwą zieleni, ale nawet wtedy w powietrzu czuć ciężar tajemnic – jakby Benford samo skrywało coś, czego nie chce wyjawić przybyszom.
+Bedford to miasto, którego ulice pamiętają jeszcze stukot końskich kopyt. Kamienice z ciosanego kamienia i cegły wznoszą się dumnie nad brukowanymi alejami, a żeliwne latarnie rzucają ciepłe, migotliwe światło po zmroku. Stare dzielnice, zwłaszcza okolice uniwersytetu i centrum, tchną gotyckim pięknem – ostre wieże kościołów i neogotyckie fasady biblioteki kontrastują z industrialnym, zaniedbanym portem i zamglonymi obrzeżami. Wiosną miasto okrywa się cienką warstwą zieleni, ale nawet wtedy w powietrzu czuć ciężar tajemnic – jakby Bedford samo skrywało coś, czego nie chce wyjawić przybyszom.
 
 #### Mapa
 
@@ -38,15 +38,15 @@ marker: default,3093.901526907915,6104.71800702641,,,,
 ---
 ### 🕰️ Historia
 
-Miasto **Benford**, położone na wschodnim wybrzeżu Stanów Zjednoczonych, zostało założone w roku **1687** przez grupę angielskich purytan, którzy opuścili Massachusetts w poszukiwaniu ziem mniej podległych religijnym rygorom. Już od samego początku było to miejsce dziwne — okoliczni rdzennni mieszkańcy ostrzegali przybyszów przed „milczącymi wzgórzami” oraz „światłami nad bagnami”.
+Miasto **Bedford**, położone na wschodnim wybrzeżu Stanów Zjednoczonych, zostało założone w roku **1687** przez grupę angielskich purytan, którzy opuścili Massachusetts w poszukiwaniu ziem mniej podległych religijnym rygorom. Już od samego początku było to miejsce dziwne — okoliczni rdzennni mieszkańcy ostrzegali przybyszów przed „milczącymi wzgórzami” oraz „światłami nad bagnami”.
 
 Początkowo wieś przetrwała dzięki rybołówstwu, połowom na pobliskiej rzece i prostym rzemiosłom. Jednak już w **XVIII wieku** zaczęły się pojawiać doniesienia o „dziwnych zjawiskach” — zaginionych ludziach, niespotykanych chorobach, a także niepokojących snach nękających mieszkańców.
 
-W **1842 roku** Benford nawiedził wielki pożar, który zniszczył niemal całe centrum. Odbudowano je w stylu wiktoriańskim, a miasto rozwinęło się jako lokalny ośrodek edukacji i przemysłu — powstały zakłady chemiczne, fabryki tekstylne oraz **Uniwersytet Benfordzki**, ufundowany w roku **1871** przez tajemniczego filantropa Algera B. Routha, którego pochodzenie do dziś jest źródłem lokalnych teorii spiskowych.
+W **1842 roku** Bedford nawiedził wielki pożar, który zniszczył niemal całe centrum. Odbudowano je w stylu wiktoriańskim, a miasto rozwinęło się jako lokalny ośrodek edukacji i przemysłu — powstały zakłady chemiczne, fabryki tekstylne oraz **Uniwersytet Bedfordzki**, ufundowany w roku **1871** przez tajemniczego filantropa Algera B. Routha, którego pochodzenie do dziś jest źródłem lokalnych teorii spiskowych.
 
-Przez cały XIX wiek **Benford** zyskiwał reputację „dziwnego miasta uczonych” — krążyły pogłoski o tajnych stowarzyszeniach, znikających studentach i profesorach, którzy prowadzili wykłady tylko nocą. W okresie prohibicji (lata 20.) miasto stało się rajem dla kontrabandy, a jego ukryte piwnice i tunele – doskonałymi trasami przerzutowymi.
+Przez cały XIX wiek **Bedford** zyskiwał reputację „dziwnego miasta uczonych” — krążyły pogłoski o tajnych stowarzyszeniach, znikających studentach i profesorach, którzy prowadzili wykłady tylko nocą. W okresie prohibicji (lata 20.) miasto stało się rajem dla kontrabandy, a jego ukryte piwnice i tunele – doskonałymi trasami przerzutowymi.
 
-W **1925 roku**, w czasie trwania kampanii, Benford znajduje się w stanie pozornego spokoju: centrum jest uporządkowane i żywe, uniwersytet działa pełną parą, lokalna prasa opisuje codzienne skandale i drobne wydarzenia. Jednak w cieniu codzienności, starsi mieszkańcy wciąż boją się spać z otwartymi oknami, a mgła na rzece czasem zdaje się mieć oczy.
+W **1925 roku**, w czasie trwania kampanii, Bedford znajduje się w stanie pozornego spokoju: centrum jest uporządkowane i żywe, uniwersytet działa pełną parą, lokalna prasa opisuje codzienne skandale i drobne wydarzenia. Jednak w cieniu codzienności, starsi mieszkańcy wciąż boją się spać z otwartymi oknami, a mgła na rzece czasem zdaje się mieć oczy.
 
 ---
 ### 🧠 Kultura i społeczeństwo

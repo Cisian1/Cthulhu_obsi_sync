@@ -26,7 +26,7 @@ Organizacje powołano w 1922 roku, po serii niewyjaśnionych zjawisk. Jego oficj
 ---
 
 ### Wymieniani uczestnicy:
-- Wewnątrz ich grupy znajduje się dyrektor do spraw zarządzenia badaniami na zachodnim wybrzeżu USA - [[Chuck Lorentz]]
+- Wewnątrz ich grupy znajduje się dyrektor do spraw zarządzenia badaniami na wschodnim wybrzeżu USA, z siedzibą daleko od Bedford - [[Chuck Lorentz]]
 - Sierżant [[Carl Forbes]] również współpracuje z nimi jako ich nieoficjalna wtyka w [[Central Bedford Police Department]] 
 
 ---

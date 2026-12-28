@@ -11,7 +11,7 @@ Dziennik fizycznie wygląda normalnie, ale treść i styl budowania zdań drasty
 #DM Te kartki to brudnopisy [[Clara Godzinsky - Żona Piotra]] z laboratorium, gdzie potajemnie badała martwego [[Orval Hegan]] (Yitha). Zostały wyrwane z jej notatnika przez [[Squire Archer (uni)]], który zorientował się, że ona prowadzi "prywatne" śledztwo na boku, niezgodne z celem G.H.I.P.
 
 - - **Notatka 1 (Pismo żony Piotra - chłodna analiza):**
-     _"Hegan wykazał się skrajną nieudolnością, dając się zabić tym dzikusom. Na szczęście kule nie zniszczyły wszystkiego. Porażenie jego stygnącej tkanki mózgowej wystarczyło, by wymusić z niej ostatnie wspomnienia."_
+     _"Hegan wykazał się skrajną nieudolnością, dając się zabić zwykłemu agentowi. Na szczęście kule nie zniszczyły wszystkiego. Porażenie jego stygnącej tkanki mózgowej wystarczyło, by wymusić z niej ostatnie wspomnienia."_
 	
 	*(pismo drżące, inne niż wyżej)*
 	*Piotrze, nie pamiętam, czy dziś jadłeś. Nie pamiętam, kiedy ostatnio to byłam ja.*

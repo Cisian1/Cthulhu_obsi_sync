@@ -68,7 +68,7 @@ Teczka służbowa, brudnopis wsunięty za okładkę.
 >Ładunek: 1 skrzynia, materiał medyczny, chłodzony
 >Odbiór: [[Kostica]]
 >Cel: centrala [[G.H.I.P]]
->Termin: środa, 17.III, przed świtem
+>Termin: środa, 18.III, przed świtem
 >*Nie otwierać. N. Webb*
 
 ##### Biurko: [[Konsorcjum Przejścia]]

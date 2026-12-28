@@ -2,7 +2,7 @@ Oryginalny wygląd szyfru/tekstu na jaju
 Key txt > "Klucz do dominacji"
 ![[Pasted image 20250728154300.png]]
 
-Po użyciu szyfru Cezara (Literki przesunięte o 9 miejsc a >> g)
+Po użyciu szyfru Cezara (Literki przesunięte o 7 miejsc a >> h)
 Show txt > "Rsbjg kv kvtpuhjqp"
 ![[Pasted image 20250728154502.png]]
 

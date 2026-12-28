@@ -7,7 +7,7 @@ opis: "60"
 ---
 **Graham Herrera (29 lat) – najważniejsze fakty z życiorysu:**
 
-- **Pochodzenie i rodzina:** Urodził się w Dallas. Jego ojciec brał udział w wojnie i ostatecznie zmarł na zawał (prawdopodobnie w wyniku zażywania używek). W 1915 roku, po śmierci ojca, Graham przeprowadził się wraz z matką do Benford. Część swoich dochodów przeznacza na utrzymanie matki, która pracuje u szewca.
+- **Pochodzenie i rodzina:** Urodził się w Dallas. Jego ojciec brał udział w wojnie hiszpańsko-amerykańskiej i ostatecznie zmarł na zawał (prawdopodobnie w wyniku zażywania używek). W 1915 roku, po śmierci ojca, Graham przeprowadził się wraz z matką do Bedford. Część swoich dochodów przeznacza na utrzymanie matki, która pracuje u szewca.
     
 - **Wykształcenie i początki:** Studiował przez dwa lata na Marshall College. W tamtym czasie chwytał się legalnych zajęć (roznoszenie gazet, myjnia, zakład pogrzebowy) razem ze swoim przyjacielem z uczelni, [[Daniel Harrison]].
     
