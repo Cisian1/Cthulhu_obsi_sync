@@ -3,3 +3,5 @@
 ## Posiadał on jeden z nośników 
 
 ![[Items/Zapominana wiedza#Wiedza - należąca do Pete Powall]]
+
+!

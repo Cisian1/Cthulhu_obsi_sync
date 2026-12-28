@@ -92,9 +92,43 @@
               "icon": "lucide-file",
               "title": "DMscreen"
             }
+          },
+          {
+            "id": "6fc0c32d722dbb19",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Zagadki/Cela nr4.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Cela nr4"
+            }
+          },
+          {
+            "id": "fcc95a30e250b7bb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Postacie/Postacie poboczen/Pete Powall.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Pete Powall"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 6
       },
       {
         "id": "6952de52dd7fb857",
@@ -138,33 +172,19 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Miejsca/Bedford/1Bedford.md",
+                "file": "Postacie/Postacie poboczen/NPC/Rodzina Lowther.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "1Bedford"
-            }
-          },
-          {
-            "id": "d7901d08c0091414",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Invisible/Kręgosłup.canvas",
-                "viewState": {
-                  "x": 11778.716888571069,
-                  "y": -8592.686303642015,
-                  "zoom": -0.6666666666666661
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Kręgosłup"
+              "title": "Rodzina Lowther"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -198,7 +218,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "willie",
+                "query": "Lowther",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -222,7 +242,8 @@
               "title": "Ulubione"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -353,36 +374,78 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d7901d08c0091414",
+  "floating": {
+    "id": "14e19b8f09f9ba5c",
+    "type": "floating",
+    "children": [
+      {
+        "id": "59bce30bcccb2db8",
+        "type": "window",
+        "children": [
+          {
+            "id": "f3f871835b36bf07",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "d7901d08c0091414",
+                "type": "leaf",
+                "state": {
+                  "type": "canvas",
+                  "state": {
+                    "file": "Invisible/Kręgosłup.canvas",
+                    "viewState": {
+                      "x": 11287.12876238054,
+                      "y": -8657.126589128042,
+                      "zoom": -0.6666666666666659
+                    }
+                  },
+                  "icon": "lucide-layout-dashboard",
+                  "title": "Kręgosłup"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": -1080,
+        "y": 490,
+        "width": 1080,
+        "height": 1081,
+        "maximize": false,
+        "zoom": 0
+      }
+    ]
+  },
+  "active": "fcc95a30e250b7bb",
   "lastOpenFiles": [
+    "Postacie/Postacie poboczen/NPC/Rodzina Lowther.md",
+    "Postacie/Postacie poboczen/Pete Powall.md",
+    "Miejsca/Bedford/1Bedford.md",
+    "Invisible/Kręgosłup.canvas",
+    "Zagadki/Cela nr4.md",
+    "Items/Teoretyczne aspekty wyrw w strukturze rzeczywistości.md",
     "DMscreen.md",
+    "Postacie/Postacie poboczen/Nick Webb.md",
+    "Notatki z sesji/2026-11-14.md",
+    "Notatki z sesji/2026-12-06.md",
     "Zagadki/Implozja w piwnicy.md",
     "Zagadki/Miejsce R'lyeh.md",
     "Postacie/Postacie poboczen/Willie Maiden.md",
     "Notatki z sesji/1Quest tracker.md",
     "Zagadki/Szyfr na Serum dominacji.md",
-    "Notatki z sesji/2026-11-14.md",
     "Postacie/Postacie poboczen/NPC/Frank Powell.md",
     "Miejsca/Bedford/Kostica.md",
     "Miejsca/Bedford/Bedford Medical Institute.md",
     "Miejsca/Bedford/Bedford General Hospital.md",
     "Gazety/The Bedford Herald, Vol. 7, No. 13.md",
     "Gazety/The Bedford Herald, Vol. 7 , No. 11.md",
-    "Notatki z sesji/2026-12-06.md",
     "Gropper sesja/By date/19 marca 1925.md",
     "Gazety/The Benford Herald, Vol. 7 , No. 11.md",
     "Gazety/The Benford Herald, Vol. 7, No. 13.md",
     "Gropper sesja/Krzyź (Stan Jones Jr.)/Stan - status.md",
     "Gropper sesja/Krzyź (Stan Jones Jr.)/K_Początek 0.1.md",
     "Gropper sesja/Patryk (Graham)/Graham - Status.md",
-    "Gropper sesja/Patryk (Graham)/Pa_Początek 0.1.md",
-    "Postacie/Postacie poboczen/Arthur Kinglsay.md",
-    "Organizacje/G.H.I.P.md",
-    "Miejsca/Bedford/1Bedford.md",
-    "Gropper sesja/Piotr (Pyotr Godzinsky )/Pyotr - Status.md",
-    "Items/Teoretyczne aspekty wyrw w strukturze rzeczywistości.md",
     "Bez nazwy.canvas",
-    "Invisible/Kręgosłup.canvas",
     "Assets/Photos/image-7.png",
     "Gropper sesja/Sny (sceny)/Droga poszukiwań Yith.canvas",
     "Postacie/Postacie poboczen/NPC",

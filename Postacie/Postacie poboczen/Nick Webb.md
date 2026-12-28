@@ -100,8 +100,9 @@ Sygnet w aksamitnym woreczku i zaproszenie:
 | Prof. Hubert Norton       | gabinet, czytelnia archiwum | "pracuje nocami. Coś owalnego, nie wypuszcza z pokoju" |
 | Prof. Stan Jones Jr.      | biuro A123, dom             | "był na wyprawie w 1919. Dzienniki?"                   |
 | Prof. Leonard Suthmeer    | Katedra Teologii            | "stare zapiski o kultach węży. Nic o samych okazach"   |
-| Prof. Jeremiah Carrington | Muzeum Uniwersyteckie       | "spis skrzyń sprawdzony, brak"                         |
+| Prof. Jeremiah Carrington | Dom na Hurbert st.          | "spis skrzyń sprawdzony, brak"                         |
 | Prof. Elmer Xavier        | Katedra Nauk Przyrodniczych | "pytał, po co mi to. Uważać"                           |
+| Dr. Pete Powell           |                             |                                                        |
 *Szukać: dzienniki z podróży, notatki z wykopalisk, kwity celne. Kosztowności zostawiać.*
 - DM: szukają jaj [[Wężoludzie]], słowo "jajo" nie pada.
 

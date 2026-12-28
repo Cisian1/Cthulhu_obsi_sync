@@ -1,3 +1,4 @@
+### Stary dom Powalla - aktualnie Lowther 
 Rodzina zamieszkująca w domu poprzednio należącym do [[Pete Powall]]. 
 #S_ Scotland Plank Road 13
 ### Rodzina składa się z:

@@ -3,7 +3,7 @@
     {
       "id": "Benfordmap",
       "locked": true,
-      "lastAccessed": 1798480056157,
+      "lastAccessed": 1798486277834,
       "markers": [
         {
           "id": "ID_d949681a5a09",
@@ -498,9 +498,7 @@
           ]
         }
       ],
-      "files": [
-        "Miejsca/Bedford/1Bedford.md"
-      ]
+      "files": []
     }
   ],
   "defaultMarker": {
