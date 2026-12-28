@@ -2,7 +2,7 @@ Cela ta jest pełna sadzy oraz zwęgleń pozostawionych po pożarze. Jedyne co o
 
 Widać że sadza zmywa się pod wpływem wody znika ale zostawię po sobie pewne elementy, które się nie zmywają widać jakiś dziwny znak - jest to literka po Yithiańsku.
 
-Po przeczytaniu wokół postury - *"Odrzuć bóle od prawd! Przeżyłem to trzy razy... miedzy trzema ciałami, wtedy doznałem oświecenia. I ono mnie przeraża"*
+Po przeczytaniu wokół postury słowa zadania pokazują na >> *"Odrzuć bóle od prawd! Przeżyłem to trzy razy... miedzy trzema ciałami, wtedy doznałem oświecenia. I ono mnie przeraża"*
 
 Na ścianie dookoła pokoju widać sinusoidę z:
 - Maksymami: **1240**, **950**, **1500**.

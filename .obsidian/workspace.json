@@ -109,26 +109,9 @@
               "icon": "lucide-file",
               "title": "Cela nr4"
             }
-          },
-          {
-            "id": "fcc95a30e250b7bb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Postacie/Postacie poboczen/Pete Powall.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Pete Powall"
-            }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       },
       {
         "id": "6952de52dd7fb857",
@@ -165,26 +148,9 @@
               "icon": "lucide-file",
               "title": "1Quest tracker"
             }
-          },
-          {
-            "id": "35c33a9d8f41dd84",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Postacie/Postacie poboczen/NPC/Rodzina Lowther.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Rodzina Lowther"
-            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -394,9 +360,9 @@
                   "state": {
                     "file": "Invisible/Kręgosłup.canvas",
                     "viewState": {
-                      "x": 11287.12876238054,
-                      "y": -8657.126589128042,
-                      "zoom": -0.6666666666666659
+                      "x": 11380.123022343416,
+                      "y": -8440.141821165407,
+                      "zoom": -0.6666666666666666
                     }
                   },
                   "icon": "lucide-layout-dashboard",
@@ -408,21 +374,21 @@
         ],
         "direction": "vertical",
         "x": -1080,
-        "y": 490,
+        "y": 633,
         "width": 1080,
-        "height": 1081,
+        "height": 938,
         "maximize": false,
         "zoom": 0
       }
     ]
   },
-  "active": "fcc95a30e250b7bb",
+  "active": "6fc0c32d722dbb19",
   "lastOpenFiles": [
+    "Invisible/Kręgosłup.canvas",
+    "Zagadki/Cela nr4.md",
     "Postacie/Postacie poboczen/NPC/Rodzina Lowther.md",
     "Postacie/Postacie poboczen/Pete Powall.md",
     "Miejsca/Bedford/1Bedford.md",
-    "Invisible/Kręgosłup.canvas",
-    "Zagadki/Cela nr4.md",
     "Items/Teoretyczne aspekty wyrw w strukturze rzeczywistości.md",
     "DMscreen.md",
     "Postacie/Postacie poboczen/Nick Webb.md",
@@ -444,7 +410,6 @@
     "Gazety/The Benford Herald, Vol. 7, No. 13.md",
     "Gropper sesja/Krzyź (Stan Jones Jr.)/Stan - status.md",
     "Gropper sesja/Krzyź (Stan Jones Jr.)/K_Początek 0.1.md",
-    "Gropper sesja/Patryk (Graham)/Graham - Status.md",
     "Bez nazwy.canvas",
     "Assets/Photos/image-7.png",
     "Gropper sesja/Sny (sceny)/Droga poszukiwań Yith.canvas",

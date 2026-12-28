@@ -4,4 +4,4 @@
 
 ![[Items/Zapominana wiedza#Wiedza - należąca do Pete Powall]]
 
-!
+![[Rodzina Lowther#Stary dom Powalla - aktualnie Lowther]]

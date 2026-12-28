@@ -106,7 +106,6 @@
 		{"id":"1d0b6faddd7a953a","type":"text","text":"Poszukiwanie w uniwersytecie odpowiedzi na ostanie wydarzenia","x":9707,"y":-11390,"width":250,"height":98},
 		{"id":"0462ac4b9216fd6d","type":"text","text":"Scena mordu w pokoju prof. Nortona","x":10040,"y":-11550,"width":250,"height":60,"color":"4"},
 		{"id":"a49abb8549fddab0","type":"text","text":"Jaja były badane w wielu miejscach, gdzie na końcu skończyły w Bedford","x":11603,"y":-11580,"width":250,"height":90},
-		{"id":"689addbc71a51e62","type":"text","text":"Z boku schodów jest niepasująca mosiężna rura, uderzenie w nią wyda bardzo nietypowy rezonans - lecz nic się dzieje, ale na przeciwko jej znajduje się kolejna rura ta nie jest podłączona do niczego, można ja zdjąć.\n\nUderzenie obydwu o siebie otwiera przejście.","x":11780,"y":-8790,"width":420,"height":200},
 		{"id":"f2e1365d9c56d7de","type":"text","text":"Przybywają do USA gdzie dowiedzieli się, że w mieście Bedford jest serum prawdy","x":11778,"y":-11161,"width":250,"height":101},
 		{"id":"99603fed37cfdb6f","type":"text","text":"Praca dla G.H.I.P","x":9720,"y":-11963,"width":250,"height":60},
 		{"id":"e811fc90bda16929","type":"text","text":"Zabłądzenie na Grenlandii","x":8767,"y":-11950,"width":250,"height":60},
@@ -136,7 +135,6 @@
 		{"id":"63036837bf99d713","type":"text","text":"Dawno temu władali ziemią lecz przez swoje problemy zostali sami zakładnikami swojego boga ","x":11777,"y":-12380,"width":250,"height":121},
 		{"id":"64269ea5e76a4b1b","type":"text","text":"Yith","x":8080,"y":-12469,"width":250,"height":60,"color":"6"},
 		{"id":"37fce987f7cdd817","type":"text","text":"Dowódca 1 eksploracji - [[Arthur Kinglsay]] podypał na zdrowiu mentalnym ","x":11952,"y":-11580,"width":250,"height":90},
-		{"id":"38cb0d2e412925f2","type":"text","text":"[[Zapominana wiedza#Kara wiążąca się z podniesiemy/ kontaktem]]","x":12280,"y":-8940,"width":250,"height":100},
 		{"id":"6fc692074b8e9b92","type":"text","text":"Wężoludzie odkrywając, że w Bedford pracuje Stan, odzyskali Kingsleya by ten przez starą przyjaźń dowiedział się co wie.","x":12320,"y":-11215,"width":250,"height":155},
 		{"id":"961b9f889b25e60b","type":"text","text":"Dopadli go w jego mieszkaniu i wypytali go co wie o jaju > niewiele. Dlatego w ramach zemsty ogołocili go ze zdrowia psychicznego i wysłali do Arkham.","x":12320,"y":-11641,"width":250,"height":213},
 		{"id":"da8d148028a4e9c3","type":"text","text":"Takie modlitwy usłyszeli nieliczni który przeżyli Innsmouth i chcą powiadomić o tym graczy, lecz Nyarlathotep będzie temu przeszkadzał.","x":7310,"y":-11889,"width":250,"height":180,"color":"4"},
@@ -166,7 +164,6 @@
 		{"id":"6f4c1b500d32d0d4","type":"text","text":"Gracze w trakcie walki zauważają promyk światła, który jest końcem piwnicy\n\nPotwór podąża za wami i atakuje was w domu - [[Rodzina Lowther]]","x":13860,"y":-8766,"width":250,"height":206},
 		{"id":"f76c8b1646423874","type":"text","text":"Wojtek:\n - #Pos \n - Napada go kapitan i jego obwinia o klęskę wyprawy","x":12870,"y":-8180,"width":250,"height":200},
 		{"id":"c8643af1a1763723","type":"text","text":"Wszytko co gracze mówia się staje rzeczywiste","x":12940,"y":-8507,"width":250,"height":60,"color":"3"},
-		{"id":"ca3ed6595d415b63","type":"text","text":"[[Implozja w piwnicy]]","x":12280,"y":-8720,"width":250,"height":60},
 		{"id":"4459f6e759794dcb","type":"text","text":"wskazówka kolejna co dalej","x":12281,"y":-8553,"width":250,"height":60,"color":"2"},
 		{"id":"f3aa243f263ca2c9","type":"text","text":"Scena zostaje otwarta kiedy już stara załoga i kapitan pije, ten próbuje przekonać wojtka aby ten płynął","x":6521,"y":-5754,"width":250,"height":123},
 		{"id":"2f7415916749288c","type":"text","text":"BackStory - Wojtka ","x":6521,"y":-5894,"width":250,"height":60,"color":"3"},
@@ -380,9 +377,6 @@
 		{"id":"0724efddfacf2eb3","type":"text","text":"Izolatka nr.4 jest cała zwęglona po wybuchu, wyraźnym wydaje się cześć obrysu osoby  ","x":11000,"y":-8955,"width":250,"height":115},
 		{"id":"c7abe8532acbc6f5","type":"text","text":"Kieruje ich to do Szpitala [[Bedford General Hospital]] starego oddziału psychiatrycznego","x":11000,"y":-9164,"width":250,"height":164},
 		{"id":"87b67d0f813f25ae","type":"text","text":"Wychodzi na jaw, że mieli ostatnio w domu włamanie i się boją ","x":11409,"y":-8580,"width":250,"height":103},
-		{"id":"4f2e7dbf3f86e86e","type":"text","text":"Nie chcą oni wpuścić graczy","x":11409,"y":-8720,"width":250,"height":60},
-		{"id":"d8b991ae39f474e3","type":"text","text":"W domu tym mieszka jakaś rodzina, lecz faktycznie pod schodami znajduje się jakieś przejście ","x":11409,"y":-8948,"width":250,"height":115},
-		{"id":"d0b4f74690de3b1f","type":"text","text":"Rysunek ukrytego przejścia daje kierunek dokąd dążyć powinni","x":11409,"y":-9131,"width":250,"height":95},
 		{"id":"b987ee7c0a5f4f93","type":"text","text":"Ten jednak podczas wypadku [[Prof. Hubert Norton (uni)]] uciekł z jajami","x":11438,"y":-10767,"width":250,"height":107},
 		{"id":"38ded2113633a125","type":"text","text":"w tym pomogli mu Niemiec, dostarczajac wiedze od Hugo","x":6391,"y":-8664,"width":250,"height":89},
 		{"id":"15c14503ddbf6b60","type":"text","text":"Porywa chłopca zakazonego","x":6391,"y":-8519,"width":250,"height":60},
@@ -402,7 +396,24 @@
 		{"id":"eed407f08ee50915","type":"text","text":"Traci przytomność","x":7249,"y":-8800,"width":250,"height":60},
 		{"id":"89f647dca932245e","type":"text","text":"Spotykacie [[Arthur Kinglsay]], przyszedł on do chłopca ","x":7249,"y":-8649,"width":250,"height":60},
 		{"id":"0351e602737efb06","type":"text","text":"Arthur kingslay zdobywa zaufanie graczy pomgajac w jakiejsc czesci sprawy węzoludzi","x":6874,"y":-8684,"width":250,"height":129},
-		{"id":"b4cc05a4d758122a","type":"text","text":"Umiera","x":7790,"y":-8800,"width":250,"height":60}
+		{"id":"b4cc05a4d758122a","type":"text","text":"Umiera","x":7790,"y":-8800,"width":250,"height":60},
+		{"id":"689addbc71a51e62","type":"text","text":"Z boku schodów jest niepasująca mosiężna rura, uderzenie w nią wyda bardzo nietypowy rezonans - lecz nic się dzieje, ale na przeciwko jej znajduje się kolejna rura ta nie jest podłączona do niczego, można ja zdjąć.\n\nUderzenie obydwu o siebie otwiera przejście.","x":11780,"y":-8790,"width":420,"height":200},
+		{"id":"38cb0d2e412925f2","type":"text","text":"[[Zapominana wiedza#Kara wiążąca się z podniesiemy/ kontaktem]]","x":12280,"y":-8940,"width":250,"height":100},
+		{"id":"ca3ed6595d415b63","type":"text","text":"[[Implozja w piwnicy]]","x":12280,"y":-8720,"width":250,"height":60},
+		{"id":"4f2e7dbf3f86e86e","type":"text","text":"Nie chcą oni wpuścić graczy","x":11409,"y":-8720,"width":250,"height":60},
+		{"id":"d8b991ae39f474e3","type":"text","text":"W domu tym mieszka jakaś rodzina, lecz faktycznie pod schodami znajduje się jakieś przejście ","x":11409,"y":-8948,"width":250,"height":115},
+		{"id":"d0b4f74690de3b1f","type":"text","text":"Rysunek ukrytego przejścia daje kierunek dokąd dążyć powinni","x":11409,"y":-9131,"width":250,"height":95},
+		{
+			"id":"734bb07732148498",
+			"type":"text",
+			"text":"[[Rodzina Lowther#Stary dom Powalla - aktualnie Lowther]]",
+			"styleAttributes":{},
+			"x":11820,
+			"y":-9124,
+			"width":260,
+			"height":84,
+			"color":"3"
+		}
 	],
 	"edges":[
 		{"id":"c5c4b09aa78c8e17","fromNode":"932e5fdd84b29926","fromSide":"right","toNode":"e08bd63a1e0ee8e4","toSide":"left","color":"1","label":"Działania NPC"},
@@ -793,6 +804,19 @@
 			"fromSide":"bottom",
 			"toNode":"0ce17cab89d13a30",
 			"toSide":"top"
+		},
+		{
+			"id":"ed009e805196156f",
+			"styleAttributes":{
+				"arrow":"circle-outline",
+				"pathfindingMethod":null
+			},
+			"toFloating":false,
+			"fromNode":"d0b4f74690de3b1f",
+			"fromSide":"right",
+			"toNode":"734bb07732148498",
+			"toSide":"left",
+			"toEnd":"none"
 		}
 	],
 	"metadata":{
