@@ -65,7 +65,7 @@ Lekko zmieniający kierunek oraz swoją intensywność, ale siedmiokrotnie mocni
 _"Wszystkie cztery linie zbiegają się w jednym punkcie, w którym nic nie ma. Sygnał właściwy — intensywność 7x wyższa od szumu tła lecz dziwnie nieregularny. Sygnał poboczny — mimo że regularny to słabszy."_
 
 #### **Fragment C — decyzja o ekspedycji** - Druga
-_"Nie mogę tego dokończyć z Bedford. Tłumienie to tylko odroczenie. Muszę dotrzeć do źródła. Sygnał właściwy idzie łukiem przez północ, a na jego drodze leży ląd pod lodem — ekspedycja możliwa wiosną. Przygotowania zajmą dwa miesiące."_
+_"Nie mogę tego dokończyć z Bedford. Tłumienie to tylko odroczenie. Muszę dotrzeć do źródła. Sygnał właściwy idzie zgodnie z krzywizną przez północ, a na jego drodze leży ląd pod lodem — ekspedycja możliwa wiosną. Przygotowania zajmą dwa miesiące."_
 
 #### **Fragment D — ostatni wpis, data nieczytelna** - Trzecia
 _"Jeśli nie wrócę — dzwony muszą bić. Codziennie. Każda wieża o swojej godzinie. Jeśli zamilkną..."_
