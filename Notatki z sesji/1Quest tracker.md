@@ -12,7 +12,9 @@ opis: Questy
 - Wiedzą w charakterystykę badanego przedmiotu przez [[Prof. Hubert Norton (uni)]] - [[Serum dominacji]]
 ###### 2026-11-14-Węże 
 - Znaleźli kawałek ubrania ALE ***nie połączyli tego z kółkiem plastycznym*** 
-
+###### 2026-12-06Węże 
+- W archiwum uniwersytetu znaleźli, że [[Serum dominacji]] było zabierane ostatnio przez [[Prof. Hubert Norton (uni)]], a ostatnio przez [[Willie Maiden]]. Do teraz go nie oddał. 
+-
 
 ### [[Gabinet Rzadkich Okazów (GRO)]]
 ###### 2026-11-07-Gro
