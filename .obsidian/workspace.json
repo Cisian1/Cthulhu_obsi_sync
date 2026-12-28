@@ -77,23 +77,6 @@
             }
           },
           {
-            "id": "ca5568e72f78acb2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "DMscreen.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "DMscreen"
-            }
-          },
-          {
             "id": "6fc0c32d722dbb19",
             "type": "leaf",
             "state": {
@@ -111,7 +94,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       },
       {
         "id": "6952de52dd7fb857",
@@ -414,8 +397,8 @@
                   "state": {
                     "file": "Invisible/Kręgosłup.canvas",
                     "viewState": {
-                      "x": 12005.559036818884,
-                      "y": -8511.574868503974,
+                      "x": 13189.76022158716,
+                      "y": -8219.493074941827,
                       "zoom": -0.6666666666666666
                     }
                   },
@@ -436,17 +419,17 @@
       }
     ]
   },
-  "active": "69573afe37d4aeab",
+  "active": "d7901d08c0091414",
   "lastOpenFiles": [
-    "Invisible/Kręgosłup.canvas",
+    "Zagadki/Cela nr4.md",
+    "Miejsca/Bedford/1Bedford.md",
+    "DMscreen.md",
     "Zagadki/Implozja w piwnicy.md",
+    "Invisible/Kręgosłup.canvas",
     "Postacie/Postacie poboczen/NPC/Rodzina Lowther.md",
     "Items/Zapominana wiedza.md",
     "Postacie/Postacie poboczen/Pete Powall.md",
-    "DMscreen.md",
-    "Zagadki/Cela nr4.md",
     "Assets/Photos/Cela4 mural Pete.png",
-    "Miejsca/Bedford/1Bedford.md",
     "Items/Śnienie Zmarłego Boga.md",
     "Items/Teoretyczne aspekty wyrw w strukturze rzeczywistości.md",
     "Postacie/Postacie poboczen/Nick Webb.md",
