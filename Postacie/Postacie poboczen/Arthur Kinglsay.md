@@ -14,6 +14,7 @@ Planuje on zdobytą wiedzę od [[Doktor von Kaltza]], Hugo Strange oraz pomocy r
 
 *[[Nyarlathotep]] jednak wykorzysta to na swoją korzyść zmieniając ludzi tam będących w posłużne mu potwory znane za Hugo Strange, tyle że potężniejsze.*
 ### Notatki z OneNote:
+#DM Notatki są z perspektywy Stana, który nie wie, że Kingsley został już wypuszczony z Arkham.
 Arkham Asylum
 	• Kolegę Krzysia co ze świrował przez węże - w jednym z gabinetów na ścianie znajduje się osoba znana dla Stana lecz nie jest pewien kto to jest przez zarost oraz długie włosy, Może spróbować rzucić kością Normal czy dowie się kto to jest (jest też możliwe że pozna go na Sali w zależności odległości = trudność testu).
 		*Podczas rozmowy*: Bełkocze, mówi że jest tu przetrzymywany wbrew jego woli przez lata. Do jego domu weszli i wyrwali coś z jego klatki piersiowej, usłyszał że mówią ludzkim głosem i że to nie koniec. Czuje się obserwowany. Mówi by Stan uważał na siebie.

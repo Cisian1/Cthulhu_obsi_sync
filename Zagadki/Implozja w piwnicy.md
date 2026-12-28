@@ -63,7 +63,7 @@ Regularne figury tworzone przez drobinki materiału stałego (np. piasek, sól l
 
 **Jesień 1872 r. – Cisza**
 Seanse znów przerywał mi ten sam trzask. Obrazy rwały się w połowie, jakby ktoś mówił przez moje własne zdania. Nie wina to kamertonu ani moich nerwów. Winne są te cienkie miejsca w mieście.
-Ostatnie z moich sześciu darów dla Bedford stanęło we wtorek. Rada dziękowała mi za troskę o punktualność mieszkańców. Niech dziękują.
+Ostatnie z moich czterech darów dla Bedford stanęło we wtorek. Rada dziękowała mi za troskę o punktualność mieszkańców. Niech dziękują.
 Tej nocy trzaski ucichną. Po raz pierwszy usłyszałem całe zdanie. Nie było ludzkie.
 Muszą chodzić. Nie wolno im się spóźnić.
 	_Wyjaśnia, że zakłócenia w seansach ustały po postawieniu "darów", ale nie mówi wprost, czym one są._

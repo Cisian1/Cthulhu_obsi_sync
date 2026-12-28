@@ -4,7 +4,7 @@ Jest to jeden z agentów [[G.H.I.P]], umiejscowiony przez [[Chuck Lorentz]] w [[
 ### [[Nyarlathotep]] - podwójny agent
 Jednak jest on nadrzędnie podwładnym [[Nyarlathotep]], dla którego szpieguje i [[G.H.I.P]], [[Wężoludzie]] oraz [[Konsorcjum Przejścia]] by mieć pełen obraz na to jak wygląda świat/ [[1Bedford]]. Chce znać ich poczynania, by móc kontrolować ich ruchy.
 
-Nyarlathotep chce kontrolować chaos w mieście. Później: Daniel rozrywa Krainę Snów, Nyarlathotep zdobywa od Pete'a wiedzę o ukrytych/zniwelowanych wyrwach, robi chaos rękami innych organizacji i znika w tłumie.
+Nyarlathotep chce kontrolować chaos w mieście. Później: Daniel rozrywa Krainę Snów (DM: w rzeczywistości przerywa cudzy sen, nie pokazywać wprost czyj), Nyarlathotep zdobywa od Pete'a wiedzę o ukrytych/zniwelowanych wyrwach, robi chaos rękami innych organizacji i znika w tłumie.
 
 ### Zawartość domu
 Dom znajduje się na #S_ Spencer st. 9

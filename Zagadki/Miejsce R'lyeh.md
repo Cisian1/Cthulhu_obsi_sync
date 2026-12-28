@@ -31,8 +31,15 @@ Każda wyrwa generuje subtelne zakłócenia — drobne anomalie magnetyczne, dzi
 
 Z każdej z wież zmierzył kompasem kierunek z którego przychodziły zakłócenia. Naniósł wyniki na mapę i poprowadził linie. 
 
-#### **Dwa sygnały z południa — błąd metodologiczny**
-Tu zaczął się jego błąd. Pomiary wskazywały dwa różne sygnały z południa:
+#### **Cztery linie i Wrota Piekieł**
+Cztery wieże stoją na czterech wyrwach w Bedford. Z każdej z nich naukowiec zmierzył kompasem kierunek zakłóceń i poprowadził linię. Cztery linie biegną po kuli ziemskiej i przecinają się w jednym miejscu: w Wrotach Piekieł (Darvaza, Turkmenistan). Rozstaw tych czterech linii jest taki sam jak rozstaw czterech wież w Bedford, jakby miasto było miniaturą tamtego układu.
+
+Wrota Piekieł leżą dokładnie po przeciwnej stronie kuli ziemskiej niż R'lyeh na Pacyfiku i są jego bezpośrednim przeciwieństwem.
+
+Najkrótsza droga od przecięcia wyrw w Bedford do punktu, w którym zbiegają się linie, to łuk po kuli ziemskiej. Na płaskiej mapie wygląda na zakrzywiony, a w rzeczywistości jest najkrótszą prostą, tylko wygiętą przez krzywiznę Ziemi. Łuk biegnie nad północnym Atlantykiem i Grenlandią.
+
+#### **Dwa sygnały — błąd metodologiczny**
+Tu zaczął się jego błąd. Pomiary pokazywały dwa różne sygnały:
 
 **Sygnał A - słaby, rozproszony, powtarzalny.**
 
@@ -43,9 +50,9 @@ Tu zaczął się jego błąd. Pomiary wskazywały dwa różne sygnały z połudn
 Lekko zmieniający kierunek oraz swoją intensywność, ale siedmiokrotnie mocniejszy od Sygnału A. Naukowiec uznał go za właściwy cel i skierował tam ekspedycję.
 
 #### **Dlaczego się mylił**
-**Sygnał A** -  pochodził z R'lyeh, głęboko zanurzonego pod wodą. Sygnał był słaby bo R'lyeh jest zatopione i tłumione przez ocean. 
+**Sygnał A** - pochodził z R'lyeh, głęboko zanurzonego pod wodą. Sygnał był słaby, bo R'lyeh jest zatopione i tłumione przez ocean.
 
-**Sygnał B** - Był tak naprawdę tym co A tylko, że jest to jego antypoda (miejsce po przeciwnej stronie ziemi). Przechodził obok Yith'Naroth, echo latarni chroniącej Yith, wprawiło sygnał w nieregularne załamania. 
+**Sygnał B** - to ten sam sygnał, tylko na swojej drodze po łuku przechodził obok Yith'Naroth. Echo latarni chroniącej Yith wprawiło go w nieregularne załamania i wzmocniło go, dlatego przy Grenlandii wydawał się źródłem. Naukowiec popłynął do zakłócenia, a nie do celu.
 
 ![[image-3.png|697]]
 ![[Projekt bez nazwy (3).png]]
@@ -55,10 +62,10 @@ Lekko zmieniający kierunek oraz swoją intensywność, ale siedmiokrotnie mocni
 *"Każda wyrwa posiada własną naturę dźwiękową. Ton właściwy musi być dobrany empirycznie — zbyt wysoki pobudza zamiast tłumić. Wieżę #4 musiałem przebudować trzykrotnie zanim osiągnąłem właściwą wysokość zawieszenia. Teraz milczy jak powinna."*
 
 #### **Fragment B — pomiary kierunkowe** - Pierwsza
-_"Wszystkie sześć punktów pomiarowych wskazuje południe. Sygnał właściwy — intensywność 7x wyższa od szumu tła lecz dziwnie nieregularny. Sygnał poboczny — mimo że regularny to słabszy."_
+_"Wszystkie cztery linie zbiegają się w jednym punkcie, w którym nic nie ma. Sygnał właściwy — intensywność 7x wyższa od szumu tła lecz dziwnie nieregularny. Sygnał poboczny — mimo że regularny to słabszy."_
 
 #### **Fragment C — decyzja o ekspedycji** - Druga
-_"Nie mogę tego dokończyć z Bedford. Tłumienie to tylko odroczenie. Muszę dotrzeć do źródła. Sygnał właściwy bije z południa, z lądu pod lodem — ekspedycja możliwa wiosną. Przygotowania zajmą dwa miesiące."_
+_"Nie mogę tego dokończyć z Bedford. Tłumienie to tylko odroczenie. Muszę dotrzeć do źródła. Sygnał właściwy idzie łukiem przez północ, a na jego drodze leży ląd pod lodem — ekspedycja możliwa wiosną. Przygotowania zajmą dwa miesiące."_
 
 #### **Fragment D — ostatni wpis, data nieczytelna** - Trzecia
 _"Jeśli nie wrócę — dzwony muszą bić. Codziennie. Każda wieża o swojej godzinie. Jeśli zamilkną..."_
