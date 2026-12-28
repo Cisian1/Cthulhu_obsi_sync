@@ -204,7 +204,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -413,8 +413,8 @@
                   "state": {
                     "file": "Invisible/Kręgosłup.canvas",
                     "viewState": {
-                      "x": 11665.855211697692,
-                      "y": -8567.133905322864,
+                      "x": 13075.467345845454,
+                      "y": -8314.73713805992,
                       "zoom": -0.6666666666666666
                     }
                   },
@@ -437,10 +437,11 @@
   },
   "active": "d7901d08c0091414",
   "lastOpenFiles": [
-    "DMscreen.md",
+    "Items/Zapominana wiedza.md",
     "Invisible/Kręgosłup.canvas",
-    "Postacie/Postacie poboczen/NPC/Rodzina Lowther.md",
     "Zagadki/Implozja w piwnicy.md",
+    "Postacie/Postacie poboczen/NPC/Rodzina Lowther.md",
+    "DMscreen.md",
     "Zagadki/Cela nr4.md",
     "Assets/Photos/Cela4 mural Pete.png",
     "Miejsca/Bedford/1Bedford.md",
