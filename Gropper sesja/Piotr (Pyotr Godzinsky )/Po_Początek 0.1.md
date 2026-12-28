@@ -1,9 +1,9 @@
 ### **„To nie była ona” – Rozwinięcie historii Piotra**
 
 #date 15 marca 1925r.
-  [[The Benford Herald, Vol. 7 , No. 11]] - scena otwarta przy pomocy monologu Piotra, który czyta gazetę
+  [[The Bedford Herald, Vol. 7 , No. 11]] - scena otwarta przy pomocy monologu Piotra, który czyta gazetę
 
-Jest pogodna późno godzina piątkowego dnia na przedmieściach Benford Piotr właśnie przeczytał gazetę słysząc pukanie do drzwi. Było to oficer [[James Waterhouse]] przywitał się lecz na jego twarzy widniał smutek.
+Jest pogodna późno godzina piątkowego dnia na przedmieściach Bedford Piotr właśnie przeczytał gazetę słysząc pukanie do drzwi. Było to oficer [[James Waterhouse]] przywitał się lecz na jego twarzy widniał smutek.
 
 #### <span style="color:rgb(0, 176, 240)">Con1</span>
 Treść:
@@ -70,11 +70,9 @@ Oficer [[James Waterhouse]] poszedł już do domu, lecz znajduje się w nim paru
 
 - **Odmowa pokazania ciała**, ale możliwa wzmianka, że „korner jeszcze nie sporządził raportu, coś bada...”.
 
-##### Pójście do kostnicy w Szpitalu [[Benford General Hospital]]
+##### Pójście do kostnicy ([[Kostica]], Grand st. 21)
 **Opis sceny:**
-[[Benford General Hospital]] w [[1Bedford]] powstał jeszcze pod koniec XIX wieku i z zewnątrz przypomina bardziej sierociniec niż placówkę medyczną. 
-
-Kostnica znajduje się w jego najstarszym skrzydle, głęboko pod ziemią, z dala od głównych ciągów komunikacyjnych. Kręte schody prowadzą do piwnic, gdzie powietrze jest przesycone chłodem, formaliną i wilgocią. Światło jarzeniówek drga jak w starym filmie. 
+[[Kostica]] przy Grand st. 21 to miejska kostnica, w której Piotr ma swój gabinet – bardziej biuro przy sali sekcyjnej niż prawdziwe prosektorium. W korytarzu pachnie chłodem, formaliną i wilgocią. Światło lamp drga jak w starym filmie.
 
 Piotr może zaciekawić jedna z postaci siedzących w korytarzu przy wejściu do kostnicy
 #DM Jest to jeden z agentów [[G.H.I.P]] ([[Nick Webb]]) zaprzęgnięty do dalszego usuwania błędów popełnionych z powodu zabójstwa kobiety. 
@@ -87,11 +85,11 @@ Udaje się piotrowi złapać koronera jest to jego znajomą [[Dr Rebbeca Tensley
 
 ### <span style="color:rgb(0, 176, 240)">Con3:</span>
 Treść:
-	_Eliza..._  
+	_Rebbeca..._  
 	(_cicho, lecz stanowczo_)  
 	Słyszałem, że to ty jesteś przypisana do sprawy. Do… do _mojej_ sprawy.
 	.
-	**Eliza:**  
+	**Rebbeca:**  
 	(_zatrzymuje się, nie patrzy mu w oczy_)  
 	To nie twoja sprawa, Piotr. To akt zgonu. Sprawa policyjna. A ty – z całym szacunkiem – jesteś tu dziś tylko mężem.
 	.
@@ -99,14 +97,14 @@ Treść:
 	(_zaciska szczękę_)  
 	Byłem lekarzem sądowym, zanim dostałaś swoją pierwszą sekcję. I wiem, że są rzeczy, których nie wpisuje się od razu do raportu. Dlatego cię pytam… jako ktoś, kto zna cię z pracy. Nie odpuścisz mi chociaż jednego zdania?
 	.
-	**Eliza:**  
+	**Rebbeca:**  
 	(_uśmiecha się krzywo, z cieniem ironii_)  
 	Jedno zdanie, Piotrze? Jakie chcesz – techniczne czy pocieszające?
 	.
 	**Piotr:**  
 	Prawdę. { #roll <span style="color:rgb(255, 192, 0)">Gadanina</span>}
 	.
-	IF **Eliza:**  
+	IF **Rebbeca:**  
 	(_spogląda wreszcie na niego, z powagą, ale i chłodem_)  
 	Ciało było... nietypowo zabezpieczone. **Szycie pośmiertne** – tak dokładne, jakby ktoś chciał coś ukryć. Nie ja to zrobiłam. Przyszło już w takim stanie. Ale nie mogę tego wpisać bez autoryzacji – oficjalnie wszystko się zgadza.
 	.
@@ -114,7 +112,7 @@ Treść:
 	(_spogląda na drzwi prosektorium_)  
 	Chcesz powiedzieć, że nie mogę wejść? Nawet rzucić okiem?
 	.
-	**Eliza:**  
+	**Rebbeca:**  
 	(_przekłada rękawiczki w dłoniach, nieco łagodniej_) 
 	Gdyby to zależało tylko ode mnie… Może. Ale masz zakaz – ciało jest zabezpieczone w ramach śledztwa. Policja się nie patyczkuje, odkąd sprawa przestała być "czystą stratą rodzinną".
 	.
@@ -122,7 +120,7 @@ Treść:
 	(_przysuwa się bliżej_)  
 	Czy widziałaś coś, co by ci nie pasowało? { #Roll <span style="color:rgb(255, 192, 0)">Gadanina</span>}
 	.
-	**Eliza:**  
+	**Rebbeca:**  
 	(_cisza. Po chwili, szeptem_)  
 	Krew – była... zbyt ciemna. I za gęsta. Nie pasuje do czasu zgonu, do warunków. Jakby... nie żyła od kilku dni wcześniej. Ale jej skóra była za świeża. Rozumiesz? Nie mogę tego złożyć w logiczną całość.
 	.
@@ -130,7 +128,7 @@ Treść:
 	(_spogląda w ziemię, jakby coś właśnie mu się potwierdziło_)  
 	Tak. Rozumiem.
 	.
-	**Eliza:**  
+	**Rebbeca:**  
 	Dobra pójdę już, chciałam sobie zaparzyć kawę, czeka mnie długa noc, jakby co to zaraz jestem.
 
 Piotr może spróbować wejść na salę, która jest zamknięta na klucz. - <span style="color:rgb(0, 176, 80)">ILLEGAL</span>

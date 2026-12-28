@@ -1,4 +1,4 @@
-Pracuje w [[Benford General Hospital]] jako korner
+Pracuje w [[Kostica]] jako koroner
 
 Badała ciało żony Piotra
 ### Relacje z BG:

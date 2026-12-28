@@ -1,4 +1,4 @@
-**Stanowisko**: Doktor Biologii Zjawisk Ekstremalnych i Parazytologii na Marshall College w Benford  
+**Stanowisko**: Doktor Biologii Zjawisk Ekstremalnych i Parazytologii na Marshall College w Bedford  
 
 **Wiek**: ok. 58 lat  
 **Wygląd**: wysoki, szczupły, nieco zgarbiony mężczyzna z przerzedzonymi włosami w kolorze siwego popiołu. Nosi małe okulary w metalowych oprawkach, a jego broda jest zawsze idealnie przycięta. Ubrany zwykle w nieco przykurzoną marynarkę tweedową z łatami na łokciach i obowiązkowym szalikiem – nawet latem.

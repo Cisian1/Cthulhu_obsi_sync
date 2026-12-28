@@ -29,7 +29,7 @@ Zaczyna się robić późno czas się wybrać na kampus
 #### Wyjście:
 **Zewnątrz**
 	<span style="color:rgb(255, 192, 0)">Opis</span>
-	Miasto budziło się ospale. Marcowe słońce przebijało się przez mleczne chmury, rozlewając blade światło na mokry bruk. Ulice Benford tętniły już pierwszym ruchem – skrzypienie drewnianych wozów, stukot butów spieszących do pracy, syczenie pary spod krat kanalizacyjnych.
+	Miasto budziło się ospale. Marcowe słońce przebijało się przez mleczne chmury, rozlewając blade światło na mokry bruk. Ulice Bedford tętniły już pierwszym ruchem – skrzypienie drewnianych wozów, stukot butów spieszących do pracy, syczenie pary spod krat kanalizacyjnych.
 
 Idzie
 <span style="color:rgb(255, 192, 0)">Opis</span>
@@ -49,7 +49,7 @@ Po zakończonym seminarium kobieta ([[Blanche Crane]]), która przysłuchiwała 
 		Pytanie jej krążą o to skąd wie o niej, czy ja widział naprawdę, w jakich okolicznościach, czy może widział ją w miejscu pochodzenia?
 
 Po zakończonym seminarium
-	Wchodząc do swojego gabinetu nr. A105 — przylegającego do niewielkiej sali wykładowej 204 — odłożył torbę, zdjął płaszcz i powiesił go na haku. Od razu rozlega się głuchy pogłos pukania do drzwi jest to [[Prof. Hubert Norton (uni)]] 
+	Wchodząc do swojego gabinetu nr. A123 — przylegającego do niewielkiej sali wykładowej 204 — odłożył torbę, zdjął płaszcz i powiesił go na haku. Od razu rozlega się głuchy pogłos pukania do drzwi jest to [[Prof. Hubert Norton (uni)]] 
 
 Przychodzi on do niego w sprawie przetłumaczenie jednego z tekstów (z jaja) lecz nie chce powiedzieć o co dokładnie chodzi, jeśli się Stan nie zgodzi to powiedz, że jest to przysługa za 1907 (przepuścił go z klasy)
 

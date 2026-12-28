@@ -2,8 +2,8 @@
 ## 📄 RAPORT POLICYJNY NR 0374-B/1925
 
 **Posterunek Główny Policji Miejskiej – [[1Bedford]], Connecticut**  
-**Data zgłoszenia:** #date 20 marca 1925 r.  
-**Godzina:** 18:15  
+**Data zgłoszenia:** #date 15 marca 1925 r.  
+**Godzina:** 19:15  
 **Funkcjonariusz prowadzący:** zastępca szefa [[Calvin Howard]]
 **Dotyczy:** Znalezienie ciała kobiety – domniemana ofiara morderstwa  
 **Miejsce zdarzenia:** Wschodnia alejka w obrębie[[Beaverwyck park]]
@@ -12,7 +12,7 @@
 
 ### 🔍 STRESZCZENIE:
 
-O godzinie 19:15 dyżurny otrzymał zgłoszenie od przypadkowego przechodnia o kobiecym ciele leżącym nieruchomo w krzakach wschodniego sektora parku. Patrol przybył na miejsce w ciągu 9 minut od zgłoszenia. Ciało należało do kobiety w wieku około 30 lat. Dokumenty wskazują na tożsamość: [[Clara Godzinsky - Żona Piotra]], zam. Benford, ul. #S_ Cottonwood_27.
+O godzinie 19:15 dyżurny otrzymał zgłoszenie od przypadkowego przechodnia o kobiecym ciele leżącym nieruchomo w krzakach wschodniego sektora parku. Patrol przybył na miejsce w ciągu 9 minut od zgłoszenia. Ciało należało do kobiety w wieku około 30 lat. Dokumenty wskazują na tożsamość: [[Clara Godzinsky - Żona Piotra]], zam. Bedford, ul. #S_ Cottonwood_27.
 
 ---
 

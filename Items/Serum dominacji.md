@@ -3,7 +3,7 @@ Sam przedmiot jednak, nie istniej jest on zamknięty w jajach. Na ich zewnętrzy
 #### [[Szyfr na Serum dominacji]]
 ---
 ###### **Opis ogólny:**  
-Serum Dominacji to mętny, zielonkawo-szary płyn zamknięty zwykle w małej fiolce wykonanej z kości zakrytej korkiem. Wewnątrz zawieszony jest skrystalizowany osad, który zdaje się lekko pulsować w świetle, choć żadna analiza nie wykazała źródła energii. Zgodnie z zachowanymi zapiskami, serum powstało przez [[Wężoludzie]], w wyniku połączenia rytualnej magii i alchemii.
+Serum Dominacji to mętny, zielonkawo-szary płyn zamknięty w jajach Wężoludzi. Jaja są bardzo wrażliwe, dlatego osłania je pojemnik wykonany z kości, zakryty korkiem. Wewnątrz zawieszony jest skrystalizowany osad, który zdaje się lekko pulsować w świetle, choć żadna analiza nie wykazała źródła energii. Zgodnie z zachowanymi zapiskami, serum powstało przez [[Wężoludzie]], w wyniku połączenia rytualnej magii i alchemii.
 
 ###### **Wyciągniecie serum z jaja:**
 By usunąć odpowiednio z jaja serum dominacji należy użyć specjalnego rytuału, którego szczegóły inkantacji zna jedynie wybrany najwyższy [[Wężoludzie]].

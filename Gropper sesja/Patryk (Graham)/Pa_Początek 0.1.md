@@ -1,6 +1,6 @@
 ### **Przed zapomnieniem**
 #### Przyczyna
- Na #S_Hudson_avenue jest bar „[[The Black Sieve]]”, popularnym wśród przemytników i szemranych typów z Benford. To miejsce, gdzie „nikt nic nie słyszał”.
+ Na #S_Hudson_avenue jest bar „[[The Black Sieve]]”, popularnym wśród przemytników i szemranych typów z Bedford. To miejsce, gdzie „nikt nic nie słyszał”.
 
 Pośrednik o pseudonimie **"[[Mr. Elroy]]"** – elegancki, nienaganny, ale „nie swój”, jakby tylko udawał człowieka z nizin społecznych. Mówi niewiele, ale jego nazwisko „krąży”.
 
@@ -45,7 +45,7 @@ Dokumenty są danymi zgromadzonymi przez pracodawcę dołączonymi do zadania le
 
 **Zawartość papierów/dokumentów:**
 #### 🏠 **Informacje o rezydencji:**
-**Adres**: Rezydencja [[Jonathan Argyle]]’a, willowa część Benford.
+**Adres**: Rezydencja [[Jonathan Argyle]]’a, willowa część Bedford.
 
 **Typ budynku**: Posępna, ogrodzona willa z lat 80. XIX wieku; wiele martwych punktów w systemie ochrony, ale stara instalacja elektryczna może sprawiać niespodzianki.
 

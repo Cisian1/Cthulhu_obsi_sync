@@ -1,5 +1,5 @@
 **WSTĘPNY RAPORT Z AUTOPSJI**  
-**[[Benford General Hospital]] | 14.03.1925 r.**  
+**[[Kostica]] | 16.03.1925 r.**  
 **Raport nr: CB-2411-W**  
 **Osoba badana:**  – kobieta, ok. 30–35 lat  
 **Zgłoszenie przyjęto:** godz. 05:14  
@@ -57,6 +57,6 @@ W chwili obecnej nie można jednoznacznie wskazać przyczyny zgonu.
 ---
 
 **Podpisano:**  
-_dr Eliza Morton_  
-Koroner, Central Bedford Police Department  
-20 marca 1925 r., 
+_dr Rebbeca Tensley_  
+Koroner miejski  
+16 marca 1925 r. 

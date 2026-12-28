@@ -1,7 +1,7 @@
 ***Wydanie Poranne – #date 17 marca 1925 r.***
 
 ## „Trzy śmierci jednej nocy”
-**Benford** – Nad ranem znaleziono ciała trzech osób w różnych częściach miasta. 
+**Bedford** – Nad ranem znaleziono ciała trzech osób w różnych częściach miasta. 
 Policja nie widzi między nimi związku i nie mówi, jak zginęli. Sąsiadka
 jednej z ofiar twierdzi, że wieczorem widziała mężczyznę z dużym tępym narzędziem.
 

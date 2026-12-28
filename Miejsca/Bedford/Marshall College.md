@@ -13,7 +13,7 @@ Jednym z najbardziej znanych profesorów Marshall College był Indiana Jones, kt
 ![[Pasted image 20250729192915.png]]
 ### 🏫 Struktura kampusu
 
-**Marshall College** to uczelnia zlokalizowana w stanie Connecticut, założona w 1836 roku. To prestiżowa, lecz kameralna instytucja, której budynki mają klasyczną architekturę z czerwonej cegły i jasnego piaskowca. Kampus emanuje spokojem i tradycją, otoczony przez alejki drzew, trawniki i ławki pamiętające poprzednie stulecie. To właśnie tutaj profesor Stan prowadzi swoje badania i wykłady, otoczony duchami przeszłości, symbolami nauki oraz cieniami nadciągającej grozy.
+**Marshall College** to uczelnia zlokalizowana w stanie Connecticut, założona w 1772 roku (kolegium od 1853). To prestiżowa, lecz kameralna instytucja, której budynki mają klasyczną architekturę z czerwonej cegły i jasnego piaskowca. Kampus emanuje spokojem i tradycją, otoczony przez alejki drzew, trawniki i ławki pamiętające poprzednie stulecie. To właśnie tutaj profesor Stan prowadzi swoje badania i wykłady, otoczony duchami przeszłości, symbolami nauki oraz cieniami nadciągającej grozy.
 
 **Główna sala wykładowa** 
 Reprezentacyjny budynek uczelni z szerokimi schodami, masywnymi kolumnami i wysokimi oknami. Mieści największe aule oraz biura dziekana. To centrum akademickie kampusu, gdzie odbywają się wykłady i ważne zebrania.
