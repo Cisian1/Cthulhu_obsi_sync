@@ -11,9 +11,9 @@ Zaczął szukać. Nie wie jak długo. Trafił na wzmiankę o KDSL z siedziba w G
 
 Gracze z pierwszej kampanii byli wtedy w środku. Spojrzeli na niego — młody, wyraźnie obsesyjny, mówi o snach i ojcu który "jest gdzieś indziej." Nikt nie potraktował go poważnie. 
 
-Przebywając w [[1Benford]] dostał sen, który zaprowadził go do biblioteki. Necronomicon nie był wyeksponowany. Był na jednej z półek, z opisany jako "do opracowania", bez szczególnego zabezpieczenia bo nikt nie wiedział jeszcze co dokładnie robi. Daniel nie był okultystą — ale umiał czytać, a sen tej nocy był wyjątkowo wyraźny. Miasto. Głos. Tym razem jakby bliżej. 
+Przebywając w [[1Bedford]] dostał sen, który zaprowadził go do biblioteki. Necronomicon nie był wyeksponowany. Był na jednej z półek, z opisany jako "do opracowania", bez szczególnego zabezpieczenia bo nikt nie wiedział jeszcze co dokładnie robi. Daniel nie był okultystą — ale umiał czytać, a sen tej nocy był wyjątkowo wyraźny. Miasto. Głos. Tym razem jakby bliżej. 
 
-Daniel nie był magiem, po prostu czytał fonetycznie teksty wskazane mu w snach. Ale zrobił to w [[1Benford]] – mieście, w którym rzeczywistość jest podziurawiona Wyrwami (o czym badacze wiedzą od Powalla). Próba rzucenia zaklęcia z Necronomiconu w mieście o tak cienkiej tkance rzeczywistości zadziałała jak rzucenie zapałki do beczki prochu. Bariera pękła całkowicie, wciągając Daniela bezpośrednio do Krainy Snów. A książka ma trafić w ręce [[Nyarlathotep]] zgodnie z jego planem. #Pos  
+Daniel nie był magiem, po prostu czytał fonetycznie teksty wskazane mu w snach. Ale zrobił to w [[1Bedford]] – mieście, w którym rzeczywistość jest podziurawiona Wyrwami (o czym badacze wiedzą od Powalla). Próba rzucenia zaklęcia z Necronomiconu w mieście o tak cienkiej tkance rzeczywistości zadziałała jak rzucenie zapałki do beczki prochu. Bariera pękła całkowicie, wciągając Daniela bezpośrednio do Krainy Snów. A książka ma trafić w ręce [[Nyarlathotep]] zgodnie z jego planem. #Pos  
 
 Daniel myśli, że jest bohaterem ratującym ojca i szuka w Krainie Snów sposobu na odblokowanie "Bramy Dusz". Prawda jest taka, że rytuały z Necronomiconu, które tam wykonuje, niszczą fundamenty samej Krainy Snów. Nyarlathotep zrobił z niego żywą bombę zegarową – ludzkie narzędzie, które zburzy barierę chroniącą Ziemię od wewnątrz, otwierając drogę dla Cthulhu i ostatecznej zagłady.
 

@@ -7,13 +7,13 @@
 - Rodzice byli załamani, winili oni Nathaniela
 - Przez następne miesiące popadli oni w marazm szczególnie Pyotr został przez swoja żonę ratowany przed popełnieni 3 prób samobójczych - on żył bo był wspierany, a ona żyłą bo wspierała
 - 06.1912 rozpętała się ogromna burza, a piorun strzelił w lokalne stare drzewo. Wszystkie liście z niego spadły, a na jego gałęziach zostały znalezione wszystkie zaginione ciała.
-- Przez gorliwe modlenie/błaganie o pomoc w moment stałą się naczyniem dla [[Yith]], kiedy to Pyotr zapomniał o całej egzystencji swojej córki, żyjąc błogo przeprowadzając się jednocześnie do [[1Benford]] 
+- Przez gorliwe modlenie/błaganie o pomoc w moment stałą się naczyniem dla [[Yith]], kiedy to Pyotr zapomniał o całej egzystencji swojej córki, żyjąc błogo przeprowadzając się jednocześnie do [[1Bedford]] 
 
 ### Intro Geneza
 Geneza:
 Grupa naukowców zaprzęgniętych przez [[G.H.I.P]] do tajnych eksperymentów nad jednym z okazów złapanych na obrzeżach miasta. [[Orval Hegan]] został wytropiony przez jednego z agentów ([[Nick Webb]]), kiedy doszło do próby schwytania został zabity, nie wzięty żywcem (ups). 
 
-Żona Piotra współpracowała (jako naczynie Yith sama zabiegała o tę pracę) z nimi jako jedna z naukowców pracujących na uniwersytecie w [[1Benford]].
+Żona Piotra współpracowała (jako naczynie Yith sama zabiegała o tę pracę) z nimi jako jedna z naukowców pracujących na uniwersytecie w [[1Bedford]].
 Mijały tygodnie pracy nad obcym.
 
 Elementy pokrewne żony Piotra z [[Yith]] został zaobserwowany przez jednego z badaczy, którego nie powinno tam wtedy być ( #Pos rozbuduj tę postać), zgodnie z zasadami przekazał informacje te dalej. Po paru dniach sekretnej obserwacji nad żoną Piotra agenci postanowili interweniować i pochwycić możliwie zagrażająca postać. Doszło do szamotaniny i żona Piotra umarła. Następnie przez została przebadana pod tymi samymi warunkami jakie zostały zaobserwowane przy pierwszym obiekcie badanym. ( #Pos opisz element badań u postaci lub jakiś notatki, mogło być tak, że wyniki zostały sfałszowane przez innego Yith) 

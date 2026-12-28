@@ -12,7 +12,7 @@ PS: zabrał dwa jaja.
 
 
 ### Jak działają wyrwy
-Wyrwy w okolicy [[1Benford]] tworzą się tymczasowo, ze względu na zamknięte pozostałe cztery ([[Miejsce R'lyeh]]). Podczas każdego codziennego uderzenia około południa (nigdy nie jest to równa 12) wyrwa może pojawić się lub uwolnić z siebie potworności.
+Wyrwy w okolicy [[1Bedford]] tworzą się tymczasowo, ze względu na zamknięte pozostałe cztery ([[Miejsce R'lyeh]]). Podczas każdego codziennego uderzenia około południa (nigdy nie jest to równa 12) wyrwa może pojawić się lub uwolnić z siebie potworności.
 Tak długo jak są SYNCHRONICZNE raczej się to nie stanie.
 
 [[Willie Maiden]] lub inne postacie zarażone chorobą z wyrw mogą się przemienić/ otrzymać efekt przy wybiciu dzwona, lecz są w stanie to zwalczyć, co jest trudne.

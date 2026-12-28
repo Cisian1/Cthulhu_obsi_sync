@@ -34,7 +34,7 @@ Graham obudził się gdzieś w dokach, można dokładniej powiedzieć, że w nap
 
 #### <span style="color:rgb(0, 176, 240)">Co zrobi?</span>
 ##### **Może powrócić do mieszkania**
- Graham mieszka #S_ John st.  - Opis mieszkania:[[1Benford]]
+ Graham mieszka #S_ John st.  - Opis mieszkania:[[1Bedford]]
 	 Mała, ciasna kawalerka na trzecim piętrze kamienicy . Wnętrze niemal całkowicie pozbawione dekoracji — jedynie pojedynczy obraz przekrzywiony nad łóżkiem, przedstawiający mglisty krajobraz. Stare, skrzypiące łóżko ze sprężynami, obok niego nocna szafka z ukrytym dnem na podręczne kosztowności i notatki. Kuchnia to właściwie jedno zniszczone palenisko i zlew z cieknącym kranem.
 	Na parapecie często leżą drobne narzędzia do włamań i nielegalnie zdobyte papiery. W kącie stoi rozklekotana szafa z podwójnym dnem — idealna na schowanie łupów. W powietrzu unosi się lekki zapach kurzu, tytoniu i starego drewna. Światło wpada przez cienkie, pożółkłe zasłony, tworząc w mieszkaniu klimat półcienia — idealny, by pozostać niezauważonym.
 

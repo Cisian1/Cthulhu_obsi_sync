@@ -10,7 +10,7 @@ obsidianUIMode: preview
 
 | ![[Obrazek_Benford.png\|hsmall+wsmall+center]] | ![[mindtreee.jpg\|hsmall+wsmall+center]] |
 | ---------------------------------------------- | ---------------------------------------- |
-| [[1Benford\|Mapa Miasta]]                      | [[Kręgosłup.canvas\|Scenariusz]]         |
+| [[1Bedford\|Mapa Miasta]]                      | [[Kręgosłup.canvas\|Scenariusz]]         |
 > [!note|tabela] Postacie
 > ```dataview
 > TABLE WITHOUT ID

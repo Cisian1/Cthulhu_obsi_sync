@@ -1,7 +1,7 @@
 ##### Zawartość raportu:
 ## 📄 RAPORT POLICYJNY NR 0374-B/1925
 
-**Posterunek Główny Policji Miejskiej – [[1Benford]], Connecticut**  
+**Posterunek Główny Policji Miejskiej – [[1Bedford]], Connecticut**  
 **Data zgłoszenia:** #date 20 marca 1925 r.  
 **Godzina:** 18:15  
 **Funkcjonariusz prowadzący:** zastępca szefa [[Calvin Howard]]

@@ -1,5 +1,5 @@
 Link: https://indianajones.fandom.com/wiki/Bedford
-## **Benford — notatka ogólna (wersja MG)**
+## **Bedford — notatka ogólna (wersja MG)**
 
 ### Lokalizacja
 Benford to średniej wielkości miasto położone na wschodnim wybrzeżu Stanów Zjednoczonych, w stanie Massachusetts, około 70 km na północ od Arkham i 100 km od Bostonu. Leży nad rzeką **Connecticut**, otoczone jest przez gęste lasy oraz niewielkie pasma wzgórz. (zajmuje miejsce Holyoke)

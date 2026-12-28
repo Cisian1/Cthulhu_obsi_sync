@@ -72,7 +72,7 @@ Oficer [[James Waterhouse]] poszedł już do domu, lecz znajduje się w nim paru
 
 ##### Pójście do kostnicy w Szpitalu [[Benford General Hospital]]
 **Opis sceny:**
-[[Benford General Hospital]] w [[1Benford]] powstał jeszcze pod koniec XIX wieku i z zewnątrz przypomina bardziej sierociniec niż placówkę medyczną. 
+[[Benford General Hospital]] w [[1Bedford]] powstał jeszcze pod koniec XIX wieku i z zewnątrz przypomina bardziej sierociniec niż placówkę medyczną. 
 
 Kostnica znajduje się w jego najstarszym skrzydle, głęboko pod ziemią, z dala od głównych ciągów komunikacyjnych. Kręte schody prowadzą do piwnic, gdzie powietrze jest przesycone chłodem, formaliną i wilgocią. Światło jarzeniówek drga jak w starym filmie. 
 
