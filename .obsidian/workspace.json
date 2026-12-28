@@ -126,7 +126,10 @@
               "state": {
                 "file": "Items/Śnienie Zmarłego Boga.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Śnienie Zmarłego Boga"
@@ -165,9 +168,26 @@
               "icon": "lucide-file",
               "title": "Pete Powall"
             }
+          },
+          {
+            "id": "5210045af36e9cc7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Postacie/Postacie poboczen/NPC/Rodzina Lowther.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Rodzina Lowther"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -398,14 +418,15 @@
       }
     ]
   },
-  "active": "6fc0c32d722dbb19",
+  "active": "5210045af36e9cc7",
   "lastOpenFiles": [
-    "Postacie/Postacie poboczen/Pete Powall.md",
+    "Miejsca/Bedford/1Bedford.md",
     "DMscreen.md",
+    "Postacie/Postacie poboczen/Pete Powall.md",
+    "Items/Śnienie Zmarłego Boga.md",
     "Zagadki/Cela nr4.md",
     "Invisible/Kręgosłup.canvas",
     "Postacie/Postacie poboczen/NPC/Rodzina Lowther.md",
-    "Miejsca/Bedford/1Bedford.md",
     "Items/Teoretyczne aspekty wyrw w strukturze rzeczywistości.md",
     "Postacie/Postacie poboczen/Nick Webb.md",
     "Notatki z sesji/2026-11-14.md",
