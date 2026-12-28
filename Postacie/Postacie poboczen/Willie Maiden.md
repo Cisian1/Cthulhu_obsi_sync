@@ -17,7 +17,7 @@ Tak długo jak są SYNCHRONICZNE raczej się to nie stanie.
 
 [[Willie Maiden]] lub inne postacie zarażone chorobą z wyrw mogą się przemienić/ otrzymać efekt przy wybiciu dzwona, lecz są w stanie to zwalczyć, co jest trudne.
 
-##### Statystyki
+### Statystyki
 ```coc7-karta
 {
   "name": "Willie Maiden - Potwór z wyrwy",
