@@ -5,7 +5,7 @@ poczytalnosc: 65
 poczytalnosc_max: 89
 opis: "55"
 ---
-**Dr Pyotr Godzinsky (30 lat) :**
+**Dr Pyotr Godzinsky (38 lat) :**
 
 - **Pochodzenie i wykształcenie:** Syn polskich emigrantów. Absolwent medycyny na Uniwersytecie w Waszyngtonie. Posiada biegłą wiedzę z zakresu łaciny, chemii organicznej, biologii oraz psychologii zachowań ludzkich.
     
