@@ -5,3 +5,5 @@ Rodzina zamieszkująca w domu poprzednio należącym do [[Pete Powall]].
 - Ferdinand Lowther - ojca 
 - Arrie Lowther - matki
 - Carolyn Lowther - córki
+
+### Miejsce tajnej pownicy
