@@ -1,22 +1,30 @@
-Cela ta jest pełna sadzy oraz zwęgleń pozostawionych po pożarze. Jedyne co odróżnia się od całości to postura człowieka na środku.
+Cela jest pełna sadzy i zwęgleń po pożarze. Jedyne, co się wyróżnia, to sylwetka człowieka na środku podłogi.
 
-Widać że sadza zmywa się pod wpływem wody znika ale zostawię po sobie pewne elementy, które się nie zmywają widać jakiś dziwny znak - jest to literka po Yithiańsku.
+Sadza zmywa się wodą, ale zostawia ślady, które nie znikają: literę w języku Yith i rysunek na ścianie. Pokazuje historię mieszkańca celi: cztery wieże, cichy kamerton, miasto pod lodem, statek, tę celę i dom. W domu jest zakreskowane pomieszczenie, a obok stoi spalona tabliczka z nazwą ulicy: *SCOTLAND PLANK RD*.
 
-Po przeczytaniu wokół postury słowa zadania pokazują na >> *"Odrzuć bóle od prawd! Przeżyłem to trzy razy... podzielony pomiędzy trzema ciałami, wtedy doznałem oświecenia. I ono mnie przeraża"*
+![[Cela4 mural Pete.png]]
 
-Na ścianie dookoła pokoju widać sinusoidę z:
-- Maksymami: **1240**, **950**, **1500**.
-- Minimami: **407**, **117**, **667**.
+**Napis wokół sylwetki:**
+> *"Odrzuć bóle od prawd! Przeżyłem to trzy razy... między trzema ciałami, wtedy doznałem oświecenia. I ono mnie przeraża."*
 
-Pod sufitem widać napisy (Prawdy), niektóre w Yithiańskim: _"PRAWDA"_, _"WIDZĘ WSZYSTKO"_, _"NIESKOŃCZONA MOC"_, _"KOSMICZNY UMYSŁ"_.
+**Zdanie wśród bohomazów:**
+> *"Zostawiłem je tam, gdzie nikt nie szuka, bo nikt nie wie, że tam jest."*
 
-Nad podłogą (Bóle): _"BÓL CIAŁA"_, _"SŁABOŚĆ"_, _"GNIJĄCE MIĘSO"_, _"PŁONĘ"_, _"ZBYT SŁABY"_.
+**Sinusoida na ścianie:**
+- Maksima: **118**, **96**, **143**
+- Minima: **61**, **79**, **88**
 
-**Matematyka daje odpowiedź:**
+**Pod sufitem (Prawdy):** "PRAWDA", "WIDZĘ WSZYSTKO", "NIESKOŃCZONA MOC", "KOSMICZNY UMYSŁ".
+**Nad podłogą (Bóle):** "BÓL CIAŁA", "SŁABOŚĆ", "GNIJĄCE MIĘSO", "PŁONĘ", "ZBYT SŁABY".
 
-- Prawda (Góry): 1240 + 950 + 1500 = 3690
-- Ból (Doły): 407 + 117 + 667 = 1191
-- Odrzucenie bólu od prawdy (3690 - 1191) = 2499
-- *Między trzema ciałami* przez 3 noce = 833 kc
+#DM **Rozwiązanie:**
+- Prawda (góry): 118 + 96 + 143 = 357
+- Ból (doły): 61 + 79 + 88 = 228
+- Odrzucenie bólu od prawdy: 357 − 228 = 129
+- Między trzema ciałami: 129 ÷ 3 = **43**
 
-Jest to wartość kilocykli ustawiona na radiu daje rytmiczny szum, który podczas zbliżania się do miejsca docelowego kasuje szum i jest kompletna cisza
+Numer **43** + ulica z tabliczki = **New Scotland Plank Road 43**, czyli dom Pete'a z zakreskowanym pomieszczeniem. Wynik dzieli się przez 3 bez reszty, co potwierdza, że gracze idą dobrą drogą.
+
+#DM **Furtka:** teczka pacjenta nr 4 w archiwum szpitala ma ten sam adres i notatkę o kamertonie zostawionym w domu.
+
+#DM **Wskazówka o pomieszczeniu:** rysunek (zakreskowane pomieszczenie w domu) i zdanie o miejscu, gdzie nikt nie szuka. Gdzie jest wejście i jak się tam dostać, gracze odkrywają dopiero w domu (schody, pierwszy stopień).
