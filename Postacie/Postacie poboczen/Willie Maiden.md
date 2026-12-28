@@ -1,4 +1,4 @@
-Student [[Marshall College]], oraz pomocnik [[Prof. Hubert Norton (uni)]] w jego badaniach.
+Student [[Marshall College]], oraz pomocnik [[Prof. Hubert Norton (uni)]] w jego badaniach. Mieszka w akademiku C15 pokój 17.
 Należy do kółka malarskiego
 **Wygląd**: roztrzepany 
 ### Przemiana w potwora

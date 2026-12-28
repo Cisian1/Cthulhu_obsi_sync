@@ -48,7 +48,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Gropper sesja/By date/19 marca 1925.md",
+                "file": "Notatki z sesji/2026-12-06.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -56,28 +56,11 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "19 marca 1925"
-            }
-          },
-          {
-            "id": "24057f0a3af29c72",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Postacie/Postacie poboczen/Nick Webb.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Nick Webb"
+              "title": "2026-12-06"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       },
       {
         "id": "6952de52dd7fb857",
@@ -336,19 +319,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "24057f0a3af29c72",
+  "active": "a9a5ef66cfe4896c",
   "lastOpenFiles": [
+    "Notatki z sesji/1Quest tracker.md",
+    "Notatki z sesji/2026-12-06.md",
+    "Postacie/Postacie poboczen/Willie Maiden.md",
+    "DMscreen.md",
     "Gropper sesja/By date/19 marca 1925.md",
     "Postacie/Postacie poboczen/Nick Webb.md",
-    "Notatki z sesji/2026-12-06.md",
-    "Notatki z sesji/1Quest tracker.md",
     "Notatki z sesji/2026-11-14.md",
-    "DMscreen.md",
     "Assets/Templates/naglowki sesji.md",
     "Invisible/Kręgosłup.canvas",
     "Miejsca/Benford/1Benford.md",
     "Potworności/Shagooth.md",
-    "Postacie/Postacie poboczen/Willie Maiden.md",
     "Gropper sesja/By date/16 marca 1925.md",
     "Gropper sesja/Patryk (Graham)/Wizje.md",
     "Gazety/# The Benford Herald, Vol. 7, No. 13.md",

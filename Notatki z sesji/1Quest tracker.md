@@ -37,6 +37,7 @@ opis: Questy
 - ***BG nie wiedzą, że [[Yith]] stworzyli i uciekają przez [[Shagooth]]***
 ###### 2026-11-14-Yith
 - Zbadali pokój [[16 marca 1925#Zawartość gabinetu żony Pyotra| dr. Godzińskiej]], gdzie odkryli że [[Nick Webb]] jest umoczony oraz wyciągnęła ona wspomniana od [[Orval Hegan]]
+###### 2026-12-06-Yith
 - Przeczytali znaki na ciele [[Clara Godzinsky - Żona Piotra]] i podczas ich czytania pojawił się [[Shagooth]].  
 
 ### [[Nyarlathotep]]
