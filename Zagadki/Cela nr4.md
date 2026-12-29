@@ -24,7 +24,7 @@ Sadza zmywa się wodą, ale zostawia ślady, które nie znikają: literę w jęz
 - Odrzucenie bólu od prawdy: 357 − 228 = 129
 - Między trzema ciałami: 129 ÷ 3 = **43**
 
-Numer **43** + ulica z tabliczki = **New Scotland Plank Road 43**, czyli dom Pete'a z zakreskowanym pomieszczeniem. Wynik dzieli się przez 3 bez reszty, co potwierdza, że gracze idą dobrą drogą.
+Numer **43** + ulica z tabliczki = **Scotland Plank Road 43**, czyli dom Pete'a z zakreskowanym pomieszczeniem. Wynik dzieli się przez 3 bez reszty, co potwierdza, że gracze idą dobrą drogą.
 
 #DM **Furtka:** teczka pacjenta nr 4 w archiwum szpitala ma ten sam adres i notatkę o kamertonie zostawionym w domu.
 
