@@ -1,10 +1,10 @@
 ### [[G.H.I.P]]
-Jest to jeden z agentów [[G.H.I.P]], umiejscowiony przez [[Chuck Lorentz]] w [[1Bedford]]. Jako jego wtyka w tym miejscu gdzie jest jego łącznikiem z [[Wężoludzie]] i [[Doktor von Kaltza]].
+Jest to jeden z agentów [[G.H.I.P]], umiejscowiony przez [[Chuck Lorentz]] w [[1Benford]]. Jako jego wtyka w tym miejscu gdzie jest jego łącznikiem z [[Wężoludzie]] i [[Doktor von Kaltza]].
 
 ### [[Nyarlathotep]] - podwójny agent
-Jednak jest on nadrzędnie podwładnym [[Nyarlathotep]], dla którego szpieguje i [[G.H.I.P]], [[Wężoludzie]] oraz [[Konsorcjum Przejścia]] by mieć pełen obraz na to jak wygląda świat/ [[1Bedford]]. Chce znać ich poczynania, by móc kontrolować ich ruchy.
+Jednak jest on nadrzędnie podwładnym [[Nyarlathotep]], dla którego szpieguje i [[G.H.I.P]], [[Wężoludzie]] oraz [[Konsorcjum Przejścia]] by mieć pełen obraz na to jak wygląda świat/ [[1Benford]]. Chce znać ich poczynania, by móc kontrolować ich ruchy.
 
-Nyarlathotep chce kontrolować chaos w mieście. Później: Daniel rozrywa Krainę Snów (DM: w rzeczywistości przerywa cudzy sen, nie pokazywać wprost czyj), Nyarlathotep zdobywa od Pete'a wiedzę o ukrytych/zniwelowanych wyrwach, robi chaos rękami innych organizacji i znika w tłumie.
+Nyarlathotep chce kontrolować chaos w mieście. Później: Daniel rozrywa Krainę Snów, Nyarlathotep zdobywa od Pete'a wiedzę o ukrytych/zniwelowanych wyrwach, robi chaos rękami innych organizacji i znika w tłumie.
 
 ### Zawartość domu
 Dom znajduje się na #S_ Spencer st. 9
@@ -68,7 +68,7 @@ Teczka służbowa, brudnopis wsunięty za okładkę.
 >Ładunek: 1 skrzynia, materiał medyczny, chłodzony
 >Odbiór: [[Kostica]]
 >Cel: centrala [[G.H.I.P]]
->Termin: środa, 18.III, przed świtem
+>Termin: środa, 17.III, przed świtem
 >*Nie otwierać. N. Webb*
 
 ##### Biurko: [[Konsorcjum Przejścia]]
@@ -100,9 +100,9 @@ Sygnet w aksamitnym woreczku i zaproszenie:
 | Prof. Hubert Norton       | gabinet, czytelnia archiwum | "pracuje nocami. Coś owalnego, nie wypuszcza z pokoju" |
 | Prof. Stan Jones Jr.      | biuro A123, dom             | "był na wyprawie w 1919. Dzienniki?"                   |
 | Prof. Leonard Suthmeer    | Katedra Teologii            | "stare zapiski o kultach węży. Nic o samych okazach"   |
-| Prof. Jeremiah Carrington | Dom na Hurbert st.          | "spis skrzyń sprawdzony, brak"                         |
+| Prof. Jeremiah Carrington | Muzeum Uniwersyteckie       | "spis skrzyń sprawdzony, brak"                         |
 | Prof. Elmer Xavier        | Katedra Nauk Przyrodniczych | "pytał, po co mi to. Uważać"                           |
-| Dr. Pete Powell           |                             |                                                        |
+| Doktor Pete Powell        | dom                         | "nie pozostawił po sobie śladu"                        |
 *Szukać: dzienniki z podróży, notatki z wykopalisk, kwity celne. Kosztowności zostawiać.*
 - DM: szukają jaj [[Wężoludzie]], słowo "jajo" nie pada.
 

@@ -6,7 +6,7 @@
       {
         "id": "a7d0214693900265",
         "type": "tabs",
-        "dimension": 46.35989010989011,
+        "dimension": 47.79722389861195,
         "children": [
           {
             "id": "1c71af82f6abd09d",
@@ -50,13 +50,12 @@
               "title": "DMscreen"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       },
       {
         "id": "6952de52dd7fb857",
         "type": "tabs",
-        "dimension": 53.64010989010989,
+        "dimension": 52.20277610138805,
         "children": [
           {
             "id": "e807eef53915de92",
@@ -94,8 +93,8 @@
               "state": {
                 "file": "Invisible/Kręgosłup.canvas",
                 "viewState": {
-                  "x": 7763.683005099587,
-                  "y": -9050.165249710502,
+                  "x": 7709.506399954106,
+                  "y": -8929.212828920592,
                   "zoom": -0.333333333333333
                 }
               },
@@ -308,15 +307,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d7901d08c0091414",
+  "active": "1c71af82f6abd09d",
   "lastOpenFiles": [
-    "Postacie/Postacie poboczen/Willie Maiden.md",
-    "DMscreen.md",
     "Invisible/Kręgosłup.canvas",
+    "Postacie/Postacie poboczen/Willie Maiden.md",
+    "Postacie/Postacie poboczen/Nick Webb.md",
+    "DMscreen.md",
     "Organizacje/Instytut Odnowy Dziedzictwa.md",
     "Gropper sesja/By date/16 marca 1925.md",
     "Items/Zapominana wiedza.md",
-    "Postacie/Postacie poboczen/Nick Webb.md",
     "Miejsca/Benford/Bedford General Hospital.md",
     "Miejsca/Benford/Bedford Medical Institute.md",
     "Items/Zapominana wiedza-Cisian_Lap.md",
