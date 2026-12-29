@@ -46,7 +46,7 @@ Na stole stoją trzy kryształowe misy o różnej wielkości oraz smyczek. **Roz
 - **Zbyt dużo wody:** Kształt zaczyna się rozmywać i tracić stabilność. Trzeba odlać kroplę.
 - **Idealny poziom:** Gdy woda zrówna się ze śladem na szkle, dźwięk staje się krystalicznie czysty. Pył "zaskakuje" w idealny, sześcioboczny wzór Spoczynku. Powietrze staje się rześkie, a obcy Kamerton w kraterze całkowicie zamiera.
 
-Kiedy wzór 68b zastyga w powietrzu, wibracje pokrywy słabną. Ktoś musi podejść do krateru, fizycznie podważyć ciężki, ołowiany właz **(test Siły)** i użyć znalezionych na biurku **ciężkich szczypiec z taśmą izolacyjną oraz grubych rękawic**. Dziennik z listopada 1864 wyraźnie ostrzega, że chwycenie go gołymi rękami kończy się rozerwaniem umysłu. Muszą przenieść milczący Kamerton do otwartej kasetki i zatrzasnąć wieko.
+Kiedy wzór 63b zastyga w powietrzu, wibracje pokrywy słabną. Ktoś musi podejść do krateru, fizycznie podważyć ciężki, ołowiany właz **(test Siły)** i użyć znalezionych na biurku **ciężkich szczypiec z taśmą izolacyjną oraz grubych rękawic**. Dziennik z listopada 1864 wyraźnie ostrzega, że chwycenie go gołymi rękami kończy się rozerwaniem umysłu. Muszą przenieść milczący Kamerton do otwartej kasetki i zatrzasnąć wieko.
 
 #### Figury Chladiego
 Regularne figury tworzone przez drobinki materiału stałego (np. piasek, sól lub opiłki korka), gromadzące się w węzłach fali stojącej na drgającej sprężystej płytce. Kształt i liczba obszarów węzłów i strzałek zależy od częstotliwości siły wymuszającej drgania i od częstości drgań własnych płytki Podczas tych drgań drobinki materiału stałego znajdującego się na płycie zsypują się do pozycji linii węzłowych fali, tworząc figury Chladniego o różnych kształtach.
