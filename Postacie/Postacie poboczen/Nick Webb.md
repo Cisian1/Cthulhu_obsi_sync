@@ -93,7 +93,7 @@ Aksamitne etui, mętny filetowy płyn, karteczka: *"3 krople wieczorem. Nie prze
 
 ##### Podwójne dno: [[Instytut Odnowy Dziedzictwa]]
 Sygnet w aksamitnym woreczku i zaproszenie:
-> *Instytut Odnowy Dziedzictwa ma zaszczyt zaprosić na wieczór poświęcony kierunkom ewolucji i prawdziwemu potencjałowi człowieka. Sobota, 21 marca 1925. Obowiązuje sygnet.*
+> *Instytut ma zaszczyt zaprosić na wieczór poświęcony kierunkom ewolucji i prawdziwemu potencjałowi człowieka. Sobota, 21 marca 1925. Obowiązuje sygnet.*
 
 | Nazwisko                  | Gdzie szukał                | Dopisek                                                |
 | ------------------------- | --------------------------- | ------------------------------------------------------ |
