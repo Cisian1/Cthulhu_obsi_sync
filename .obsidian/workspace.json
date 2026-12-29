@@ -94,8 +94,8 @@
               "state": {
                 "file": "Invisible/Kręgosłup.canvas",
                 "viewState": {
-                  "x": 7804.000478696224,
-                  "y": -9305.929222839159,
+                  "x": 7763.683005099587,
+                  "y": -9050.165249710502,
                   "zoom": -0.333333333333333
                 }
               },
@@ -118,7 +118,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -308,12 +308,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bdfa2027e034b70e",
+  "active": "d7901d08c0091414",
   "lastOpenFiles": [
-    "Invisible/Kręgosłup.canvas",
-    "DMscreen.md",
-    "Organizacje/Instytut Odnowy Dziedzictwa.md",
     "Postacie/Postacie poboczen/Willie Maiden.md",
+    "DMscreen.md",
+    "Invisible/Kręgosłup.canvas",
+    "Organizacje/Instytut Odnowy Dziedzictwa.md",
     "Gropper sesja/By date/16 marca 1925.md",
     "Items/Zapominana wiedza.md",
     "Postacie/Postacie poboczen/Nick Webb.md",
