@@ -6,7 +6,7 @@
       {
         "id": "a7d0214693900265",
         "type": "tabs",
-        "dimension": 47.0467032967033,
+        "dimension": 46.35989010989011,
         "children": [
           {
             "id": "1c71af82f6abd09d",
@@ -83,7 +83,7 @@
       {
         "id": "6952de52dd7fb857",
         "type": "tabs",
-        "dimension": 52.9532967032967,
+        "dimension": 53.64010989010989,
         "children": [
           {
             "id": "e807eef53915de92",
@@ -135,9 +135,9 @@
               "state": {
                 "file": "Invisible/Kręgosłup.canvas",
                 "viewState": {
-                  "x": 7975.750424601127,
-                  "y": -9579.702513986116,
-                  "zoom": -0.6666666666666663
+                  "x": 9563.098240060745,
+                  "y": -9514.668370322795,
+                  "zoom": -1.666666666666666
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -336,6 +336,9 @@
   },
   "active": "d7901d08c0091414",
   "lastOpenFiles": [
+    "Items/Zapominana wiedza.md",
+    "Invisible/Kręgosłup.canvas",
+    "Postacie/Postacie poboczen/Nick Webb.md",
     "Miejsca/Benford/Bedford General Hospital.md",
     "Miejsca/Benford/Bedford Medical Institute.md",
     "Items/Zapominana wiedza-Cisian_Lap.md",
@@ -362,11 +365,8 @@
     "Assets/Templates/naglowki sesji-Cisian_Lap.md",
     "Miejsca/Bedford/The Nasty Clams.md",
     "Miejsca/Bedford/The Crimson Window.md",
-    "Miejsca/Bedford/Stacja pociągowa.md",
-    "Miejsca/Bedford/The Black Sieve.md",
     "Miejsca/Bedford",
     "Assets/Photos/Cela4 mural Pete.png",
-    "Invisible/Kręgosłup.canvas",
     "Assets/Photos/image-7.png",
     "Gropper sesja/Sny (sceny)/Droga poszukiwań Yith.canvas",
     "Postacie/Postacie poboczen/NPC",
