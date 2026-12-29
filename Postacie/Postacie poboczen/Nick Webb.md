@@ -68,19 +68,19 @@ Teczka służbowa, brudnopis wsunięty za okładkę.
 >Ładunek: 1 skrzynia, materiał medyczny, chłodzony
 >Odbiór: [[Kostica]]
 >Cel: centrala [[G.H.I.P]]
->Termin: środa, 17.III, przed świtem
+>Termin: środa, 17.III, o 14
 >*Nie otwierać. N. Webb*
 
 ##### Biurko: [[Konsorcjum Przejścia]]
 Mały czarny notes, plamy po kawie.
 >*The Crimson Window, North Hawk 37*
 >
-*9.III, 21:10. J.A. wchodzi. Za nim R.W. i dwóch, których nie znam. Zasłony zaciągnięte.*
-*10.III. Sześcioro. Zawsze sześcioro.*
-*11.III. Żona jednego z nich krzyczała na schodach o dziecku. Wyprowadzili ją tylnym wyjściem.*
-*12.III. Portier mówi, że śnią to samo. Miasto we mgle, "światło krzywe".*
-*13.III. Płacą profesorom za badania o jakimś rytuale. Granty duże, pytań brak.*
-*14.III. J.A. wściekły. Szukają Oka. Chłopak, który je wyniósł, ma być znaleziony przez nich jako pierwszy.*
+*10.III, 21:10. J.A. wchodzi. Za nim R.W. i dwóch, których nie znam. Zasłony zaciągnięte.*
+*11.III. Sześcioro. Zawsze sześcioro.*
+*12.III. Żona jednego z nich krzyczała na schodach o dziecku. Wyprowadzili ją tylnym wyjściem.*
+*13.III. Portier mówi, że śnią to samo. Miasto we mgle, "światło krzywe".*
+*14.III. Płacą profesorom za badania o jakimś rytuale. Granty duże, pytań brak.*
+*15.III. J.A. wściekły. Szukają Oka. Chłopak, który je wyniósł, ma być znaleziony przez nich jako pierwszy.*
 - DM: J.A. to [[Jonathan Argyle]], "chłopak" to Graham.
 
 
