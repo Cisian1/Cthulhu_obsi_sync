@@ -6,7 +6,7 @@
       {
         "id": "a7d0214693900265",
         "type": "tabs",
-        "dimension": 45.14182257091128,
+        "dimension": 47.0467032967033,
         "children": [
           {
             "id": "1c71af82f6abd09d",
@@ -16,90 +16,74 @@
               "state": {
                 "file": "Postacie/Postacie poboczen/Nick Webb.md",
                 "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "source": false
               },
               "icon": "lucide-file",
               "title": "Nick Webb"
             }
           },
           {
-            "id": "b98600d84d3e791d",
+            "id": "ffff535a0605e9ed",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DMscreen.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "file": "Organizacje/Instytut Odnowy Dziedzictwa.md",
+                "mode": "source",
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "DMscreen"
+              "title": "Instytut Odnowy Dziedzictwa"
             }
           },
           {
-            "id": "a9a5ef66cfe4896c",
+            "id": "d5c2dc4d85c0ace5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Items/Teoretyczne aspekty wyrw w strukturze rzeczywistości.md",
+                "file": "Gropper sesja/By date/16 marca 1925.md",
                 "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "Teoretyczne aspekty wyrw w strukturze rzeczywistości"
+              "title": "16 marca 1925"
             }
           },
           {
-            "id": "a893179cb86181cf",
+            "id": "837f7478fa064033",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notatki z sesji/2026-12-06.md",
+                "file": "Postacie/Postacie poboczen/Willie Maiden.md",
                 "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-06"
+              "title": "Willie Maiden"
             }
           },
           {
-            "id": "6fc0c32d722dbb19",
+            "id": "dcf8f69fa798b0b6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Zagadki/Cela nr4.md",
+                "file": "Potworności/Shagooth.md",
                 "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "Cela nr4"
+              "title": "Shagooth"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       },
       {
         "id": "6952de52dd7fb857",
         "type": "tabs",
-        "dimension": 54.85817742908872,
+        "dimension": 52.9532967032967,
         "children": [
           {
             "id": "e807eef53915de92",
@@ -109,10 +93,7 @@
               "state": {
                 "file": "Items/Śnienie Zmarłego Boga.md",
                 "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "source": false
               },
               "icon": "lucide-file",
               "title": "Śnienie Zmarłego Boga"
@@ -126,68 +107,45 @@
               "state": {
                 "file": "Notatki z sesji/1Quest tracker.md",
                 "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "source": false
               },
               "icon": "lucide-file",
               "title": "1Quest tracker"
             }
           },
           {
-            "id": "bc2390d8ad5d2c3d",
+            "id": "35c33a9d8f41dd84",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Postacie/Postacie poboczen/Pete Powall.md",
+                "file": "Miejsca/Benford/1Benford.md",
                 "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "Pete Powall"
+              "title": "1Benford"
             }
           },
           {
-            "id": "5210045af36e9cc7",
+            "id": "d7901d08c0091414",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Postacie/Postacie poboczen/NPC/Rodzina Lowther.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "file": "Invisible/Kręgosłup.canvas",
+                "viewState": {
+                  "x": 7975.750424601127,
+                  "y": -9579.702513986116,
+                  "zoom": -0.6666666666666663
+                }
               },
-              "icon": "lucide-file",
-              "title": "Rodzina Lowther"
-            }
-          },
-          {
-            "id": "69573afe37d4aeab",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Zagadki/Implozja w piwnicy.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Implozja w piwnicy"
+              "icon": "lucide-layout-dashboard",
+              "title": "Kręgosłup"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -221,7 +179,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#S_",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -245,8 +203,7 @@
               "title": "Ulubione"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -362,13 +319,13 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "canvas:Utwórz nową tablicę": false,
-      "bases:Utwórz nową bazę danych": false,
       "command-palette:Otwórz paletę poleceń": false,
       "graph:Otwórz podgląd grafu": false,
       "daily-notes:Otwórz dzisiejszy dziennik": false,
       "switcher:Otwórz okno szybkiego wyboru": false,
+      "canvas:Stwórz nową tablicę": false,
       "templates:Wstaw szablon": false,
+      "bases:Stwórz nową bazę danych": false,
       "obsidian-leaflet-plugin:Open Leaflet Map": false,
       "poscig-coc7e:Otwórz pościg CoC7e": false,
       "karta-postaci-coc7e:Wstaw kartę postaci CoC7e": false,
@@ -377,78 +334,39 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "floating": {
-    "id": "14e19b8f09f9ba5c",
-    "type": "floating",
-    "children": [
-      {
-        "id": "59bce30bcccb2db8",
-        "type": "window",
-        "children": [
-          {
-            "id": "f3f871835b36bf07",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "d7901d08c0091414",
-                "type": "leaf",
-                "state": {
-                  "type": "canvas",
-                  "state": {
-                    "file": "Invisible/Kręgosłup.canvas",
-                    "viewState": {
-                      "x": 13189.76022158716,
-                      "y": -8219.493074941827,
-                      "zoom": -0.6666666666666666
-                    }
-                  },
-                  "icon": "lucide-layout-dashboard",
-                  "title": "Kręgosłup"
-                }
-              }
-            ]
-          }
-        ],
-        "direction": "vertical",
-        "x": -1080,
-        "y": 635,
-        "width": 1080,
-        "height": 936,
-        "maximize": false,
-        "zoom": 0
-      }
-    ]
-  },
   "active": "d7901d08c0091414",
   "lastOpenFiles": [
-    "Zagadki/Cela nr4.md",
-    "Miejsca/Bedford/1Bedford.md",
-    "DMscreen.md",
-    "Zagadki/Implozja w piwnicy.md",
-    "Invisible/Kręgosłup.canvas",
-    "Postacie/Postacie poboczen/NPC/Rodzina Lowther.md",
-    "Items/Zapominana wiedza.md",
-    "Postacie/Postacie poboczen/Pete Powall.md",
-    "Assets/Photos/Cela4 mural Pete.png",
-    "Items/Śnienie Zmarłego Boga.md",
-    "Items/Teoretyczne aspekty wyrw w strukturze rzeczywistości.md",
-    "Postacie/Postacie poboczen/Nick Webb.md",
-    "Notatki z sesji/2026-11-14.md",
+    "Miejsca/Benford/Bedford General Hospital.md",
+    "Miejsca/Benford/Bedford Medical Institute.md",
+    "Items/Zapominana wiedza-Cisian_Lap.md",
+    "Postacie/Postacie poboczen/NPC/Rodzina Lowther-Cisian_Lap.md",
+    "Zagadki/Cela nr4-Cisian_Lap.md",
+    "Zagadki/Miejsce R'lyeh-Cisian_Lap.md",
+    "Zagadki/Szyfr na Serum dominacji-Cisian_Lap.md",
+    "Postacie/Postacie poboczen/Pete Powall-Cisian_Lap.md",
+    "Postacie/Postacie poboczen/Mr. Elroy-Cisian_Lap.md",
+    "Postacie/Postacie poboczen/Nick Webb-Cisian_Lap.md",
+    "Miejsca/Benford/Marshall College.md",
+    "Miejsca/Benford/Stacja pociągowa.md",
+    "Miejsca/Benford/1Bedford.md",
+    "Miejsca/Benford",
+    "Gropper sesja/By date/16 marca 1925-Cisian_Lap.md",
+    "Gropper sesja/Piotr (Pyotr Godzinsky )/1Deas-Cisian_Lap.md",
+    "Invisible/Kręgosłup-Cisian_Lap.canvas",
+    "DMscreen-Cisian_Lap.md",
+    "Postacie/Postacie poboczen/Willie Maiden-Cisian_Lap.md",
+    "Notatki z sesji/2026-12-06-Cisian_Lap.md",
     "Notatki z sesji/2026-12-06.md",
-    "Zagadki/Miejsce R'lyeh.md",
-    "Postacie/Postacie poboczen/Willie Maiden.md",
-    "Notatki z sesji/1Quest tracker.md",
-    "Zagadki/Szyfr na Serum dominacji.md",
-    "Postacie/Postacie poboczen/NPC/Frank Powell.md",
-    "Miejsca/Bedford/Kostica.md",
-    "Miejsca/Bedford/Bedford Medical Institute.md",
-    "Miejsca/Bedford/Bedford General Hospital.md",
-    "Gazety/The Bedford Herald, Vol. 7, No. 13.md",
-    "Gazety/The Bedford Herald, Vol. 7 , No. 11.md",
-    "Gropper sesja/By date/19 marca 1925.md",
-    "Gazety/The Benford Herald, Vol. 7 , No. 11.md",
-    "Gazety/The Benford Herald, Vol. 7, No. 13.md",
-    "Bez nazwy.canvas",
+    "Notatki z sesji/1Quest tracker-Cisian_Lap.md",
+    "Gropper sesja/By date/19 marca 1925-Cisian_Lap.md",
+    "Assets/Templates/naglowki sesji-Cisian_Lap.md",
+    "Miejsca/Bedford/The Nasty Clams.md",
+    "Miejsca/Bedford/The Crimson Window.md",
+    "Miejsca/Bedford/Stacja pociągowa.md",
+    "Miejsca/Bedford/The Black Sieve.md",
+    "Miejsca/Bedford",
+    "Assets/Photos/Cela4 mural Pete.png",
+    "Invisible/Kręgosłup.canvas",
     "Assets/Photos/image-7.png",
     "Gropper sesja/Sny (sceny)/Droga poszukiwań Yith.canvas",
     "Postacie/Postacie poboczen/NPC",
@@ -460,6 +378,7 @@
     "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_2.jpg",
     "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_4.jpg",
     "Assets/Photos/1794602764755-c1c5b23d-3b2e-4239-88e2-8ffa09620d1e_3 1.jpg",
+    "Bez nazwy.canvas",
     "Invisible/Connections.canvas",
     "Invisible/Panele",
     "Postacie",
@@ -469,8 +388,6 @@
     "Po_Początek 0.1.c1.canvas",
     "Gropper sesja/Sny (sceny)/Bez nazwy.base",
     "Gropper sesja/Sny (sceny)",
-    "Gropper sesja/Piotr (Pyotr Godzinsky )",
-    "Gropper sesja/Patryk (Graham)",
     "Gracze/Piotr (Pyotr Godzinsky )/Intro_Po.canvas",
     "Untitled.canvas",
     "Gracze/Piotr/Po_Początek 0.1.c1.canvas",
