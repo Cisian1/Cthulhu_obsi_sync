@@ -1,5 +1,5 @@
 ---
 data_gry: 17 marca 1925
 dzien_tyg: wtorek
-czas_gry: 14:15
+czas_gry: 15:15
 ---
