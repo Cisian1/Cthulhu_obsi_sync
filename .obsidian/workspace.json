@@ -50,7 +50,8 @@
               "title": "Implozja w piwnicy"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "6952de52dd7fb857",
@@ -292,10 +293,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1c71af82f6abd09d",
+  "active": "e354cc60a1a445a2",
   "lastOpenFiles": [
-    "Invisible/Kręgosłup.canvas",
     "Zagadki/Cela nr4.md",
+    "Invisible/Kręgosłup.canvas",
     "Zagadki/Implozja w piwnicy.md",
     "Gropper sesja/James - Status.md",
     "Notatki z sesji/1Quest tracker.md",
